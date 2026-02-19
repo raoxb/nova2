@@ -1,0 +1,19 @@
+            ;-- Lc13/nim5/ez8/h5_proto/HttpGatewayClient.method.<init>(Ljava/lang/String;)V:
+            ; CALL XREF from method.public.constructor.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method._init__Ljava_lang_String__V @ 0x341256
+            ; CALL XREF from method.public.constructor.Lc13_nim5_ez8_h5_proto_H5Lite.Lc13_nim5_ez8_h5_proto_H5Lite.method._init__Ljava_lang_String__V @ 0x341f66
+┌ 58: method.public.constructor.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method._init__Ljava_lang_String__V ();
+│           0x003430b4      701086b70400   invoke-direct {v4}, Ljava/lang/Object.<init>()V ; 0xb786 ; SourceFile:1
+│           0x003430ba      22004417       new-instance v0, Ljava/lang/StringBuilder; ; 0x448e4
+│           0x003430be      7010f2b70000   invoke-direct {v0}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+│           0x003430c4      13010800       const/16 v1, 0x08
+│           0x003430c8      23128820       new-array v2, v1, [B        ; SourceFile:3
+│           0x003430cc      260212000000   fill-array-data v2, 0x003430f8
+│           0x003430d2      23118820       new-array v1, v1, [B
+│           0x003430d6      260115000000   fill-array-data v1, 0x00343108
+│           0x003430dc      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x003430e0      715514fd2301   invoke-static {v3, v2, v1, v0, v5}, LllllIIIIll1/llllIIIIll1.llllIIIIll1(LIllIIlIIII1/llllIIIIll1;[B[BLjava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String; ; 0xfd14 ; method.static.public.LllllIIIIll1_llllIIIIll1.LllllIIIIll1_llllIIIIll1.method.llllIIIIll1_LIllIIlIIII1_llllIIIIll1__B_BLjava_lang_StringBuilder_Ljava_lang_String__Ljava_lang_String_
+│           0x003430e6      0c05           move-result-object v5
+│           0x003430e8      5b45684a       iput-object v5, v4, Lc13/nim5/ez8/h5_proto/HttpGatewayClient;->baseUrl Ljava/lang/String; ; sym.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.ifield_baseUrl:Ljava_lang_String
+│                                                                      ; 0x94dd0 ; "p\x11B\x17\xb6\x82"
+│           0x003430ec      0e00           return-void

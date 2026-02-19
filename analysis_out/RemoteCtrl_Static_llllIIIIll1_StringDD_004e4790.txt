@@ -1,0 +1,62 @@
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(LllIIIIlIlllIII1/IllIIlIIII1;DDLjava/lang/String;)V:
+            ; CALL XREF from method.public.final.LllIIIIlIlllIII1_IllIIlIIII1__ExternalSyntheticLambda15.LllIIIIlIlllIII1_IllIIlIIII1__ExternalSyntheticLambda15.method.run__V @ 0x4dace8
+┌ 220: method.static.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_LllIIIIlIlllIII1_IllIIlIIII1_DDLjava_lang_String__V ();
+│           0x004e4790      54a07c84       iget-object v0, v10, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView; ; SourceFile:7370
+│           0x004e4794      6e10ff0e0000   invoke-virtual {v0}, Landroid/view/View.getWidth()I ; 0xeff
+│           0x004e479a      0a00           move-result v0
+│           0x004e479c      54a17c84       iget-object v1, v10, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e47a0      6e10c10e0100   invoke-virtual {v1}, Landroid/view/View.getHeight()I ; 0xec1
+│           0x004e47a6      0a01           move-result v1
+│           0x004e47a8      8302           int-to-double v2, v0
+│           0x004e47aa      cd2b           mul-double/2addr v11, v2
+│           0x004e47ac      8abb           double-to-int v11, v11
+│           0x004e47ae      8310           int-to-double v0, v1        ; SourceFile:7377
+│           0x004e47b0      cd0d           mul-double/2addr v13, v0
+│           0x004e47b2      8adc           double-to-int v12, v13      ; SourceFile:7385
+│           0x004e47b4      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57
+│           0x004e47ba      0b0d           move-result-wide v13
+│           0x004e47bc      82b8           int-to-float v8, v11
+│           0x004e47be      82c9           int-to-float v9, v12
+│           0x004e47c0      1204           const/4 v4, 0
+│           0x004e47c2      1207           const/4 v7, 0
+│           0x004e47c4      04d0           move-wide v0, v13
+│           0x004e47c6      04d2           move-wide v2, v13
+│           0x004e47c8      0185           move v5, v8
+│           0x004e47ca      0196           move v6, v9                 ; SourceFile:7398
+│           0x004e47cc      77083c0e0000   invoke-static/range {v0..v7}, Landroid/view/MotionEvent.obtain(JJIFFI)Landroid/view/MotionEvent;
+│           0x004e47d2      0c00           move-result-object v0
+│           0x004e47d4      54a17c84       iget-object v1, v10, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e47d8      6e20a10e0100   invoke-virtual {v1, v0}, Landroid/view/View.dispatchTouchEvent(Landroid/view/MotionEvent;)Z ; 0xea1
+│           0x004e47de      6e10410e0000   invoke-virtual {v0}, Landroid/view/MotionEvent.recycle()V ; 0xe41 ; SourceFile:7401
+│           0x004e47e4      13003200       const/16 v0, 0x32           ; SourceFile:7402 ; '2'
+│           0x004e47e8      8100           int-to-long v0, v0
+│           0x004e47ea      9b020d00       add-long v2, v13, v0
+│           0x004e47ee      1214           const/4 v4, 0x1             ; SourceFile:7403
+│           0x004e47f0      04d0           move-wide v0, v13
+│           0x004e47f2      77083c0e0000   invoke-static/range {v0..v7}, Landroid/view/MotionEvent.obtain(JJIFFI)Landroid/view/MotionEvent;
+│           0x004e47f8      0c0d           move-result-object v13
+│           0x004e47fa      54ae7c84       iget-object v14, v10, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e47fe      6e20a10ede00   invoke-virtual {v14, v13}, Landroid/view/View.dispatchTouchEvent(Landroid/view/MotionEvent;)Z ; 0xea1
+│           0x004e4804      6e10410e0d00   invoke-virtual {v13}, Landroid/view/MotionEvent.recycle()V ; 0xe41
+│           0x004e480a      6e1044fb0a00   invoke-virtual {v10}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44 ; method.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.IlIllll1__Ljava_lang_String_
+│           0x004e4810      130d2300       const/16 v13, 0x23          ; '#'
+│           0x004e4814      23dd8820       new-array v13, v13, [B
+│           0x004e4818      260d2a000000   fill-array-data v13, 0x004e4874
+│           0x004e481e      130e0800       const/16 v14, 0x08
+│           0x004e4822      23e08820       new-array v0, v14, [B
+│           0x004e4826      260039000000   fill-array-data v0, 0x004e48a0
+│           0x004e482c      6201ef00       sget-object v1, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x004e4830      6e30c202d100   invoke-virtual {v1, v13, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004e4836      122d           const/4 v13, 0x2
+│           0x004e4838      23dd8820       new-array v13, v13, [B
+│           0x004e483c      260d36000000   fill-array-data v13, 0x004e48b0
+│           0x004e4842      23ee8820       new-array v14, v14, [B
+│           0x004e4846      260e37000000   fill-array-data v14, 0x004e48bc
+│           0x004e484c      6e30c202d10e   invoke-virtual {v1, v13, v14}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004e4852      54ad7c84       iget-object v13, v10, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e4856      220ea41f       new-instance v14, LllIIIIlIlllIII1/IllIIlIIII1$$ExternalSyntheticLambda12; ; 0x46a64
+│           0x004e485a      705cd9faaebf   invoke-direct {v14, v10, v15, v11, v12}, LllIIIIlIlllIII1/IllIIlIIII1$$ExternalSyntheticLambda12.<init>(LllIIIIlIlllIII1/IllIIlIIII1;Ljava/lang/String;II)V ; 0xfad9 ; method.public.synthetic.constructor.LllIIIIlIlllIII1_IllIIlIIII1__ExternalSyntheticLambda12.LllIIIIlIlllIII1_IllIIlIIII1__ExternalSyntheticLambda12.method._init__LllIIIIlIlllIII1_IllIIlIIII1_Ljava_lang_String_II_V
+│           0x004e4860      160a6400       const-wide/16 v10, 0x64     ; 'd'
+│           0x004e4864      6e40490fedba   invoke-virtual {v13, v14, v10, v11}, Landroid/view/View.postDelayed(Ljava/lang/Runnable;J)Z ; 0xf49
+│           0x004e486a      0e00           return-void

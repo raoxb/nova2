@@ -1,0 +1,8 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda3.method.onImageAvailable(Landroid/media/ImageReader;)V:
+┌ 24: method.public.final.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda3.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda3.method.onImageAvailable_Landroid_media_ImageReader__V ();
+│           0x004e997c      5440af84       iget-object v0, v4, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda3;->f$0 LllIIIIlIlllIII1/llllIllIl1; ; D8$$SyntheticClass:0
+│           0x004e9980      5441b084       iget-object v1, v4, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda3;->f$1 Landroid/graphics/Bitmap;
+│           0x004e9984      5442b184       iget-object v2, v4, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda3;->f$2 Lkotlin/jvm/internal/Ref$BooleanRef;
+│           0x004e9988      5443b284       iget-object v3, v4, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda3;->f$3 Ljava/util/concurrent/CountDownLatch;
+│           0x004e998c      7155cffb1032   invoke-static {v0, v1, v2, v3, v5}, LllIIIIlIlllIII1/llllIllIl1.llllIIIIll1(LllIIIIlIlllIII1/llllIllIl1;Landroid/graphics/Bitmap;Lkotlin/jvm/internal/Ref$BooleanRef;Ljava/util/concurrent/CountDownLatch;Landroid/media/ImageReader;)V ; 0xfbcf ; method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_LllIIIIlIlllIII1_llllIllIl1_Landroid_graphics_Bitmap_Lkotlin_jvm_internal_Ref_BooleanRef_Ljava_util_concurrent_CountDownLatch_Landroid_media_ImageReader
+│           0x004e9992      0e00           return-void

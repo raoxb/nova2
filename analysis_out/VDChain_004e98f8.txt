@@ -1,0 +1,5 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda1.method.onFrameAvailable(Landroid/graphics/SurfaceTexture;)V:
+┌ 12: method.public.final.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda1.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda1.method.onFrameAvailable_Landroid_graphics_SurfaceTexture__V ();
+│           0x004e98f8      5410ac84       iget-object v0, v1, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda1;->f$0 LllIIIIlIlllIII1/llllIllIl1; ; D8$$SyntheticClass:0
+│           0x004e98fc      7120d0fb2000   invoke-static {v0, v2}, LllIIIIlIlllIII1/llllIllIl1.llllIIIIll1(LllIIIIlIlllIII1/llllIllIl1;Landroid/graphics/SurfaceTexture;)V ; 0xfbd0 ; method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_LllIIIIlIlllIII1_llllIllIl1_Landroid_graphics_SurfaceTexture__V
+│           0x004e9902      0e00           return-void

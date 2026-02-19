@@ -1,0 +1,139 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1.method.startCapture(III)V:
+            ; CALL XREF from method.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.IlIIlllllI1__V @ 0x4df090
+┌ 606: method.public.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.startCapture_III_V ();
+│           0x004eba50      13051600       const/16 v5, 0x16
+│           0x004eba54      23568820       new-array v6, v5, [B
+│           0x004eba58      26062c010000   fill-array-data v6, 0x004ebcb8
+│           0x004eba5e      13070800       const/16 v7, 0x08           ; SourceFile:2
+│           0x004eba62      23708820       new-array v0, v7, [B
+│           0x004eba66      260035010000   fill-array-data v0, 0x004ebcd8
+│           0x004eba6c      6201ef00       sget-object v1, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x004eba70      6e1089b70100   invoke-virtual {v1}, Ljava/lang/Object.getClass()Ljava/lang/Class; ; 0xb789 ; SourceFile:4
+│           0x004eba76      22014217       new-instance v1, Ljava/lang/String; ; 0x448dc
+│           0x004eba7a      7120c1020600   invoke-static {v6, v0}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; SourceFile:5 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004eba80      0c06           move-result-object v6
+│           0x004eba82      62008f76       sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8 Ljava/nio/charset/Charset; ; 0xaaf08
+│           0x004eba86      7030b2b76100   invoke-direct {v1, v6, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004eba8c      13061500       const/16 v6, 0x15
+│           0x004eba90      23668820       new-array v6, v6, [B
+│           0x004eba94      260626010000   fill-array-data v6, 0x004ebce8
+│           0x004eba9a      23718820       new-array v1, v7, [B
+│           0x004eba9e      260131010000   fill-array-data v1, 0x004ebd08
+│           0x004ebaa4      22024217       new-instance v2, Ljava/lang/String; ; 0x448dc
+│           0x004ebaa8      7120c1021600   invoke-static {v6, v1}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004ebaae      0c06           move-result-object v6
+│           0x004ebab0      7030b2b76200   invoke-direct {v2, v6, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004ebab6      1236           const/4 v6, 0x3
+│           0x004ebab8      23618820       new-array v1, v6, [B
+│           0x004ebabc      26012a010000   fill-array-data v1, 0x004ebd18
+│           0x004ebac2      23728820       new-array v2, v7, [B        ; SourceFile:13
+│           0x004ebac6      26022b010000   fill-array-data v2, 0x004ebd24
+│           0x004ebacc      22034217       new-instance v3, Ljava/lang/String; ; SourceFile:14 ; 0x448dc
+│           0x004ebad0      7120c1022100   invoke-static {v1, v2}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004ebad6      0c01           move-result-object v1
+│           0x004ebad8      7030b2b71300   invoke-direct {v3, v1, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004ebade      23668820       new-array v6, v6, [B
+│           0x004ebae2      260625010000   fill-array-data v6, 0x004ebd34
+│           0x004ebae8      23718820       new-array v1, v7, [B
+│           0x004ebaec      260126010000   fill-array-data v1, 0x004ebd40
+│           0x004ebaf2      22024217       new-instance v2, Ljava/lang/String; ; 0x448dc
+│           0x004ebaf6      7120c1021600   invoke-static {v6, v1}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004ebafc      0c06           move-result-object v6
+│           0x004ebafe      7030b2b76200   invoke-direct {v2, v6, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004ebb04      1246           const/4 v6, 0x4
+│           0x004ebb06      23668820       new-array v6, v6, [B
+│           0x004ebb0a      26061f010000   fill-array-data v6, 0x004ebd50
+│           0x004ebb10      23718820       new-array v1, v7, [B
+│           0x004ebb14      260120010000   fill-array-data v1, 0x004ebd5c
+│           0x004ebb1a      22024217       new-instance v2, Ljava/lang/String; ; 0x448dc
+│           0x004ebb1e      7120c1021600   invoke-static {v6, v1}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004ebb24      0c06           move-result-object v6
+│           0x004ebb26      7030b2b76200   invoke-direct {v2, v6, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004ebb2c      5446be84       iget-object v6, v4, LllIIIIlIlllIII1/llllIllIl1;->llllIIIIll1 Lorg/webrtc/SurfaceTextureHelper;
+│       ┌─< 0x004ebb30      39063800       if-nez v6, 0x004ebba0
+│       │   0x004ebb34      23558820       new-array v5, v5, [B
+│       │   0x004ebb38      260516010000   fill-array-data v5, 0x004ebd6c
+│       │   0x004ebb3e      23768820       new-array v6, v7, [B
+│       │   0x004ebb42      260621010000   fill-array-data v6, 0x004ebd8c
+│       │   0x004ebb48      22014217       new-instance v1, Ljava/lang/String; ; 0x448dc
+│       │   0x004ebb4c      7120c1026500   invoke-static {v5, v6}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│       │   0x004ebb52      0c05           move-result-object v5
+│       │   0x004ebb54      7030b2b75100   invoke-direct {v1, v5, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│       │   0x004ebb5a      13053000       const/16 v5, 0x30           ; '0'
+│       │   0x004ebb5e      23558820       new-array v5, v5, [B
+│       │   0x004ebb62      260519010000   fill-array-data v5, 0x004ebd9c
+│       │   0x004ebb68      23768820       new-array v6, v7, [B
+│       │   0x004ebb6c      260630010000   fill-array-data v6, 0x004ebdd4
+│       │   0x004ebb72      22074217       new-instance v7, Ljava/lang/String; ; SourceFile:49 ; 0x448dc
+│       │   0x004ebb76      7120c1026500   invoke-static {v5, v6}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│       │   0x004ebb7c      0c05           move-result-object v5
+│       │   0x004ebb7e      7030b2b75700   invoke-direct {v7, v5, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│       │   0x004ebb84      6205704a       sget-object v5, Lc13/nim5/ez8/h5_proto/Log$LogLevel;->ERROR Lc13/nim5/ez8/h5_proto/Log$LogLevel; ; sym.Lc13_nim5_ez8_h5_proto_Log_LogLevel.sfield_ERROR:Lc13_nim5_ez8_h5_proto_Log_LogLevel
+│       │                                                              ; 0x94e10 ; "s\x11s\x11\xe5("
+│       │   0x004ebb88      71301afd1507   invoke-static {v5, v1, v7}, LlllllIllIl1/IllIIlIIII1.lIIIIlllllIlll1(Lc13/nim5/ez8/h5_proto/Log$LogLevel;Ljava/lang/String;Ljava/lang/String;)V ; 0xfd1a ; method.static.public.LlllllIllIl1_IllIIlIIII1.LlllllIllIl1_IllIIlIIII1.method.lIIIIlllllIlll1_Lc13_nim5_ez8_h5_proto_Log_LogLevel_Ljava_lang_String_Ljava_lang_String__V
+│       │   0x004ebb8e      5445bc84       iget-object v5, v4, LllIIIIlIlllIII1/llllIllIl1;->lIIIIlllllIlll1 Lorg/webrtc/CapturerObserver;
+│      ┌──< 0x004ebb92      38050600       if-eqz v5, 0x004ebb9e
+│      ││   0x004ebb96      1206           const/4 v6, 0
+│      ││   0x004ebb98      722026fe6500   invoke-interface {v5, v6}, Lorg/webrtc/CapturerObserver.onCapturerStarted(Z)V ; 0xfe26
+│      └──> 0x004ebb9e      0e00           return-void
+│       └─> 0x004ebba0      710023020000   invoke-static {}, LIlIlllIIlI1/lIIIIlllllIlll1.llllIllIl1()Landroid/content/Context; ; 0x223 ; method.static.public.LIlIlllIIlI1_lIIIIlllllIlll1.LIlIlllIIlI1_lIIIIlllllIlll1.method.llllIllIl1__Landroid_content_Context_
+│           0x004ebba6      0c06           move-result-object v6
+│           0x004ebba8      71101ad90600   invoke-static {v6}, Lkotlin/jvm/internal/Intrinsics.checkNotNull(Ljava/lang/Object;)V ; 0xd91a ; method.static.public.Lkotlin_jvm_internal_Intrinsics.Lkotlin_jvm_internal_Intrinsics.method.checkNotNull_Ljava_lang_Object__V
+│           0x004ebbae      6e1097050600   invoke-virtual {v6}, Landroid/content/Context.getResources()Landroid/content/res/Resources; ; 0x597
+│           0x004ebbb4      0c06           move-result-object v6
+│           0x004ebbb6      6e10f2060600   invoke-virtual {v6}, Landroid/content/res/Resources.getDisplayMetrics()Landroid/util/DisplayMetrics; ; 0x6f2
+│           0x004ebbbc      0c06           move-result-object v6
+│           0x004ebbbe      52615802       iget v1, v6, Landroid/util/DisplayMetrics;->widthPixels I
+│           0x004ebbc2      52665602       iget v6, v6, Landroid/util/DisplayMetrics;->heightPixels I
+│           0x004ebbc6      5442be84       iget-object v2, v4, LllIIIIlIlllIII1/llllIllIl1;->llllIIIIll1 Lorg/webrtc/SurfaceTextureHelper;
+│       ┌─< 0x004ebbca      38020500       if-eqz v2, 0x004ebbd4
+│       │   0x004ebbce      6e3064fe1206   invoke-virtual {v2, v1, v6}, Lorg/webrtc/SurfaceTextureHelper.setTextureSize(II)V ; 0xfe64
+│       └─> 0x004ebbd4      23558820       new-array v5, v5, [B
+│           0x004ebbd8      260502010000   fill-array-data v5, 0x004ebde4
+│           0x004ebbde      23768820       new-array v6, v7, [B
+│           0x004ebbe2      26060d010000   fill-array-data v6, 0x004ebe04
+│           0x004ebbe8      22014217       new-instance v1, Ljava/lang/String; ; 0x448dc
+│           0x004ebbec      7120c1026500   invoke-static {v5, v6}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004ebbf2      0c05           move-result-object v5
+│           0x004ebbf4      7030b2b75100   invoke-direct {v1, v5, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004ebbfa      13052f00       const/16 v5, 0x2f           ; '/'
+│           0x004ebbfe      23558820       new-array v5, v5, [B
+│           0x004ebc02      260505010000   fill-array-data v5, 0x004ebe14
+│           0x004ebc08      23768820       new-array v6, v7, [B
+│           0x004ebc0c      26061c010000   fill-array-data v6, 0x004ebe4c
+│           0x004ebc12      22014217       new-instance v1, Ljava/lang/String; ; 0x448dc
+│           0x004ebc16      7120c1026500   invoke-static {v5, v6}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004ebc1c      0c05           move-result-object v5
+│           0x004ebc1e      7030b2b75100   invoke-direct {v1, v5, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004ebc24      13050a00       const/16 v5, 0x0a
+│           0x004ebc28      23558820       new-array v5, v5, [B
+│           0x004ebc2c      260514010000   fill-array-data v5, 0x004ebe5c
+│           0x004ebc32      23768820       new-array v6, v7, [B
+│           0x004ebc36      260619010000   fill-array-data v6, 0x004ebe70
+│           0x004ebc3c      22074217       new-instance v7, Ljava/lang/String; ; 0x448dc
+│           0x004ebc40      7120c1026500   invoke-static {v5, v6}, LIllIIlIIII1/llllIIIIll1.lIIIIlllllIlll1([B[B)[B ; 0x2c1 ; method.static.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.lIIIIlllllIlll1__B_B__B
+│           0x004ebc46      0c05           move-result-object v5
+│           0x004ebc48      7030b2b75700   invoke-direct {v7, v5, v0}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+│           0x004ebc4e      5445bc84       iget-object v5, v4, LllIIIIlIlllIII1/llllIllIl1;->lIIIIlllllIlll1 Lorg/webrtc/CapturerObserver;
+│       ┌─< 0x004ebc52      38050600       if-eqz v5, 0x004ebc5e
+│       │   0x004ebc56      1216           const/4 v6, 0x1
+│       │   0x004ebc58      722026fe6500   invoke-interface {v5, v6}, Lorg/webrtc/CapturerObserver.onCapturerStarted(Z)V ; 0xfe26
+│       └─> 0x004ebc5e      5445be84       iget-object v5, v4, LllIIIIlIlllIII1/llllIllIl1;->llllIIIIll1 Lorg/webrtc/SurfaceTextureHelper;
+│       ┌─< 0x004ebc62      38050a00       if-eqz v5, 0x004ebc76
+│       │   0x004ebc66      2206c91f       new-instance v6, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda0; ; 0x46af8
+│       │   0x004ebc6a      7020affb4600   invoke-direct {v6, v4}, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda0.<init>(LllIIIIlIlllIII1/llllIllIl1;)V ; 0xfbaf ; method.public.synthetic.constructor.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda0.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda0.method._init__LllIIIIlIlllIII1_llllIllIl1__V
+│       │   0x004ebc70      6e2065fe6500   invoke-virtual {v5, v6}, Lorg/webrtc/SurfaceTextureHelper.startListening(Lorg/webrtc/VideoSink;)V ; 0xfe65
+│       └─> 0x004ebc76      5445be84       iget-object v5, v4, LllIIIIlIlllIII1/llllIllIl1;->llllIIIIll1 Lorg/webrtc/SurfaceTextureHelper;
+│       ┌─< 0x004ebc7a      38051900       if-eqz v5, 0x004ebcac
+│       │   0x004ebc7e      6e1062fe0500   invoke-virtual {v5}, Lorg/webrtc/SurfaceTextureHelper.getSurfaceTexture()Landroid/graphics/SurfaceTexture; ; 0xfe62
+│       │   0x004ebc84      0c05           move-result-object v5
+│      ┌──< 0x004ebc86      38051300       if-eqz v5, 0x004ebcac
+│      ││   0x004ebc8a      2206ca1f       new-instance v6, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda1; ; 0x46afc
+│      ││   0x004ebc8e      7020b1fb4600   invoke-direct {v6, v4}, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda1.<init>(LllIIIIlIlllIII1/llllIllIl1;)V ; 0xfbb1 ; method.public.synthetic.constructor.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda1.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda1.method._init__LllIIIIlIlllIII1_llllIllIl1__V
+│      ││   0x004ebc94      2207cc01       new-instance v7, Landroid/os/Handler; ; 0x3f304
+│      ││   0x004ebc98      7100dd0a0000   invoke-static {}, Landroid/os/Looper.getMainLooper()Landroid/os/Looper; ; 0xadd
+│      ││   0x004ebc9e      0c00           move-result-object v0
+│      ││   0x004ebca0      7020ae0a0700   invoke-direct {v7, v0}, Landroid/os/Handler.<init>(Landroid/os/Looper;)V ; 0xaae
+│      ││   0x004ebca6      6e30ab086507   invoke-virtual {v5, v6, v7}, Landroid/graphics/SurfaceTexture.setOnFrameAvailableListener(Landroid/graphics/SurfaceTexture$OnFrameAvailableListener;Landroid/os/Handler;)V ; 0x8ab
+│      └└─> 0x004ebcac      0e00           return-void

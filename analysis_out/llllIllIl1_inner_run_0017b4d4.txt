@@ -1,0 +1,10 @@
+            ;-- LIlIlllIIlI1/llllIllIl1$llllIIIIll1.method.run()V:
+┌ 30: method.public.LIlIlllIIlI1_llllIllIl1_llllIIIIll1.LIlIlllIIlI1_llllIllIl1_llllIIIIll1.method.run__V ();
+│           0x0017b4d4      54300801       iget-object v0, v3, LIlIlllIIlI1/llllIllIl1$llllIIIIll1;->llllIIIIll1 [Landroid/webkit/WebView; ; SourceFile:1
+│           0x0017b4d8      22012703       new-instance v1, Landroid/webkit/WebView; ; 0x3f870
+│           0x0017b4dc      710023020000   invoke-static {}, LIlIlllIIlI1/lIIIIlllllIlll1.llllIllIl1()Landroid/content/Context; ; 0x223 ; method.static.public.LIlIlllIIlI1_lIIIIlllllIlll1.LIlIlllIIlI1_lIIIIlllllIlll1.method.llllIllIl1__Landroid_content_Context_
+│           0x0017b4e2      0c02           move-result-object v2
+│           0x0017b4e4      702002132100   invoke-direct {v1, v2}, Landroid/webkit/WebView.<init>(Landroid/content/Context;)V ; 0x1302
+│           0x0017b4ea      1202           const/4 v2, 0
+│           0x0017b4ec      4d010002       aput-object v1, v0, v2      ; 0x70a90
+│           0x0017b4f0      0e00           return-void

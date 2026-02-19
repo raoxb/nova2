@@ -1,0 +1,8 @@
+            ;-- LlIllIlIll1/IllIIlIIII1.method.<init>(Landroid/webkit/WebView;Lorg/json/JSONObject;Ljava/lang/String;)V:
+            ; CALL XREF from method.public.LlIllIlIll1_IlIlllIIlI1_llllIIIIll1.LlIllIlIll1_IlIlllIIlI1_llllIIIIll1.method.run__V @ 0x4d13f4
+┌ 14: method.public.constructor.LlIllIlIll1_IllIIlIIII1.LlIllIlIll1_IllIIlIIII1.method._init__Landroid_webkit_WebView_Lorg_json_JSONObject_Ljava_lang_String__V ();
+│           0x004d2de8      704043fa1032   invoke-direct {v0, v1, v2, v3}, LlIllIlIll1/llllIIIIll1.<init>(Landroid/webkit/WebView;Lorg/json/JSONObject;Ljava/lang/String;)V ; 0xfa43 ; SourceFile:1 ; method.public.constructor.LlIllIlIll1_llllIIIIll1.LlIllIlIll1_llllIIIIll1.method._init__Landroid_webkit_WebView_Lorg_json_JSONObject_Ljava_lang_String__V
+│           0x004d2dee      1201           const/4 v1, 0
+│           0x004d2df0      5c01dc83       iput-boolean v1, v0, LlIllIlIll1/IllIIlIIII1;->lIIlIIIIlIlII1 Z ; sym.LlIllIlIll1_IllIIlIIII1.ifield_lIIlIIIIlIlII1:Z
+│                                                                      ; 0xb1970
+│           0x004d2df4      0e00           return-void

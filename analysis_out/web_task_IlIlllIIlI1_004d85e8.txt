@@ -1,0 +1,6 @@
+            ;-- LlIllIlIll1/llllIllIl1.method.IlIlllIIlI1()V:
+┌ 18: method.public.LlIllIlIll1_llllIllIl1.LlIllIlIll1_llllIllIl1.method.IlIlllIIlI1__V ();
+│           0x004d85e8      6f104bfa0500   invoke-super {v5}, LlIllIlIll1/llllIIIIll1.IlIlllIIlI1()V ; 0xfa4b ; SourceFile:1 ; method.public.LlIllIlIll1_llllIIIIll1.LlIllIlIll1_llllIIIIll1.method.IlIlllIIlI1__V
+│           0x004d85ee      54500b84       iget-object v0, v5, LlIllIlIll1/llllIllIl1;->lIlllIIIII1 LIIIlIllIlI1/IllIIlIIII1;
+│           0x004d85f2      6e100f000000   invoke-virtual {v0}, LIIIlIllIlI1/IllIIlIIII1.lIIIIlllllIlll1()V ; 0xf ; SourceFile:5 ; method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.lIIIIlllllIlll1__V
+│           0x004d85f8      282e           goto loc.004d8654

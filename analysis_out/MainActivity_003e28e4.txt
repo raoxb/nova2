@@ -1,0 +1,11 @@
+            ;-- entry3:
+            ;-- Lcom/nied/MainActivity.method.onCreate(Landroid/os/Bundle;)V:
+┌ 36: method.protected.Lcom_nied_MainActivity.Lcom_nied_MainActivity.method.onCreate_Landroid_os_Bundle__V ();
+│           0x003e28e4      6f20aa032100   invoke-super {v1, v2}, Landroid/app/Activity.onCreate(Landroid/os/Bundle;)V ; 0x3aa ; MainActivity.java:41
+│           0x003e28ea      6002d14a       sget v2, Lcom/android/wallpaper/R$layout;->activity_main I
+│           0x003e28ee      6e2078b52100   invoke-virtual {v1, v2}, Lcom/nied/MainActivity.setContentView(I)V ; 0xb578
+│           0x003e28f4      6e1076b50100   invoke-virtual {v1}, Lcom/nied/MainActivity.getApplicationContext()Landroid/content/Context; ; 0xb576
+│           0x003e28fa      0c02           move-result-object v2
+│           0x003e28fc      1a0010d0       const-string v0, 0x79249a
+│           0x003e2900      7120bfb50200   invoke-static {v2, v0}, Lcom/nied/lduvv/Kucopd.init(Landroid/content/Context;Ljava/lang/String;)V ; 0xb5bf ; method.static.public.Lcom_nied_lduvv_Kucopd.Lcom_nied_lduvv_Kucopd.method.init_Landroid_content_Context_Ljava_lang_String__V
+│           0x003e2906      0e00           return-void

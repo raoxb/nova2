@@ -1,0 +1,8 @@
+            ;-- Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK.method.<init>(Ljava/lang/String;IZ)V:
+┌ 22: method.public.constructor.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method._init__Ljava_lang_String_IZ_V ();
+│           0x00341274      701086b70100   invoke-direct {v1}, Ljava/lang/Object.<init>()V ; 0xb786 ; SourceFile:3
+│           0x0034127a      22007011       new-instance v0, Lc13/nim5/ez8/h5_proto/HttpGatewayClient; ; 0x43194
+│           0x0034127e      70406f862043   invoke-direct {v0, v2, v3, v4}, Lc13/nim5/ez8/h5_proto/HttpGatewayClient.<init>(Ljava/lang/String;IZ)V ; 0x866f ; method.public.constructor.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method._init__Ljava_lang_String_IZ_V
+│           0x00341284      5b105c4a       iput-object v0, v1, Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK;->httpClient Lc13/nim5/ez8/h5_proto/HttpGatewayClient; ; sym.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.ifield_httpClient:Lc13_nim5_ez8_h5_proto_HttpGatewayClient
+│                                                                      ; 0x94d70 ; "l\x11p\x11\xaa\xaa"
+│           0x00341288      0e00           return-void

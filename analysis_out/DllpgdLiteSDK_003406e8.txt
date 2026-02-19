@@ -1,0 +1,6 @@
+            ;-- Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK.method.updateEvent(Lc13/nim5/ez8/h5_proto/UpdateEventRequest;)Lc13/nim5/ez8/h5_proto/CommonResponse;:
+┌ 14: method.public.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method.updateEvent_Lc13_nim5_ez8_h5_proto_UpdateEventRequest__Lc13_nim5_ez8_h5_proto_CommonResponse_ ();
+│           0x003406e8      54105c4a       iget-object v0, v1, Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK;->httpClient Lc13/nim5/ez8/h5_proto/HttpGatewayClient; ; SourceFile:1
+│           0x003406ec      6e207a862000   invoke-virtual {v0, v2}, Lc13/nim5/ez8/h5_proto/HttpGatewayClient.updateEvent(Lc13/nim5/ez8/h5_proto/UpdateEventRequest;)Lc13/nim5/ez8/h5_proto/CommonResponse; ; 0x867a ; method.public.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.updateEvent_Lc13_nim5_ez8_h5_proto_UpdateEventRequest__Lc13_nim5_ez8_h5_proto_CommonResponse_
+│           0x003406f2      0c02           move-result-object v2
+│           0x003406f4      1102           return-object v2

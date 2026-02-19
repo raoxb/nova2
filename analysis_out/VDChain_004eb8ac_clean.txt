@@ -1,0 +1,24 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1.method.llllIIIIll1(LllIIIIlIlllIII1/llllIllIl1;Landroid/graphics/Bitmap;Lkotlin/jvm/internal/Ref$BooleanRef;Ljava/util/concurrent/CountDownLatch;Landroid/media/ImageReader;)V:
+            ; CALL XREF from method.public.final.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda3.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda3.method.onImageAvailable_Landroid_media_ImageReader__V @ 0x4e998c
+┌ 72: method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_LllIIIIlIlllIII1_llllIllIl1_Landroid_graphics_Bitmap_Lkotlin_jvm_internal_Ref_BooleanRef_Ljava_util_concurrent_CountDownLatch_Landroid_media_ImageReader ();
+│           0x004eb8ac      6e10190a0600   invoke-virtual {v6}, Landroid/media/ImageReader.acquireLatestImage()Landroid/media/Image; ; 0xa19 ; SourceFile:312
+│           0x004eb8b2      0c06           move-result-object v6       ; SourceFile:314
+│       ┌─< 0x004eb8b4      38061b00       if-eqz v6, 0x004eb8ea
+│       │   0x004eb8b8      6e20c9fb6200   invoke-virtual {v2, v6}, LllIIIIlIlllIII1/llllIllIl1.llllIIIIll1(Landroid/media/Image;)Landroid/graphics/Bitmap; ; 0xfbc9 ; SourceFile:317 ; method.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_Landroid_media_Image__Landroid_graphics_Bitmap_
+│       │   0x004eb8be      0c02           move-result-object v2
+│      ┌──< 0x004eb8c0      38021200       if-eqz v2, 0x004eb8e4
+│      ││   0x004eb8c4      22002901       new-instance v0, Landroid/graphics/Canvas; ; 0x3f078
+│      ││   0x004eb8c8      702089073000   invoke-direct {v0, v3}, Landroid/graphics/Canvas.<init>(Landroid/graphics/Bitmap;)V ; 0x789 ; SourceFile:322
+│      ││   0x004eb8ce      1203           const/4 v3, 0
+│      ││   0x004eb8d0      1201           const/4 v1, 0
+│      ││   0x004eb8d2      6e5397072011   invoke-virtual {v0, v2, v1, v1, v3}, Landroid/graphics/Canvas.drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V ; 0x797
+│      ││   0x004eb8d8      6e107d070200   invoke-virtual {v2}, Landroid/graphics/Bitmap.recycle()V ; 0x77d
+│      ││   0x004eb8de      1212           const/4 v2, 0x1
+│      ││   0x004eb8e0      5c425079       iput-boolean v2, v4, Lkotlin/jvm/internal/Ref$BooleanRef;->element Z ; SourceFile:329 ; sym.Lkotlin_jvm_internal_Ref_BooleanRef.ifield_element:Z
+│      ││                                                              ; 0xac510
+│      └──> 0x004eb8e4      6e10150a0600   invoke-virtual {v6}, Landroid/media/Image.close()V ; 0xa15
+│       └─> 0x004eb8ea      6e109abb0500   invoke-virtual {v5}, Ljava/util/concurrent/CountDownLatch.countDown()V ; 0xbb9a
+│       ┌─< 0x004eb8f0      2845           goto 0x004eb97a
+..
+│      ││   ; CODE XREF from method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_LllIIIIlIlllIII1_llllIllIl1_Landroid_graphics_Bitmap_Lkotlin_jvm_internal_Ref_BooleanRef_Ljava_util_concurrent_CountDownLatch_Landroid_media_ImageReader @ 0x4eb8f0
+│      │└─> 0x004eb97a      0e00           return-void

@@ -1,0 +1,5 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda5.method.run()V:
+┌ 12: method.public.final.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda5.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda5.method.run__V ();
+│           0x004e99f8      5410b484       iget-object v0, v1, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda5;->f$0 LllIIIIlIlllIII1/llllIllIl1; ; D8$$SyntheticClass:0
+│           0x004e99fc      7110c0fb0000   invoke-static {v0}, LllIIIIlIlllIII1/llllIllIl1.IlIlllIIlI1(LllIIIIlIlllIII1/llllIllIl1;)V ; 0xfbc0 ; method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.IlIlllIIlI1_LllIIIIlIlllIII1_llllIllIl1__V
+│           0x004e9a02      0e00           return-void

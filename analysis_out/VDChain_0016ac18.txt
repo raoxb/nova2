@@ -1,0 +1,30 @@
+            ;-- LIIIlIllIlI1/IllIIlIIII1.method.lIIIIlllllIlll1()V:
+            ; CALL XREF from method.public.LlIllIlIll1_llllIllIl1.LlIllIlIll1_llllIllIl1.method.IlIlllIIlI1__V @ 0x4d85f2
+┌ 84: method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.lIIIIlllllIlll1__V ();
+│           0x0016ac18      54700900       iget-object v0, v7, LIIIlIllIlI1/IllIIlIIII1;->lIIIIlllllIlll1 LIIIlIllIlI1/IllIIlIIII1$lIIIIlllllIlll1; ; SourceFile:2
+│           0x0016ac1c      13010800       const/16 v1, 0x08
+│       ┌─< 0x0016ac20      38003100       if-eqz v0, 0x0016ac82
+│       │   0x0016ac24      6e10f0040000   invoke-virtual {v0}, Landroid/app/Presentation.dismiss()V ; 0x4f0
+│      ┌──< 0x0016ac2a      282c           goto 0x0016ac82
+..
+│      ││   ; CODE XREF from method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.lIIIIlllllIlll1__V @ 0x16ac2a
+│      └└─> 0x0016ac82      54700a00       iget-object v0, v7, LIIIlIllIlI1/IllIIlIIII1;->llllIIIIll1 Landroid/hardware/display/VirtualDisplay;
+│       ┌─< 0x0016ac86      38003100       if-eqz v0, 0x0016ace8
+│       │   0x0016ac8a      6e1080090000   invoke-virtual {v0}, Landroid/hardware/display/VirtualDisplay.release()V ; 0x980
+│      ┌──< 0x0016ac90      282c           goto 0x0016ace8
+..
+│      ││   ; CODE XREF from method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.lIIIIlllllIlll1__V @ 0x16ac90
+│      └└─> 0x0016ace8      54700b00       iget-object v0, v7, LIIIlIllIlI1/IllIIlIIII1;->llllIllIl1 Landroid/media/ImageReader;
+│       ┌─< 0x0016acec      38003100       if-eqz v0, 0x0016ad4e
+│       │   0x0016acf0      6e101a0a0000   invoke-virtual {v0}, Landroid/media/ImageReader.close()V ; 0xa1a
+│      ┌──< 0x0016acf6      282c           goto 0x0016ad4e
+..
+│      ││   ; CODE XREF from method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.lIIIIlllllIlll1__V @ 0x16acf6
+│      └└─> 0x0016ad4e      54700800       iget-object v0, v7, LIIIlIllIlI1/IllIIlIIII1;->IllIIlIIII1 Landroid/graphics/Bitmap;
+│       ┌─< 0x0016ad52      38000d00       if-eqz v0, 0x0016ad6c
+│       │   0x0016ad56      6e107c070000   invoke-virtual {v0}, Landroid/graphics/Bitmap.isRecycled()Z ; 0x77c
+│       │   0x0016ad5c      0a00           move-result v0
+│      ┌──< 0x0016ad5e      39000700       if-nez v0, 0x0016ad6c
+│      ││   0x0016ad62      54700800       iget-object v0, v7, LIIIlIllIlI1/IllIIlIIII1;->IllIIlIIII1 Landroid/graphics/Bitmap;
+│      ││   0x0016ad66      6e2016000700   invoke-virtual {v7, v0}, LIIIlIllIlI1/IllIIlIIII1.llllIIIIll1(Landroid/graphics/Bitmap;)V ; 0x16 ; method.public.final.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1_Landroid_graphics_Bitmap__V
+│      └└─> 0x0016ad6c      0e00           return-void

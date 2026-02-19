@@ -1,0 +1,66 @@
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(LllIIIIlIlllIII1/IllIIlIIII1;DD)V:
+            ; CALL XREF from method.public.final.LllIIIIlIlllIII1_IllIIlIIII1__ExternalSyntheticLambda0.LllIIIIlIlllIII1_IllIIlIIII1__ExternalSyntheticLambda0.method.run__V @ 0x4dab40
+┌ 242: method.static.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_LllIIIIlIlllIII1_IllIIlIIII1_DD_V ();
+│           0x004e4614      08001000       move-object/from16 v0, v16
+│           0x004e4618      54017c84       iget-object v1, v0, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e461c      6e10ff0e0100   invoke-virtual {v1}, Landroid/view/View.getWidth()I ; 0xeff ; SourceFile:7096
+│           0x004e4622      0a01           move-result v1
+│           0x004e4624      54027c84       iget-object v2, v0, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e4628      6e10c10e0200   invoke-virtual {v2}, Landroid/view/View.getHeight()I ; 0xec1
+│           0x004e462e      0a02           move-result v2
+│           0x004e4630      8313           int-to-double v3, v1        ; SourceFile:7104
+│           0x004e4632      ad030311       mul-double v3, v3, v17
+│           0x004e4636      8a31           double-to-int v1, v3
+│           0x004e4638      8322           int-to-double v2, v2
+│           0x004e463a      ad020213       mul-double v2, v2, v19      ; SourceFile:7105
+│           0x004e463e      8a22           double-to-int v2, v2        ; SourceFile:7106
+│           0x004e4640      54037c84       iget-object v3, v0, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e4644      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57
+│           0x004e464a      0b04           move-result-wide v4
+│           0x004e464c      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57
+│           0x004e4652      0b06           move-result-wide v6         ; SourceFile:7122
+│           0x004e4654      821d           int-to-float v13, v1
+│           0x004e4656      822e           int-to-float v14, v2        ; SourceFile:7123
+│           0x004e4658      1208           const/4 v8, 0
+│           0x004e465a      120b           const/4 v11, 0
+│           0x004e465c      01d9           move v9, v13
+│           0x004e465e      01ea           move v10, v14
+│           0x004e4660      77083c0e0400   invoke-static/range {v4..v11}, Landroid/view/MotionEvent.obtain(JJIFFI)Landroid/view/MotionEvent;
+│           0x004e4666      0c01           move-result-object v1
+│           0x004e4668      6e20a10e1300   invoke-virtual {v3, v1}, Landroid/view/View.dispatchTouchEvent(Landroid/view/MotionEvent;)Z ; 0xea1
+│           0x004e466e      54017c84       iget-object v1, v0, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+│           0x004e4672      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57
+│           0x004e4678      0b08           move-result-wide v8
+│           0x004e467a      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57 ; SourceFile:7137
+│           0x004e4680      0b02           move-result-wide v2
+│           0x004e4682      13043200       const/16 v4, 0x32           ; '2'
+│           0x004e4686      8144           int-to-long v4, v4
+│           0x004e4688      9b0a0204       add-long v10, v2, v4
+│           0x004e468c      121c           const/4 v12, 0x1
+│           0x004e468e      120f           const/4 v15, 0
+│           0x004e4690      77083c0e0800   invoke-static/range {v8..v15}, Landroid/view/MotionEvent.obtain(JJIFFI)Landroid/view/MotionEvent;
+│           0x004e4696      0c02           move-result-object v2
+│           0x004e4698      6e20a10e2100   invoke-virtual {v1, v2}, Landroid/view/View.dispatchTouchEvent(Landroid/view/MotionEvent;)Z ; 0xea1
+│           0x004e469e      740144fb1000   invoke-virtual/range {v16..v16}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String;
+│           0x004e46a4      13001400       const/16 v0, 0x14
+│           0x004e46a8      23008820       new-array v0, v0, [B
+│           0x004e46ac      26002e000000   fill-array-data v0, 0x004e4710
+│           0x004e46b2      13010800       const/16 v1, 0x08
+│           0x004e46b6      23128820       new-array v2, v1, [B
+│           0x004e46ba      260235000000   fill-array-data v2, 0x004e472c
+│           0x004e46c0      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x004e46c4      6e30c2020302   invoke-virtual {v3, v0, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004e46ca      1220           const/4 v0, 0x2
+│           0x004e46cc      23008820       new-array v0, v0, [B
+│           0x004e46d0      260032000000   fill-array-data v0, 0x004e473c
+│           0x004e46d6      23128820       new-array v2, v1, [B
+│           0x004e46da      260233000000   fill-array-data v2, 0x004e4748
+│           0x004e46e0      6e30c2020302   invoke-virtual {v3, v0, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004e46e6      13001500       const/16 v0, 0x15
+│           0x004e46ea      23008820       new-array v0, v0, [B
+│           0x004e46ee      260031000000   fill-array-data v0, 0x004e4758
+│           0x004e46f4      23118820       new-array v1, v1, [B
+│           0x004e46f8      26013c000000   fill-array-data v1, 0x004e4778
+│           0x004e46fe      6e30c2020301   invoke-virtual {v3, v0, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004e4704      0e00           return-void

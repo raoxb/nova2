@@ -1,0 +1,161 @@
+            ;-- Lc13/nim5/ez8/h5_proto/HttpGatewayClient.method.sendHttpRequest(Ljava/lang/String;[B)[B:
+            ; CALL XREF from method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.callAPI_Ljava_lang_String_Lorg_json_JSONObject__Lorg_json_JSONObject_ @ 0x342d94
+            ; CALL XREF from method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.callAPIPlaintext_Ljava_lang_String_Lorg_json_JSONObject__Lorg_json_JSONObject_ @ 0x342e76
+┌ 642: method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.sendHttpRequest_Ljava_lang_String__B__B ();
+│           0x003423c0      22007d17       new-instance v0, Ljava/net/URL; ; SourceFile:1 ; 0x449c8
+│           0x003423c4      22014417       new-instance v1, Ljava/lang/StringBuilder; ; 0x448e4
+│           0x003423c8      7010f2b70100   invoke-direct {v1}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+│           0x003423ce      5472684a       iget-object v2, v7, Lc13/nim5/ez8/h5_proto/HttpGatewayClient;->baseUrl Ljava/lang/String;
+│           0x003423d2      6e20feb72100   invoke-virtual {v1, v2}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│           0x003423d8      0c01           move-result-object v1       ; SourceFile:2
+│           0x003423da      6e20feb78100   invoke-virtual {v1, v8}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│           0x003423e0      0c08           move-result-object v8
+│           0x003423e2      6e100eb80800   invoke-virtual {v8}, Ljava/lang/StringBuilder.toString()Ljava/lang/String; ; 0xb80e
+│           0x003423e8      0c08           move-result-object v8
+│           0x003423ea      7020cab88000   invoke-direct {v0, v8}, Ljava/net/URL.<init>(Ljava/lang/String;)V ; 0xb8ca
+│           0x003423f0      6e10ceb80000   invoke-virtual {v0}, Ljava/net/URL.openConnection()Ljava/net/URLConnection; ; 0xb8ce
+│           0x003423f6      0c08           move-result-object v8
+│           0x003423f8      1f087217       check-cast v8, Ljava/net/HttpURLConnection; ; SourceFile:10
+│           0x003423fc      1240           const/4 v0, 0x4             ; SourceFile:11
+│           0x003423fe      23008820       new-array v0, v0, [B
+│           0x00342402      260047010000   fill-array-data v0, 0x00342698
+│           0x00342408      13010800       const/16 v1, 0x08
+│           0x0034240c      23128820       new-array v2, v1, [B
+│           0x00342410      260246010000   fill-array-data v2, 0x003426a4
+│           0x00342416      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; SourceFile:17 ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x0034241a      6e30c2020302   invoke-virtual {v3, v0, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00342420      0c00           move-result-object v0       ; SourceFile:18
+│           0x00342422      6e20a8b80800   invoke-virtual {v8, v0}, Ljava/net/HttpURLConnection.setRequestMethod(Ljava/lang/String;)V ; 0xb8a8
+│           0x00342428      1210           const/4 v0, 0x1
+│           0x0034242a      6e20d9b80800   invoke-virtual {v8, v0}, Ljava/net/URLConnection.setDoOutput(Z)V ; 0xb8d9
+│           0x00342430      6e20d8b80800   invoke-virtual {v8, v0}, Ljava/net/URLConnection.setDoInput(Z)V ; 0xb8d8
+│           0x00342436      1200           const/4 v0, 0
+│           0x00342438      6e20dcb80800   invoke-virtual {v8, v0}, Ljava/net/URLConnection.setUseCaches(Z)V ; 0xb8dc
+│           0x0034243e      13020c00       const/16 v2, 0x0c
+│           0x00342442      23228820       new-array v2, v2, [B
+│           0x00342446      260233010000   fill-array-data v2, 0x003426b4
+│           0x0034244c      23148820       new-array v4, v1, [B
+│           0x00342450      260438010000   fill-array-data v4, 0x003426c8
+│           0x00342456      6e30c2022304   invoke-virtual {v3, v2, v4}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x0034245c      0c02           move-result-object v2
+│           0x0034245e      6204664a       sget-object v4, Lc13/nim5/ez8/h5_proto/HttpGatewayClient;->CONTENT_TYPE Ljava/lang/String; ; sym.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.sfield_CONTENT_TYPE:Ljava_lang_String
+│                                                                      ; 0x94dc0 ; "p\x11B\x17v "
+│           0x00342462      6e30dbb82804   invoke-virtual {v8, v2, v4}, Ljava/net/URLConnection.setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V ; 0xb8db ; SourceFile:39
+│           0x00342468      13020a00       const/16 v2, 0x0a           ; SourceFile:41
+│           0x0034246c      23228820       new-array v2, v2, [B
+│           0x00342470      260230010000   fill-array-data v2, 0x003426d8
+│           0x00342476      23148820       new-array v4, v1, [B
+│           0x0034247a      260435010000   fill-array-data v4, 0x003426ec
+│           0x00342480      6e30c2022304   invoke-virtual {v3, v2, v4}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00342486      0c02           move-result-object v2
+│           0x00342488      6204674a       sget-object v4, Lc13/nim5/ez8/h5_proto/HttpGatewayClient;->USER_AGENT Ljava/lang/String; ; sym.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.sfield_USER_AGENT:Ljava_lang_String
+│                                                                      ; 0x94dc8 ; "p\x11B\x17\xfeo"
+│           0x0034248c      6e30dbb82804   invoke-virtual {v8, v2, v4}, Ljava/net/URLConnection.setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V ; 0xb8db
+│           0x00342492      13020e00       const/16 v2, 0x0e
+│           0x00342496      23228820       new-array v2, v2, [B
+│           0x0034249a      26022d010000   fill-array-data v2, 0x003426fc
+│           0x003424a0      23148820       new-array v4, v1, [B
+│           0x003424a4      260434010000   fill-array-data v4, 0x00342714 ; SourceFile:60
+│           0x003424aa      6e30c2022304   invoke-virtual {v3, v2, v4}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x003424b0      0c02           move-result-object v2
+│           0x003424b2      2193           array-length v3, v9
+│           0x003424b4      7110eeb70300   invoke-static {v3}, Ljava/lang/String.valueOf(I)Ljava/lang/String; ; 0xb7ee
+│           0x003424ba      0c03           move-result-object v3       ; SourceFile:62
+│           0x003424bc      6e30dbb82803   invoke-virtual {v8, v2, v3}, Ljava/net/URLConnection.setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V ; 0xb8db
+│           0x003424c2      13021027       const/16 v2, 0x2710         ; '\x10''
+│           0x003424c6      6e20d7b82800   invoke-virtual {v8, v2}, Ljava/net/URLConnection.setConnectTimeout(I)V ; 0xb8d7
+│           0x003424cc      13023075       const/16 v2, 0x7530         ; '0u'
+│           0x003424d0      6e20dab82800   invoke-virtual {v8, v2}, Ljava/net/URLConnection.setReadTimeout(I)V ; 0xb8da
+│           0x003424d6      6e10d5b80800   invoke-virtual {v8}, Ljava/net/URLConnection.getOutputStream()Ljava/io/OutputStream; ; 0xb8d5
+│           0x003424dc      0c02           move-result-object v2
+│           0x003424de      6e2043b69200   invoke-virtual {v2, v9}, Ljava/io/OutputStream.write([B)V ; 0xb643
+│           0x003424e4      6e1041b60200   invoke-virtual {v2}, Ljava/io/OutputStream.flush()V ; 0xb641
+│           0x003424ea      6e1040b60200   invoke-virtual {v2}, Ljava/io/OutputStream.close()V ; 0xb640
+│           0x003424f0      6e10a6b80800   invoke-virtual {v8}, Ljava/net/HttpURLConnection.getResponseCode()I ; 0xb8a6
+│           0x003424f6      0a09           move-result v9
+│           0x003424f8      1302c800       const/16 v2, 0xc8
+│       ┌─< 0x003424fc      32298a00       if-eq v9, v2, 0x00342610    ; SourceFile:75
+│       │   0x00342500      1a020000       const-string v2, 0x55a7b6   ; SourceFile:78
+│       │   0x00342504      6e10a5b80800   invoke-virtual {v8}, Ljava/net/HttpURLConnection.getErrorStream()Ljava/io/InputStream; ; 0xb8a5 ; SourceFile:79
+│       │   0x0034250a      0c03           move-result-object v3
+│      ┌──< 0x0034250c      38033c00       if-eqz v3, 0x00342584
+│      ││   0x00342510      2202e516       new-instance v2, Ljava/io/ByteArrayOutputStream; ; 0x44768
+│      ││   0x00342514      7010cdb50200   invoke-direct {v2}, Ljava/io/ByteArrayOutputStream.<init>()V ; 0xb5cd
+│      ││   0x0034251a      13040004       const/16 v4, 0x400          ; SourceFile:85
+│      ││   0x0034251e      23448820       new-array v4, v4, [B
+│      ││   ; CODE XREF from method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.sendHttpRequest_Ljava_lang_String__B__B @ 0x342536
+│     ┌───> 0x00342522      6e202ab64300   invoke-virtual {v3, v4}, Ljava/io/InputStream.read([B)I ; 0xb62a ; SourceFile:86
+│     ╎││   0x00342528      0a05           move-result v5
+│     ╎││   0x0034252a      12f6           const/4 v6, 0xf
+│    ┌────< 0x0034252c      32650600       if-eq v5, v6, 0x00342538
+│    │╎││   0x00342530      6e40d3b54250   invoke-virtual {v2, v4, v0, v5}, Ljava/io/ByteArrayOutputStream.write([BII)V ; 0xb5d3
+│    │└───< 0x00342536      28f6           goto 0x00342522
+│    └────> 0x00342538      22004217       new-instance v0, Ljava/lang/String; ; 0x448dc
+│      ││   0x0034253c      6e10d1b50200   invoke-virtual {v2}, Ljava/io/ByteArrayOutputStream.toByteArray()[B ; 0xb5d1
+│      ││   0x00342542      0c02           move-result-object v2
+│      ││   0x00342544      1254           const/4 v4, 0x5
+│      ││   0x00342546      23448820       new-array v4, v4, [B
+│      ││   0x0034254a      2604e9000000   fill-array-data v4, 0x00342724
+│      ││   0x00342550      23158820       new-array v5, v1, [B
+│      ││   0x00342554      2605ec000000   fill-array-data v5, 0x00342734
+│      ││   0x0034255a      6206ef00       sget-object v6, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│      ││                                                              ; 0x70208 ; u"as\ub6b1"
+│      ││   0x0034255e      6e30c2024605   invoke-virtual {v6, v4, v5}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│      ││   0x00342564      0c04           move-result-object v4
+│      ││   0x00342566      7030b1b72004   invoke-direct {v0, v2, v4}, Ljava/lang/String.<init>([BLjava/lang/String;)V ; 0xb7b1
+│      ││   0x0034256c      0702           move-object v2, v0
+│     ┌───< 0x0034256e      280b           goto 0x00342584
+..
+│     │││   ; CODE XREF from method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.sendHttpRequest_Ljava_lang_String__B__B @ 0x34256e
+│    ┌└└──> 0x00342584      38030500       if-eqz v3, 0x0034258e
+│    │  │   0x00342588      6e1028b60300   invoke-virtual {v3}, Ljava/io/InputStream.close()V ; 0xb628
+│    └────> 0x0034258e      2200f416       new-instance v0, Ljava/io/IOException; ; 0x447a4
+│       │   0x00342592      22034417       new-instance v3, Ljava/lang/StringBuilder; ; 0x448e4
+│       │   0x00342596      7010f2b70300   invoke-direct {v3}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+│       │   0x0034259c      13041f00       const/16 v4, 0x1f
+│       │   0x003425a0      23448820       new-array v4, v4, [B
+│       │   0x003425a4      2604cc000000   fill-array-data v4, 0x00342744
+│       │   0x003425aa      23158820       new-array v5, v1, [B
+│       │   0x003425ae      2605db000000   fill-array-data v5, 0x0034276c
+│       │   0x003425b4      6206ef00       sget-object v6, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│       │                                                              ; 0x70208 ; u"as\ub6b1"
+│       │   0x003425b8      6e30c2024605   invoke-virtual {v6, v4, v5}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│       │   0x003425be      0c04           move-result-object v4
+│       │   0x003425c0      6e20feb74300   invoke-virtual {v3, v4}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│       │   0x003425c6      0c03           move-result-object v3
+│       │   0x003425c8      6e20f9b79300   invoke-virtual {v3, v9}, Ljava/lang/StringBuilder.append(I)Ljava/lang/StringBuilder; ; 0xb7f9
+│       │   0x003425ce      0c09           move-result-object v9
+│       │   0x003425d0      13030900       const/16 v3, 0x09
+│       │   0x003425d4      23338820       new-array v3, v3, [B
+│       │   0x003425d8      2603ce000000   fill-array-data v3, 0x0034277c
+│       │   0x003425de      23118820       new-array v1, v1, [B
+│       │   0x003425e2      2601d3000000   fill-array-data v1, 0x00342790
+│       │   0x003425e8      6e30c2023601   invoke-virtual {v6, v3, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│       │   0x003425ee      0c01           move-result-object v1
+│       │   0x003425f0      6e20feb71900   invoke-virtual {v9, v1}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│       │   0x003425f6      0c09           move-result-object v9
+│       │   0x003425f8      6e20feb72900   invoke-virtual {v9, v2}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│       │   0x003425fe      0c09           move-result-object v9
+│       │   0x00342600      6e100eb80900   invoke-virtual {v9}, Ljava/lang/StringBuilder.toString()Ljava/lang/String; ; 0xb80e
+│       │   0x00342606      0c09           move-result-object v9
+│       │   0x00342608      702021b69000   invoke-direct {v0, v9}, Ljava/io/IOException.<init>(Ljava/lang/String;)V ; 0xb621
+│       │   0x0034260e      2700           throw v0
+│       └─> 0x00342610      6e10d4b80800   invoke-virtual {v8}, Ljava/net/URLConnection.getInputStream()Ljava/io/InputStream; ; 0xb8d4
+│           0x00342616      0c09           move-result-object v9
+│           0x00342618      2201e516       new-instance v1, Ljava/io/ByteArrayOutputStream; ; 0x44768
+│           0x0034261c      7010cdb50100   invoke-direct {v1}, Ljava/io/ByteArrayOutputStream.<init>()V ; 0xb5cd
+│           0x00342622      13020020       const/16 v2, 0x2000
+│           0x00342626      23228820       new-array v2, v2, [B
+│           ; CODE XREF from method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.sendHttpRequest_Ljava_lang_String__B__B @ 0x34263e
+│       ┌─> 0x0034262a      6e202ab62900   invoke-virtual {v9, v2}, Ljava/io/InputStream.read([B)I ; 0xb62a
+│       ╎   0x00342630      0a03           move-result v3
+│       ╎   0x00342632      12f4           const/4 v4, 0xf
+│      ┌──< 0x00342634      32430600       if-eq v3, v4, 0x00342640
+│      │╎   0x00342638      6e40d3b52130   invoke-virtual {v1, v2, v0, v3}, Ljava/io/ByteArrayOutputStream.write([BII)V ; 0xb5d3
+│      │└─< 0x0034263e      28f6           goto 0x0034262a
+│      └──> 0x00342640      6e10d1b50100   invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream.toByteArray()[B ; 0xb5d1
+│           0x00342646      0c00           move-result-object v0
+│           0x00342648      6e1028b60900   invoke-virtual {v9}, Ljava/io/InputStream.close()V ; 0xb628
+│           0x0034264e      6e10a4b80800   invoke-virtual {v8}, Ljava/net/HttpURLConnection.disconnect()V ; 0xb8a4
+│           0x00342654      1100           return-object v0

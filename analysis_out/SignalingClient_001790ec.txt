@@ -1,0 +1,30 @@
+            ;-- LIlIlIIlIII1/llllIllIl1.method.llllIIIIll1(Lc13/nim5/ez8/h5_proto/signaling/CheckSignalingPluginStartRequest;)Lc13/nim5/ez8/h5_proto/signaling/CheckSignalingPluginStartResponse;:
+            ; CALL XREF from method.public.LIlIlIIlIII1_lIIIIlllllIlll1_lIIIIlllllIlll1.LIlIlIIlIII1_lIIIIlllllIlll1_lIIIIlllllIlll1.method.run__V @ 0x177360
+┌ 104: method.public.LIlIlIIlIII1_llllIllIl1.LIlIlIIlIII1_llllIllIl1.method.llllIIIIll1_Lc13_nim5_ez8_h5_proto_signaling_CheckSignalingPluginStartRequest__Lc13_nim5_ez8_h5_proto_signaling_CheckSignalingPluginStartResponse_ ();
+│           0x001790ec      6200de00       sget-object v0, LIlIlIIlIII1/llllIllIl1;->IllIIlIIII1 Ljava/lang/String; ; SourceFile:1 ; sym.LIlIlIIlIII1_llllIllIl1.sfield_IllIIlIIII1:Ljava_lang_String
+│                                                                      ; 0x70180 ; "U"
+│           0x001790f0      13011f00       const/16 v1, 0x1f
+│           0x001790f4      23118820       new-array v1, v1, [B
+│           0x001790f8      26012e000000   fill-array-data v1, 0x0017915c
+│           0x001790fe      13020800       const/16 v2, 0x08
+│           0x00179102      23238820       new-array v3, v2, [B        ; SourceFile:3
+│           0x00179106      26033b000000   fill-array-data v3, 0x00179184
+│           0x0017910c      6204ef00       sget-object v4, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x00179110      6e30c2021403   invoke-virtual {v4, v1, v3}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00179116      0c01           move-result-object v1
+│           0x00179118      7120070d1000   invoke-static {v0, v1}, Landroid/util/Log.d(Ljava/lang/String;Ljava/lang/String;)I ; 0xd07
+│           0x0017911e      5450e000       iget-object v0, v5, LIlIlIIlIII1/llllIllIl1;->llllIIIIll1 LIlIlIIlIII1/llllIIIIll1;
+│           0x00179122      13012100       const/16 v1, 0x21           ; '!'
+│           0x00179126      23118820       new-array v1, v1, [B
+│           0x0017912a      260131000000   fill-array-data v1, 0x00179194
+│           0x00179130      23228820       new-array v2, v2, [B
+│           0x00179134      260242000000   fill-array-data v2, 0x001791c0
+│           0x0017913a      6e30c2021402   invoke-virtual {v4, v1, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00179140      0c01           move-result-object v1
+│           0x00179142      1c027a11       const-class v2, Lc13/nim5/ez8/h5_proto/signaling/CheckSignalingPluginStartResponse; ; str.__DLkotlin_jvm_functions_Function1__Ljava_lang_Double_
+│                                                                      ; 0x611907 ; "6([DLkotlin/jvm/functions/Function1;)Ljava/lang/Double;"
+│           0x00179146      6e40da011026   invoke-virtual {v0, v1, v6, v2}, LIlIlIIlIII1/llllIIIIll1.llllIIIIll1(Ljava/lang/String;LlIllIIIlIl1/IlIllll1;Ljava/lang/Class;)LlIllIIIlIl1/IlIllll1; ; 0x1da ; method.public.LIlIlIIlIII1_llllIIIIll1.LIlIlIIlIII1_llllIIIIll1.method.llllIIIIll1_Ljava_lang_String_LlIllIIIlIl1_IlIllll1_Ljava_lang_Class__LlIllIIIlIl1_IlIllll1_
+│           0x0017914c      0c06           move-result-object v6
+│           0x0017914e      1f067a11       check-cast v6, Lc13/nim5/ez8/h5_proto/signaling/CheckSignalingPluginStartResponse;
+│           0x00179152      1106           return-object v6

@@ -1,0 +1,23 @@
+            ;-- LIIIlIllIlI1/IllIIlIIII1$llllIIIIll1.method.onImageAvailable(Landroid/media/ImageReader;)V:
+┌ 70: method.public.LIIIlIllIlI1_IllIIlIIII1_llllIIIIll1.LIIIlIllIlI1_IllIIlIIII1_llllIIIIll1.method.onImageAvailable_Landroid_media_ImageReader__V ();
+│           0x0016a57c      6e10190a0700   invoke-virtual {v7}, Landroid/media/ImageReader.acquireLatestImage()Landroid/media/Image; ; 0xa19 ; SourceFile:1
+│           0x0016a582      0c07           move-result-object v7       ; SourceFile:3
+│       ┌─< 0x0016a584      38076b00       if-eqz v7, 0x0016a65a
+│       │   0x0016a588      711014000700   invoke-static {v7}, LIIIlIllIlI1/IllIIlIIII1.llllIIIIll1(Landroid/media/Image;)Landroid/graphics/Bitmap; ; 0x14 ; method.static.public.synthetic.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1_Landroid_media_Image__Landroid_graphics_Bitmap_
+│       │   0x0016a58e      0c00           move-result-object v0       ; SourceFile:6
+│       │   0x0016a590      6e10150a0700   invoke-virtual {v7}, Landroid/media/Image.close()V ; 0xa15
+│       │   0x0016a596      54670500       iget-object v7, v6, LIIIlIllIlI1/IllIIlIIII1$llllIIIIll1;->llllIIIIll1 LIIIlIllIlI1/IlIlllIIlI1;
+│       │   0x0016a59a      6e1089b70700   invoke-virtual {v7}, Ljava/lang/Object.getClass()Ljava/lang/Class; ; 0xb789
+│       │   0x0016a5a0      1c070b00       const-class v7, LIIIlIllIlI1/IllIIlIIII1; ; 0x55a91c
+│       │   0x0016a5a4      1d07           monitor-enter v7            ; SourceFile:17
+│       │   0x0016a5a6      54610400       iget-object v1, v6, LIIIlIllIlI1/IllIIlIIII1$llllIIIIll1;->lIIIIlllllIlll1 LIIIlIllIlI1/IllIIlIIII1;
+│       │   0x0016a5aa      54120800       iget-object v2, v1, LIIIlIllIlI1/IllIIlIIII1;->IllIIlIIII1 Landroid/graphics/Bitmap;
+│       │   0x0016a5ae      6e2016002100   invoke-virtual {v1, v2}, LIIIlIllIlI1/IllIIlIIII1.llllIIIIll1(Landroid/graphics/Bitmap;)V ; 0x16 ; method.public.final.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1_Landroid_graphics_Bitmap__V
+│       │   0x0016a5b4      1e07           monitor-exit v7
+│       │   0x0016a5b6      54670400       iget-object v7, v6, LIIIlIllIlI1/IllIIlIIII1$llllIIIIll1;->lIIIIlllllIlll1 LIIIlIllIlI1/IllIIlIIII1;
+│       │   0x0016a5ba      5b700800       iput-object v0, v7, LIIIlIllIlI1/IllIIlIIII1;->IllIIlIIII1 Landroid/graphics/Bitmap; ; sym.LIIIlIllIlI1_IllIIlIIII1.ifield_IllIIlIIII1:Landroid_graphics_Bitmap
+│       │                                                              ; 0x6fad0
+│      ┌──< 0x0016a5be      284e           goto 0x0016a65a
+..
+│      ││   ; CODE XREF from method.public.LIIIlIllIlI1_IllIIlIIII1_llllIIIIll1.LIIIlIllIlI1_IllIIlIIII1_llllIIIIll1.method.onImageAvailable_Landroid_media_ImageReader__V @ 0x16a5be
+│      └└─> 0x0016a65a      0e00           return-void

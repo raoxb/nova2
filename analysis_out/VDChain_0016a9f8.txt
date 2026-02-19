@@ -1,0 +1,101 @@
+            ;-- LIIIlIllIlI1/IllIIlIIII1.method.<init>(Landroid/content/Context;FLIIIlIllIlI1/IlIlllIIlI1;)V:
+            ; CALL XREF from method.public.LlIllIlIll1_llllIllIl1.LlIllIlIll1_llllIllIl1.method.llllIIIIll1__V @ 0x4d86ce
+┌ 352: method.public.constructor.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method._init__Landroid_content_Context_FLIIIlIllIlI1_IlIlllIIlI1__V ();
+│           0x0016a9f8      701086b70b00   invoke-direct {v11}, Ljava/lang/Object.<init>()V ; 0xb786 ; SourceFile:1
+│           0x0016a9fe      1270           const/4 v0, 0x7
+│           0x0016aa00      23008820       new-array v0, v0, [B
+│           0x0016aa04      2600aa000000   fill-array-data v0, 0x0016ab60
+│           0x0016aa0a      13010800       const/16 v1, 0x08
+│           0x0016aa0e      23128820       new-array v2, v1, [B        ; SourceFile:4
+│           0x0016aa12      2602ab000000   fill-array-data v2, 0x0016ab70
+│           0x0016aa18      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x0016aa1c      6e30c2020302   invoke-virtual {v3, v0, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x0016aa22      0c00           move-result-object v0       ; SourceFile:7
+│           0x0016aa24      6e209c050c00   invoke-virtual {v12, v0}, Landroid/content/Context.getSystemService(Ljava/lang/String;)Ljava/lang/Object; ; 0x59c
+│           0x0016aa2a      0c00           move-result-object v0
+│           0x0016aa2c      0704           move-object v4, v0
+│           0x0016aa2e      1f048201       check-cast v4, Landroid/hardware/display/DisplayManager;
+│           0x0016aa32      6e1097050c00   invoke-virtual {v12}, Landroid/content/Context.getResources()Landroid/content/res/Resources; ; 0x597
+│           0x0016aa38      0c0c           move-result-object v12
+│           0x0016aa3a      6e10f2060c00   invoke-virtual {v12}, Landroid/content/res/Resources.getDisplayMetrics()Landroid/util/DisplayMetrics; ; 0x6f2
+│           0x0016aa40      0c0c           move-result-object v12
+│           0x0016aa42      52c05802       iget v0, v12, Landroid/util/DisplayMetrics;->widthPixels I
+│           0x0016aa46      8200           int-to-float v0, v0
+│           0x0016aa48      c8d0           mul-float/2addr v0, v13
+│           0x0016aa4a      8706           float-to-int v6, v0
+│           0x0016aa4c      52c05602       iget v0, v12, Landroid/util/DisplayMetrics;->heightPixels I
+│           0x0016aa50      8200           int-to-float v0, v0
+│           0x0016aa52      c8d0           mul-float/2addr v0, v13
+│           0x0016aa54      8707           float-to-int v7, v0
+│           0x0016aa56      52cc5502       iget v12, v12, Landroid/util/DisplayMetrics;->densityDpi I ; SourceFile:20
+│           0x0016aa5a      82cc           int-to-float v12, v12       ; SourceFile:21
+│           0x0016aa5c      c8dc           mul-float/2addr v12, v13
+│           0x0016aa5e      87c8           float-to-int v8, v12
+│       ┌─< 0x0016aa60      38066600       if-eqz v6, 0x0016ab2c
+│      ┌──< 0x0016aa64      38076400       if-eqz v7, 0x0016ab2c
+│     ┌───< 0x0016aa68      38086200       if-eqz v8, 0x0016ab2c
+│     │││   0x0016aa6c      120c           const/4 v12, 0
+│     │││   0x0016aa6e      2d0c0d0c       cmpl-float v12, v13, v12
+│    ┌────< 0x0016aa72      380c5d00       if-eqz v12, 0x0016ab2c
+│    ││││   0x0016aa76      121c           const/4 v12, 0x1
+│    ││││   0x0016aa78      123d           const/4 v13, 0x3
+│    ││││   0x0016aa7a      71401c0a76dc   invoke-static {v6, v7, v12, v13}, Landroid/media/ImageReader.newInstance(IIII)Landroid/media/ImageReader; ; 0xa1c
+│    ││││   0x0016aa80      0c0c           move-result-object v12
+│    ││││   0x0016aa82      5bbc0b00       iput-object v12, v11, LIIIlIllIlI1/IllIIlIIII1;->llllIllIl1 Landroid/media/ImageReader; ; sym.LIIIlIllIlI1_IllIIlIIII1.ifield_llllIllIl1:Landroid_media_ImageReader
+│    ││││                                                              ; 0x6fae8
+│    ││││   0x0016aa86      6e101b0a0c00   invoke-virtual {v12}, Landroid/media/ImageReader.getSurface()Landroid/view/Surface; ; 0xa1b ; SourceFile:47
+│    ││││   0x0016aa8c      0c09           move-result-object v9
+│   ┌─────< 0x0016aa8e      380e3800       if-eqz v14, 0x0016aafe
+│   │││││   0x0016aa92      620c0600       sget-object v12, LIIIlIllIlI1/IllIIlIIII1;->IlIllIlllIllI1 Landroid/os/HandlerThread; ; SourceFile:49 ; sym.LIIIlIllIlI1_IllIIlIIII1.sfield_IlIllIlllIllI1:Landroid_os_HandlerThread
+│   │││││                                                              ; 0x6fac0
+│  ┌──────< 0x0016aa96      390c2800       if-nez v12, 0x0016aae6
+│  ││││││   0x0016aa9a      220ccd01       new-instance v12, Landroid/os/HandlerThread; ; 0x3f308
+│  ││││││   0x0016aa9e      126d           const/4 v13, 0x6
+│  ││││││   0x0016aaa0      23dd8820       new-array v13, v13, [B      ; SourceFile:50
+│  ││││││   0x0016aaa4      260d6a000000   fill-array-data v13, 0x0016ab80 ; SourceFile:51
+│  ││││││   0x0016aaaa      23108820       new-array v0, v1, [B
+│  ││││││   0x0016aaae      26006d000000   fill-array-data v0, 0x0016ab90
+│  ││││││   0x0016aab4      6e30c202d300   invoke-virtual {v3, v13, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│  ││││││   0x0016aaba      0c0d           move-result-object v13
+│  ││││││   0x0016aabc      7020c70adc00   invoke-direct {v12, v13}, Landroid/os/HandlerThread.<init>(Ljava/lang/String;)V ; 0xac7
+│  ││││││   0x0016aac2      690c0600       sput-object v12, LIIIlIllIlI1/IllIIlIIII1;->IlIllIlllIllI1 Landroid/os/HandlerThread; ; sym.LIIIlIllIlI1_IllIIlIIII1.sfield_IlIllIlllIllI1:Landroid_os_HandlerThread
+│  ││││││                                                              ; 0x6fac0
+│  ││││││   0x0016aac6      6e1030b80c00   invoke-virtual {v12}, Ljava/lang/Thread.start()V ; 0xb830
+│  ││││││   0x0016aacc      220ccc01       new-instance v12, Landroid/os/Handler; ; 0x3f304
+│  ││││││   0x0016aad0      620d0600       sget-object v13, LIIIlIllIlI1/IllIIlIIII1;->IlIllIlllIllI1 Landroid/os/HandlerThread; ; sym.LIIIlIllIlI1_IllIIlIIII1.sfield_IlIllIlllIllI1:Landroid_os_HandlerThread
+│  ││││││                                                              ; 0x6fac0
+│  ││││││   0x0016aad4      6e10c90a0d00   invoke-virtual {v13}, Landroid/os/HandlerThread.getLooper()Landroid/os/Looper; ; 0xac9
+│  ││││││   0x0016aada      0c0d           move-result-object v13
+│  ││││││   0x0016aadc      7020ae0adc00   invoke-direct {v12, v13}, Landroid/os/Handler.<init>(Landroid/os/Looper;)V ; 0xaae
+│  ││││││   0x0016aae2      690c0c00       sput-object v12, LIIIlIllIlI1/IllIIlIIII1;->llllllIlIIIlll1 Landroid/os/Handler; ; sym.LIIIlIllIlI1_IllIIlIIII1.sfield_llllllIlIIIlll1:Landroid_os_Handler
+│  ││││││                                                              ; 0x6faf0
+│  └──────> 0x0016aae6      54bc0b00       iget-object v12, v11, LIIIlIllIlI1/IllIIlIIII1;->llllIllIl1 Landroid/media/ImageReader;
+│   │││││   0x0016aaea      220d0a00       new-instance v13, LIIIlIllIlI1/IllIIlIIII1$llllIIIIll1; ; 0x3ebfc
+│   │││││   0x0016aaee      70300a00bd0e   invoke-direct {v13, v11, v14}, LIIIlIllIlI1/IllIIlIIII1$llllIIIIll1.<init>(LIIIlIllIlI1/IllIIlIIII1;LIIIlIllIlI1/IlIlllIIlI1;)V ; 0xa ; method.public.constructor.LIIIlIllIlI1_IllIIlIIII1_llllIIIIll1.LIIIlIllIlI1_IllIIlIIII1_llllIIIIll1.method._init__LIIIlIllIlI1_IllIIlIIII1_LIIIlIllIlI1_IlIlllIIlI1__V
+│   │││││   0x0016aaf4      620e0c00       sget-object v14, LIIIlIllIlI1/IllIIlIIII1;->llllllIlIIIlll1 Landroid/os/Handler; ; sym.LIIIlIllIlI1_IllIIlIIII1.sfield_llllllIlIIIlll1:Landroid_os_Handler
+│   │││││                                                              ; 0x6faf0
+│   │││││   0x0016aaf8      6e301d0adc0e   invoke-virtual {v12, v13, v14}, Landroid/media/ImageReader.setOnImageAvailableListener(Landroid/media/ImageReader$OnImageAvailableListener;Landroid/os/Handler;)V ; 0xa1d
+│   └─────> 0x0016aafe      124c           const/4 v12, 0x4
+│    ││││   0x0016ab00      23cc8820       new-array v12, v12, [B
+│    ││││   0x0016ab04      260c4a000000   fill-array-data v12, 0x0016aba0
+│    ││││   0x0016ab0a      231d8820       new-array v13, v1, [B
+│    ││││   0x0016ab0e      260d4b000000   fill-array-data v13, 0x0016abac
+│    ││││   0x0016ab14      6e30c202c30d   invoke-virtual {v3, v12, v13}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│    ││││   0x0016ab1a      0c05           move-result-object v5
+│    ││││   0x0016ab1c      122a           const/4 v10, 0x2
+│    ││││   0x0016ab1e      74077b090400   invoke-virtual/range {v4..v10}, Landroid/hardware/display/DisplayManager.createVirtualDisplay(Ljava/lang/String;IIILandroid/view/Surface;I)Landroid/hardware/display/VirtualDisplay;
+│    ││││   0x0016ab24      0c0c           move-result-object v12
+│    ││││   0x0016ab26      5bbc0a00       iput-object v12, v11, LIIIlIllIlI1/IllIIlIIII1;->llllIIIIll1 Landroid/hardware/display/VirtualDisplay; ; sym.LIIIlIllIlI1_IllIIlIIII1.ifield_llllIIIIll1:Landroid_hardware_display_VirtualDisplay
+│    ││││                                                              ; 0x6fae0
+│    ││││   0x0016ab2a      0e00           return-void
+│    └└└└─> 0x0016ab2c      220c1400       new-instance v12, LIIIlIllIlI1/llllIllIl1; ; 0x3ec24
+│           0x0016ab30      130d3c00       const/16 v13, 0x3c          ; '<'
+│           0x0016ab34      23dd8820       new-array v13, v13, [B
+│           0x0016ab38      260d3e000000   fill-array-data v13, 0x0016abbc
+│           0x0016ab3e      231e8820       new-array v14, v1, [B
+│           0x0016ab42      260e5b000000   fill-array-data v14, 0x0016ac00
+│           0x0016ab48      6e30c202d30e   invoke-virtual {v3, v13, v14}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x0016ab4e      0c0d           move-result-object v13
+│           0x0016ab50      70204200dc00   invoke-direct {v12, v13}, LIIIlIllIlI1/llllIllIl1.<init>(Ljava/lang/String;)V ; 0x42 ; method.public.constructor.LIIIlIllIlI1_llllIllIl1.LIIIlIllIlI1_llllIllIl1.method._init__Ljava_lang_String__V
+│           0x0016ab56      270c           throw v12

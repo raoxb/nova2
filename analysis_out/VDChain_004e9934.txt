@@ -1,0 +1,6 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda2.method.onPixelCopyFinished(I)V:
+┌ 16: method.public.final.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda2.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda2.method.onPixelCopyFinished_I_V ();
+│           0x004e9934      5420ad84       iget-object v0, v2, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda2;->f$0 Lkotlin/jvm/internal/Ref$BooleanRef; ; D8$$SyntheticClass:0
+│           0x004e9938      5421ae84       iget-object v1, v2, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda2;->f$1 Ljava/util/concurrent/CountDownLatch;
+│           0x004e993c      7130cefb1003   invoke-static {v0, v1, v3}, LllIIIIlIlllIII1/llllIllIl1.llllIIIIll1(Lkotlin/jvm/internal/Ref$BooleanRef;Ljava/util/concurrent/CountDownLatch;I)V ; 0xfbce ; method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_Lkotlin_jvm_internal_Ref_BooleanRef_Ljava_util_concurrent_CountDownLatch_I_V
+│           0x004e9942      0e00           return-void

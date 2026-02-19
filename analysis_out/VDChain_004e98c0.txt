@@ -1,0 +1,5 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda0.method.onFrame(Lorg/webrtc/VideoFrame;)V:
+┌ 12: method.public.final.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda0.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda0.method.onFrame_Lorg_webrtc_VideoFrame__V ();
+│           0x004e98c0      5410ab84       iget-object v0, v1, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda0;->f$0 LllIIIIlIlllIII1/llllIllIl1; ; D8$$SyntheticClass:0
+│           0x004e98c4      7120d1fb2000   invoke-static {v0, v2}, LllIIIIlIlllIII1/llllIllIl1.llllIIIIll1(LllIIIIlIlllIII1/llllIllIl1;Lorg/webrtc/VideoFrame;)V ; 0xfbd1 ; method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_LllIIIIlIlllIII1_llllIllIl1_Lorg_webrtc_VideoFrame__V
+│           0x004e98ca      0e00           return-void

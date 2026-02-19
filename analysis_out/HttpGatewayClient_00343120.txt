@@ -1,0 +1,53 @@
+            ;-- Lc13/nim5/ez8/h5_proto/HttpGatewayClient.method.<init>(Ljava/lang/String;IZ)V:
+            ; CALL XREF from method.public.constructor.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method._init__Ljava_lang_String_IZ_V @ 0x34127e
+            ; CALL XREF from method.public.constructor.Lc13_nim5_ez8_h5_proto_H5Lite.Lc13_nim5_ez8_h5_proto_H5Lite.method._init__Ljava_lang_String_IZ_V @ 0x341f8e
+┌ 176: method.public.constructor.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method._init__Ljava_lang_String_IZ_V ();
+│           0x00343120      701086b70400   invoke-direct {v4}, Ljava/lang/Object.<init>()V ; 0xb786 ; SourceFile:40
+│           0x00343126      22004417       new-instance v0, Ljava/lang/StringBuilder; ; 0x448e4
+│           0x0034312a      7010f2b70000   invoke-direct {v0}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+│           0x00343130      13010800       const/16 v1, 0x08
+│       ┌─< 0x00343134      38071300       if-eqz v7, 0x0034315a
+│       │   0x00343138      23178820       new-array v7, v1, [B
+│       │   0x0034313c      26074a000000   fill-array-data v7, 0x003431d8
+│       │   0x00343142      23128820       new-array v2, v1, [B
+│       │   0x00343146      26024d000000   fill-array-data v2, 0x003431e8
+│       │   0x0034314c      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│       │                                                              ; 0x70208 ; u"as\ub6b1"
+│       │   0x00343150      6e30c2027302   invoke-virtual {v3, v7, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│       │   0x00343156      0c07           move-result-object v7
+│      ┌──< 0x00343158      2812           goto 0x0034317c
+│      │└─> 0x0034315a      1277           const/4 v7, 0x7
+│      │    0x0034315c      23778820       new-array v7, v7, [B
+│      │    0x00343160      260748000000   fill-array-data v7, 0x003431f8
+│      │    0x00343166      23128820       new-array v2, v1, [B
+│      │    0x0034316a      26024b000000   fill-array-data v2, 0x00343208
+│      │    0x00343170      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│      │                                                               ; 0x70208 ; u"as\ub6b1"
+│      │    0x00343174      6e30c2027302   invoke-virtual {v3, v7, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│      │    0x0034317a      0c07           move-result-object v7
+│      │    ; CODE XREF from method.public.constructor.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method._init__Ljava_lang_String_IZ_V @ 0x343158
+│      └──> 0x0034317c      6e20feb77000   invoke-virtual {v0, v7}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│           0x00343182      0c07           move-result-object v7
+│           0x00343184      6e20feb75700   invoke-virtual {v7, v5}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│           0x0034318a      0c05           move-result-object v5
+│           0x0034318c      1217           const/4 v7, 0x1
+│           0x0034318e      23778820       new-array v7, v7, [B
+│           0x00343192      1200           const/4 v0, 0
+│           0x00343194      1302c7ff       const/16 v2, 0xffc7
+│           0x00343198      4f020700       aput-byte v2, v7, v0        ; sym.LIIIlIllIlI1_IllIIlIIII1.sfield_IlIlllIIlI1:Ljava_lang_String
+│                                                                      ; 0x6fac8
+│           0x0034319c      23108820       new-array v0, v1, [B
+│           0x003431a0      260038000000   fill-array-data v0, 0x00343218
+│           0x003431a6      6201ef00       sget-object v1, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x003431aa      6e30c2027100   invoke-virtual {v1, v7, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x003431b0      0c07           move-result-object v7
+│           0x003431b2      6e20feb77500   invoke-virtual {v5, v7}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+│           0x003431b8      0c05           move-result-object v5
+│           0x003431ba      6e20f9b76500   invoke-virtual {v5, v6}, Ljava/lang/StringBuilder.append(I)Ljava/lang/StringBuilder; ; 0xb7f9
+│           0x003431c0      0c05           move-result-object v5
+│           0x003431c2      6e100eb80500   invoke-virtual {v5}, Ljava/lang/StringBuilder.toString()Ljava/lang/String; ; 0xb80e
+│           0x003431c8      0c05           move-result-object v5
+│           0x003431ca      5b45684a       iput-object v5, v4, Lc13/nim5/ez8/h5_proto/HttpGatewayClient;->baseUrl Ljava/lang/String; ; sym.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.ifield_baseUrl:Ljava_lang_String
+│                                                                      ; 0x94dd0 ; "p\x11B\x17\xb6\x82"
+│           0x003431ce      0e00           return-void

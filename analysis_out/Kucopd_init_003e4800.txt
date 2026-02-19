@@ -1,0 +1,9 @@
+            ;-- Lcom/nied/lduvv/Kucopd.method.init(Landroid/content/Context;Ljava/lang/String;)V:
+            ; CALL XREF from method.protected.Lcom_nied_MainActivity.Lcom_nied_MainActivity.method.onCreate_Landroid_os_Bundle__V @ 0x3e2900
+┌ 28: method.static.public.Lcom_nied_lduvv_Kucopd.Lcom_nied_lduvv_Kucopd.method.init_Landroid_content_Context_Ljava_lang_String__V ();
+│           0x003e4800      22004817       new-instance v0, Ljava/lang/Thread; ; SourceFile:1 ; 0x448f4
+│           0x003e4804      2201d516       new-instance v1, Lcom/nied/lduvv/Kucopd$llllIIIIll1; ; 0x44728
+│           0x003e4808      7030bcb53102   invoke-direct {v1, v3, v2}, Lcom/nied/lduvv/Kucopd$llllIIIIll1.<init>(Ljava/lang/String;Landroid/content/Context;)V ; 0xb5bc ; method.public.constructor.Lcom_nied_lduvv_Kucopd_llllIIIIll1.Lcom_nied_lduvv_Kucopd_llllIIIIll1.method._init__Ljava_lang_String_Landroid_content_Context__V
+│           0x003e480e      70201cb81000   invoke-direct {v0, v1}, Ljava/lang/Thread.<init>(Ljava/lang/Runnable;)V ; 0xb81c
+│           0x003e4814      6e1030b80000   invoke-virtual {v0}, Ljava/lang/Thread.start()V ; 0xb830
+│           0x003e481a      0e00           return-void

@@ -1,0 +1,52 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1.method.stopCapture()V:
+            ; CALL XREF from method.public.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.dispose__V @ 0x4eab8a
+┌ 190: method.public.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.stopCapture__V ();
+│           0x004ebe88      13001600       const/16 v0, 0x16
+│           0x004ebe8c      23018820       new-array v1, v0, [B
+│           0x004ebe90      26018e000000   fill-array-data v1, 0x004ebfb4
+│           0x004ebe96      13020800       const/16 v2, 0x08           ; SourceFile:2
+│           0x004ebe9a      23238820       new-array v3, v2, [B
+│           0x004ebe9e      260397000000   fill-array-data v3, 0x004ebfd4
+│           0x004ebea4      6204ef00       sget-object v4, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x004ebea8      6e30c2021403   invoke-virtual {v4, v1, v3}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004ebeae      13011200       const/16 v1, 0x12
+│           0x004ebeb2      23118820       new-array v1, v1, [B        ; SourceFile:11
+│           0x004ebeb6      260193000000   fill-array-data v1, 0x004ebfe4
+│           0x004ebebc      23238820       new-array v3, v2, [B        ; SourceFile:13
+│           0x004ebec0      26039c000000   fill-array-data v3, 0x004ec000
+│           0x004ebec6      6e30c2021403   invoke-virtual {v4, v1, v3}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004ebecc      2201ce1f       new-instance v1, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda5; ; SourceFile:18 ; 0x46b0c
+│           0x004ebed0      7020b9fb6100   invoke-direct {v1, v6}, LllIIIIlIlllIII1/llllIllIl1$$ExternalSyntheticLambda5.<init>(LllIIIIlIlllIII1/llllIllIl1;)V ; 0xfbb9 ; method.public.synthetic.constructor.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda5.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda5.method._init__LllIIIIlIlllIII1_llllIllIl1__V
+│           0x004ebed6      711021020100   invoke-static {v1}, LIlIlllIIlI1/lIIIIlllllIlll1.llllIIIIll1(Ljava/lang/Runnable;)V ; 0x221 ; method.static.public.LIlIlllIIlI1_lIIIIlllllIlll1.LIlIlllIIlI1_lIIIIlllllIlll1.method.llllIIIIll1_Ljava_lang_Runnable__V
+│           0x004ebedc      5461b884       iget-object v1, v6, LllIIIIlIlllIII1/llllIllIl1;->IlIlIIlIII1 Landroid/view/Surface;
+│       ┌─< 0x004ebee0      38010500       if-eqz v1, 0x004ebeea
+│       │   0x004ebee4      6e10590e0100   invoke-virtual {v1}, Landroid/view/Surface.release()V ; 0xe59
+│       └─> 0x004ebeea      1201           const/4 v1, 0
+│           0x004ebeec      5b61b884       iput-object v1, v6, LllIIIIlIlllIII1/llllIllIl1;->IlIlIIlIII1 Landroid/view/Surface; ; sym.LllIIIIlIlllIII1_llllIllIl1.ifield_IlIlIIlIII1:Landroid_view_Surface
+│                                                                      ; 0xb2050
+│           0x004ebef0      5463c084       iget-object v3, v6, LllIIIIlIlllIII1/llllIllIl1;->llllllIlIIIlll1 Landroid/media/ImageReader;
+│       ┌─< 0x004ebef4      38030500       if-eqz v3, 0x004ebefe
+│       │   0x004ebef8      6e101a0a0300   invoke-virtual {v3}, Landroid/media/ImageReader.close()V ; 0xa1a
+│       └─> 0x004ebefe      5b61c084       iput-object v1, v6, LllIIIIlIlllIII1/llllIllIl1;->llllllIlIIIlll1 Landroid/media/ImageReader; ; sym.LllIIIIlIlllIII1_llllIllIl1.ifield_llllllIlIIIlll1:Landroid_media_ImageReader
+│                                                                      ; 0xb2090
+│           0x004ebf02      5463bf84       iget-object v3, v6, LllIIIIlIlllIII1/llllIllIl1;->llllIllIl1 Landroid/hardware/display/VirtualDisplay;
+│       ┌─< 0x004ebf06      38030500       if-eqz v3, 0x004ebf10
+│       │   0x004ebf0a      6e1080090300   invoke-virtual {v3}, Landroid/hardware/display/VirtualDisplay.release()V ; 0x980
+│       └─> 0x004ebf10      5b61bf84       iput-object v1, v6, LllIIIIlIlllIII1/llllIllIl1;->llllIllIl1 Landroid/hardware/display/VirtualDisplay; ; SourceFile:33 ; sym.LllIIIIlIlllIII1_llllIllIl1.ifield_llllIllIl1:Landroid_hardware_display_VirtualDisplay
+│                                                                      ; 0xb2088
+│           0x004ebf14      5463b984       iget-object v3, v6, LllIIIIlIlllIII1/llllIllIl1;->IlIllIlllIllI1 Landroid/view/Surface; ; SourceFile:34
+│       ┌─< 0x004ebf18      38030500       if-eqz v3, 0x004ebf22
+│       │   0x004ebf1c      6e10590e0300   invoke-virtual {v3}, Landroid/view/Surface.release()V ; 0xe59
+│       └─> 0x004ebf22      5b61b984       iput-object v1, v6, LllIIIIlIlllIII1/llllIllIl1;->IlIllIlllIllI1 Landroid/view/Surface; ; sym.LllIIIIlIlllIII1_llllIllIl1.ifield_IlIllIlllIllI1:Landroid_view_Surface
+│                                                                      ; 0xb2058
+│           0x004ebf26      5461be84       iget-object v1, v6, LllIIIIlIlllIII1/llllIllIl1;->llllIIIIll1 Lorg/webrtc/SurfaceTextureHelper;
+│       ┌─< 0x004ebf2a      38010500       if-eqz v1, 0x004ebf34
+│       │   0x004ebf2e      6e1066fe0100   invoke-virtual {v1}, Lorg/webrtc/SurfaceTextureHelper.stopListening()V ; 0xfe66
+│       └─> 0x004ebf34      5461bc84       iget-object v1, v6, LllIIIIlIlllIII1/llllIllIl1;->lIIIIlllllIlll1 Lorg/webrtc/CapturerObserver;
+│       ┌─< 0x004ebf38      38013900       if-eqz v1, 0x004ebfaa
+│       │   0x004ebf3c      721027fe0100   invoke-interface {v1}, Lorg/webrtc/CapturerObserver.onCapturerStopped()V ; 0xfe27
+│      ┌──< 0x004ebf42      2834           goto 0x004ebfaa
+..
+│      ││   ; CODE XREF from method.public.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.stopCapture__V @ 0x4ebf42
+│      └└─> 0x004ebfaa      0e00           return-void

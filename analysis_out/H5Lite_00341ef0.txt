@@ -1,0 +1,17 @@
+            ;-- Lc13/nim5/ez8/h5_proto/H5Lite.method.<clinit>()V:
+┌ 56: method.static.constructor.Lc13_nim5_ez8_h5_proto_H5Lite.Lc13_nim5_ez8_h5_proto_H5Lite.method._clinit___V ();
+│           0x00341ef0      22006f11       new-instance v0, Lc13/nim5/ez8/h5_proto/H5Lite; ; SourceFile:1 ; 0x43190
+│           0x00341ef4      13010c00       const/16 v1, 0x0c
+│           0x00341ef8      23118820       new-array v1, v1, [B
+│           0x00341efc      260116000000   fill-array-data v1, 0x00341f30
+│           0x00341f02      13020800       const/16 v2, 0x08
+│           0x00341f06      23228820       new-array v2, v2, [B        ; SourceFile:3
+│           0x00341f0a      260219000000   fill-array-data v2, 0x00341f44
+│           0x00341f10      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x00341f14      6e30c2021302   invoke-virtual {v3, v1, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00341f1a      0c01           move-result-object v1
+│           0x00341f1c      702069861000   invoke-direct {v0, v1}, Lc13/nim5/ez8/h5_proto/H5Lite.<init>(Ljava/lang/String;)V ; 0x8669 ; method.public.constructor.Lc13_nim5_ez8_h5_proto_H5Lite.Lc13_nim5_ez8_h5_proto_H5Lite.method._init__Ljava_lang_String__V
+│           0x00341f22      6900634a       sput-object v0, Lc13/nim5/ez8/h5_proto/H5Lite;->INSTANCE Lc13/nim5/ez8/h5_proto/H5Lite; ; sym.Lc13_nim5_ez8_h5_proto_H5Lite.sfield_INSTANCE:Lc13_nim5_ez8_h5_proto_H5Lite
+│                                                                      ; 0x94da8 ; "o\x11o\x11\xba/"
+│           0x00341f26      0e00           return-void

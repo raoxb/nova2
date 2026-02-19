@@ -1,0 +1,67 @@
+            ;-- LIIIlIllIlI1/IllIIlIIII1.method.lIIIIlllllIlll1(Landroid/media/Image;)Landroid/graphics/Bitmap;:
+            ; CALL XREF from method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1__Landroid_graphics_Bitmap_ @ 0x16a812
+            ; CALL XREF from method.static.public.synthetic.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1_Landroid_media_Image__Landroid_graphics_Bitmap_ @ 0x16a96c
+┌ 218: method.static.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.lIIIIlllllIlll1_Landroid_media_Image__Landroid_graphics_Bitmap_ ();
+│       ┌─< 0x0016a718      390f0400       if-nez v15, 0x0016a720
+│       │   0x0016a71c      120f           const/4 v15, 0              ; SourceFile:28
+│       │   0x0016a71e      110f           return-object v15
+│       └─> 0x0016a720      6e10180a0f00   invoke-virtual {v15}, Landroid/media/Image.getWidth()I ; 0xa18 ; SourceFile:29
+│           0x0016a726      0a06           move-result v6
+│           0x0016a728      6e10160a0f00   invoke-virtual {v15}, Landroid/media/Image.getHeight()I ; 0xa16
+│           0x0016a72e      0a07           move-result v7
+│           0x0016a730      6e10170a0f00   invoke-virtual {v15}, Landroid/media/Image.getPlanes()[Landroid/media/Image$Plane; ; 0xa17
+│           0x0016a736      0c0f           move-result-object v15
+│           0x0016a738      1200           const/4 v0, 0
+│           0x0016a73a      460f0f00       aget-object v15, v15, v0
+│           0x0016a73e      6e10120a0f00   invoke-virtual {v15}, Landroid/media/Image$Plane.getBuffer()Ljava/nio/ByteBuffer; ; 0xa12
+│           0x0016a744      0c01           move-result-object v1
+│           0x0016a746      6e10130a0f00   invoke-virtual {v15}, Landroid/media/Image$Plane.getPixelStride()I ; 0xa13
+│           0x0016a74c      0a02           move-result v2
+│           0x0016a74e      6e10140a0f00   invoke-virtual {v15}, Landroid/media/Image$Plane.getRowStride()I ; 0xa14
+│           0x0016a754      0a0f           move-result v15
+│           0x0016a756      62039d01       sget-object v3, Landroid/graphics/Bitmap$Config;->ARGB_8888 Landroid/graphics/Bitmap$Config; ; 0x70778
+│           0x0016a75a      713069077603   invoke-static {v6, v7, v3}, Landroid/graphics/Bitmap.createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap; ; 0x769
+│           0x0016a760      0c08           move-result-object v8
+│           0x0016a762      92030607       mul-int v3, v6, v7
+│           0x0016a766      23338c20       new-array v3, v3, [I
+│           0x0016a76a      23f48820       new-array v4, v15, [B
+│           0x0016a76e      6e1012b90100   invoke-virtual {v1}, Ljava/nio/ByteBuffer.rewind()Ljava/nio/Buffer; ; 0xb912
+│           0x0016a774      0105           move v5, v0
+│      ┌┌─> 0x0016a776      35753400       if-ge v5, v7, 0x0016a7de
+│      │╎   0x0016a77a      6e40f1b841f0   invoke-virtual {v1, v4, v0, v15}, Ljava/nio/ByteBuffer.get([BII)Ljava/nio/ByteBuffer; ; 0xb8f1
+│      │╎   0x0016a780      0109           move v9, v0
+│    ┌┌───> 0x0016a782      35692b00       if-ge v9, v6, 0x0016a7d8
+│    │╎│╎   0x0016a786      920a0902       mul-int v10, v9, v2
+│    │╎│╎   0x0016a78a      480b040a       aget-byte v11, v4, v10
+│    │╎│╎   0x0016a78e      d5bbff00       and-int/lit16 v11, v11, 0xff
+│    │╎│╎   0x0016a792      d80c0a01       add-int/lit8 v12, v10, 0x1
+│    │╎│╎   0x0016a796      480c040c       aget-byte v12, v4, v12
+│    │╎│╎   0x0016a79a      d5ccff00       and-int/lit16 v12, v12, 0xff
+│    │╎│╎   0x0016a79e      d80d0a02       add-int/lit8 v13, v10, 0x2
+│    │╎│╎   0x0016a7a2      480d040d       aget-byte v13, v4, v13
+│    │╎│╎   0x0016a7a6      d5ddff00       and-int/lit16 v13, v13, 0xff
+│    │╎│╎   0x0016a7aa      d80a0a03       add-int/lit8 v10, v10, 0x3
+│    │╎│╎   0x0016a7ae      480a040a       aget-byte v10, v4, v10
+│    │╎│╎   0x0016a7b2      d5aaff00       and-int/lit16 v10, v10, 0xff
+│    │╎│╎   0x0016a7b6      920e0506       mul-int v14, v5, v6
+│    │╎│╎   0x0016a7ba      b09e           add-int/2addr v14, v9
+│    │╎│╎   0x0016a7bc      e00a0a18       shl-int/lit8 v10, v10, 0x18
+│    │╎│╎   0x0016a7c0      e00b0b10       shl-int/lit8 v11, v11, 0x10
+│    │╎│╎   0x0016a7c4      b6ba           or-int/2addr v10, v11
+│    │╎│╎   0x0016a7c6      e00b0c08       shl-int/lit8 v11, v12, 0x8
+│    │╎│╎   0x0016a7ca      b6ba           or-int/2addr v10, v11
+│    │╎│╎   0x0016a7cc      b6da           or-int/2addr v10, v13
+│    │╎│╎   0x0016a7ce      4b0a030e       aput v10, v3, v14           ; sym.Landroidx_appcompat_widget_AppCompatCheckedTextView.ifield_mTextHelper:Landroidx_appcompat_widget_AppCompatTextHelper
+│    │╎│╎                                                              ; 0x76aa8 ; "G\x05y\x05\xfe\xc7"
+│    │╎│╎   0x0016a7d2      d8090901       add-int/lit8 v9, v9, 0x1
+│    │└───< 0x0016a7d6      28d6           goto 0x0016a782
+│    └────> 0x0016a7d8      d8050501       add-int/lit8 v5, v5, 0x1
+│      │└─< 0x0016a7dc      28cd           goto 0x0016a776
+│      └──> 0x0016a7de      1204           const/4 v4, 0
+│           0x0016a7e0      1205           const/4 v5, 0
+│           0x0016a7e2      1202           const/4 v2, 0
+│           0x0016a7e4      0780           move-object v0, v8
+│           0x0016a7e6      0731           move-object v1, v3
+│           0x0016a7e8      0163           move v3, v6
+│           0x0016a7ea      740880070000   invoke-virtual/range {v0..v7}, Landroid/graphics/Bitmap.setPixels([IIIIIII)V
+│           0x0016a7f0      1108           return-object v8

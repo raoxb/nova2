@@ -1,0 +1,26 @@
+            ;-- Lc13/nim5/ez8/h5_proto/HttpGatewayClient.method.getConfig(Lorg/json/JSONObject;)Lorg/json/JSONObject;:
+            ; CALL XREF from method.public.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method.getConfig_Lorg_json_JSONObject__Lorg_json_JSONObject_ @ 0x3411c4
+┌ 96: method.public.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.getConfig_Lorg_json_JSONObject__Lorg_json_JSONObject_ ();
+│           0x00342f00      22004620       new-instance v0, Lorg/json/JSONObject; ; SourceFile:1 ; 0x46cec
+│           0x00342f04      70100dfe0000   invoke-direct {v0}, Lorg/json/JSONObject.<init>()V ; 0xfe0d
+│           0x00342f0a      1241           const/4 v1, 0x4
+│           0x00342f0c      23118820       new-array v1, v1, [B
+│           0x00342f10      260128000000   fill-array-data v1, 0x00342f68
+│           0x00342f16      13020800       const/16 v2, 0x08
+│           0x00342f1a      23238820       new-array v3, v2, [B
+│           0x00342f1e      260327000000   fill-array-data v3, 0x00342f74
+│           0x00342f24      6204ef00       sget-object v4, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x00342f28      6e30c2021403   invoke-virtual {v4, v1, v3}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00342f2e      0c01           move-result-object v1
+│           0x00342f30      6e3022fe1006   invoke-virtual {v0, v1, v6}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00342f36      13061800       const/16 v6, 0x18
+│           0x00342f3a      23668820       new-array v6, v6, [B
+│           0x00342f3e      26061f000000   fill-array-data v6, 0x00342f84
+│           0x00342f44      23218820       new-array v1, v2, [B
+│           0x00342f48      26012a000000   fill-array-data v1, 0x00342fa4
+│           0x00342f4e      6e30c2026401   invoke-virtual {v4, v6, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00342f54      0c06           move-result-object v6
+│           0x00342f56      703074866500   invoke-direct {v5, v6, v0}, Lc13/nim5/ez8/h5_proto/HttpGatewayClient.callAPI(Ljava/lang/String;Lorg/json/JSONObject;)Lorg/json/JSONObject; ; 0x8674 ; method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.callAPI_Ljava_lang_String_Lorg_json_JSONObject__Lorg_json_JSONObject_
+│           0x00342f5c      0c06           move-result-object v6
+│           0x00342f5e      1106           return-object v6

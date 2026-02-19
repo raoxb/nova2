@@ -1,0 +1,80 @@
+[arrow_down] data=0x4e4574 key=0x4e4580 len=1
+↓
+
+[arrow_right] data=0x4e4590 key=0x4e459c len=1
+→
+
+[arrow_up] data=0x4e45ac key=0x4e45b8 len=1
+↑
+
+[arrow_left] data=0x4e45c8 key=0x4e45d4 len=1
+←
+
+[action_true_4e4e] data=0x4e4e78 key=0x4e4e84 len=4
+true
+
+[action_true_4e49] data=0x4e49a8 key=0x4e49b4 len=4
+true
+
+[action_true_4e51] data=0x4e51f8 key=0x4e5204 len=4
+true
+
+[log_remote_offer_set_ok] data=0x4e4b5c key=0x4e4b84 len=29
+Remote offer set successfully
+
+[js_probe_active_editable] data=0x4e4c38 key=0x4e4e14 len=465
+
+                (function() {
+                    var activeElement = document.activeElement;
+                    if (activeElement && (activeElement.tagName === 'INPUT' || 
+                                         activeElement.tagName === 'TEXTAREA' || 
+                                         activeElement.isContentEditable)) {
+                        return true;
+                    }
+                    return false;
+                })();
+                
+
+[js_find_element_from_point] data=0x4e4ee0 key=0x4e50e4 len=505
+
+                    (function() {
+                        var activeElement = document.activeElement;
+                        if (activeElement && (activeElement.tagName === 'INPUT' || 
+                                             activeElement.tagName === 'TEXTAREA' || 
+                                             activeElement.isContentEditable)) {
+                            return true;
+                        }
+                        return false;
+                    })();
+                    
+
+[js_click_xy_prefix] data=0x4e5214 key=0x4e52ec len=190
+
+                                (function() {
+                                    try {
+                                        // 获取点击位置的元素
+                                        var x = 
+
+[js_click_xy_mid] data=0x4e52fc key=0x4e5338 len=50
+;
+                                        var y = 
+
+[js_click_xy_suffix] data=0x4e5348 key=0x4e5754 len=985
+;
+                                        var element = document.elementFromPoint(x, y);
+                                        
+                                        // 检查元素或其父元素是否是输入框或可编辑区域
+                                        while (element) {
+                                            if (element.tagName === 'INPUT' || 
+                                                element.tagName === 'TEXTAREA' || 
+                                                element.isContentEditable) {
+                                                return true;
+                                            }
+                                            element = element.parentElement;
+                                        }
+                                    } catch (e) {
+                                        console.error(e);
+                                    }
+                                    return false;
+                                })();
+                                

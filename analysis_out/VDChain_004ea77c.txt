@@ -1,0 +1,25 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1.method.llllIIIIll1(Ljava/nio/ByteBuffer;I)I:
+            ; CALL XREF from method.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_Landroid_media_Image__Landroid_graphics_Bitmap_ @ 0x4e9b7e
+┌ 80: method.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.llllIIIIll1_Ljava_nio_ByteBuffer_I_I ();
+│           0x004ea75c      6e20efb85400   invoke-virtual {v4, v5}, Ljava/nio/ByteBuffer.get(I)B ; 0xb8ef ; SourceFile:377
+│           0x004ea762      0a00           move-result v0
+│           0x004ea764      d500ff00       and-int/lit16 v0, v0, 0xff  ; SourceFile:378
+│           0x004ea768      d8010501       add-int/lit8 v1, v5, 0x1
+│           0x004ea76c      6e20efb81400   invoke-virtual {v4, v1}, Ljava/nio/ByteBuffer.get(I)B ; 0xb8ef ; SourceFile:379
+│           0x004ea772      0a01           move-result v1
+│           0x004ea774      d511ff00       and-int/lit16 v1, v1, 0xff  ; SourceFile:380
+│           0x004ea778      d8020502       add-int/lit8 v2, v5, 0x2
+│           0x004ea77c      6e20efb82400   invoke-virtual {v4, v2}, Ljava/nio/ByteBuffer.get(I)B ; 0xb8ef
+│           0x004ea782      0a02           move-result v2
+│           0x004ea784      d522ff00       and-int/lit16 v2, v2, 0xff
+│           0x004ea788      d8050503       add-int/lit8 v5, v5, 0x3
+│           0x004ea78c      6e20efb85400   invoke-virtual {v4, v5}, Ljava/nio/ByteBuffer.get(I)B ; 0xb8ef
+│           0x004ea792      0a04           move-result v4
+│           0x004ea794      d544ff00       and-int/lit16 v4, v4, 0xff
+│           0x004ea798      e0040418       shl-int/lit8 v4, v4, 0x18
+│           0x004ea79c      e0050010       shl-int/lit8 v5, v0, 0x10
+│           0x004ea7a0      b654           or-int/2addr v4, v5
+│           0x004ea7a2      e0050108       shl-int/lit8 v5, v1, 0x8
+│           0x004ea7a6      b654           or-int/2addr v4, v5
+│           0x004ea7a8      b624           or-int/2addr v4, v2
+│           0x004ea7aa      0f04           return v4

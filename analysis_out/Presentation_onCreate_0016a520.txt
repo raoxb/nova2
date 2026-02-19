@@ -1,0 +1,13 @@
+            ;-- method.public.LIIIlIllIlI1_IllIIlIIII1_lIIIIlllllIlll1.LIIIlIllIlI1_IllIIlIIII1_lIIIIlllllIlll1.method.onCreate_Landroid_os_Bundle__V:
+            ;-- LIIIlIllIlI1/IllIIlIIII1$lIIIIlllllIlll1.method.onCreate(Landroid/os/Bundle;)V:
+┌ 44: entry0 ();
+│           0x0016a520      6f20f1042100   invoke-super {v1, v2}, Landroid/app/Presentation.onCreate(Landroid/os/Bundle;)V ; 0x4f1 ; SourceFile:1
+│           0x0016a526      54120300       iget-object v2, v1, LIIIlIllIlI1/IllIIlIIII1$lIIIIlllllIlll1;->llllIIIIll1 Landroid/webkit/WebView;
+│       ┌─< 0x0016a52a      38021000       if-eqz v2, 0x0016a54a
+│       │   0x0016a52e      1200           const/4 v0, 0
+│       │   0x0016a530      6e20770f0200   invoke-virtual {v2, v0}, Landroid/view/View.setFocusable(Z)V ; 0xf77 ; SourceFile:5
+│       │   0x0016a536      54120300       iget-object v2, v1, LIIIlIllIlI1/IllIIlIIII1$lIIIIlllllIlll1;->llllIIIIll1 Landroid/webkit/WebView;
+│       │   0x0016a53a      6e20780f0200   invoke-virtual {v2, v0}, Landroid/view/View.setFocusableInTouchMode(Z)V ; 0xf78
+│       │   0x0016a540      54120300       iget-object v2, v1, LIIIlIllIlI1/IllIIlIIII1$lIIIIlllllIlll1;->llllIIIIll1 Landroid/webkit/WebView;
+│       │   0x0016a544      6e20f2042100   invoke-virtual {v1, v2}, Landroid/app/Presentation.setContentView(Landroid/view/View;)V ; 0x4f2
+│       └─> 0x0016a54a      0e00           return-void

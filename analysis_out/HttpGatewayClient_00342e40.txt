@@ -1,0 +1,29 @@
+            ;-- Lc13/nim5/ez8/h5_proto/HttpGatewayClient.method.callAPIPlaintext(Ljava/lang/String;Lorg/json/JSONObject;)Lorg/json/JSONObject;:
+┌ 112: method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.callAPIPlaintext_Ljava_lang_String_Lorg_json_JSONObject__Lorg_json_JSONObject_ ();
+│           0x00342e40      6e1024fe0700   invoke-virtual {v7}, Lorg/json/JSONObject.toString()Ljava/lang/String; ; 0xfe24 ; SourceFile:1
+│           0x00342e46      0c07           move-result-object v7
+│           0x00342e48      1250           const/4 v0, 0x5
+│           0x00342e4a      23018820       new-array v1, v0, [B
+│           0x00342e4e      260131000000   fill-array-data v1, 0x00342eb8
+│           0x00342e54      13020800       const/16 v2, 0x08
+│           0x00342e58      23238820       new-array v3, v2, [B
+│           0x00342e5c      260332000000   fill-array-data v3, 0x00342ec8
+│           0x00342e62      6204ef00       sget-object v4, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x00342e66      6e30c2021403   invoke-virtual {v4, v1, v3}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00342e6c      0c01           move-result-object v1
+│           0x00342e6e      6e20c6b71700   invoke-virtual {v7, v1}, Ljava/lang/String.getBytes(Ljava/lang/String;)[B ; 0xb7c6
+│           0x00342e74      0c07           move-result-object v7
+│           0x00342e76      703079866507   invoke-direct {v5, v6, v7}, Lc13/nim5/ez8/h5_proto/HttpGatewayClient.sendHttpRequest(Ljava/lang/String;[B)[B ; 0x8679 ; method.private.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.sendHttpRequest_Ljava_lang_String__B__B
+│           0x00342e7c      0c06           move-result-object v6
+│           0x00342e7e      22074217       new-instance v7, Ljava/lang/String; ; 0x448dc
+│           0x00342e82      23008820       new-array v0, v0, [B
+│           0x00342e86      260025000000   fill-array-data v0, 0x00342ed8
+│           0x00342e8c      23218820       new-array v1, v2, [B
+│           0x00342e90      260128000000   fill-array-data v1, 0x00342ee8
+│           0x00342e96      6e30c2020401   invoke-virtual {v4, v0, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00342e9c      0c00           move-result-object v0
+│           0x00342e9e      7030b1b76700   invoke-direct {v7, v6, v0}, Ljava/lang/String.<init>([BLjava/lang/String;)V ; 0xb7b1
+│           0x00342ea4      22064620       new-instance v6, Lorg/json/JSONObject; ; 0x46cec
+│           0x00342ea8      70200efe7600   invoke-direct {v6, v7}, Lorg/json/JSONObject.<init>(Ljava/lang/String;)V ; 0xfe0e
+│           0x00342eae      1106           return-object v6

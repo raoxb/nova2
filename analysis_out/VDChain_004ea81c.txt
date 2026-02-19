@@ -1,0 +1,22 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1.method.IllIIlIIII1(LllIIIIlIlllIII1/llllIllIl1;)V:
+            ; CALL XREF from method.public.final.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda4.LllIIIIlIlllIII1_llllIllIl1__ExternalSyntheticLambda4.method.run__V @ 0x4e99c4
+┌ 84: method.static.public.final.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.IllIIlIIII1_LllIIIIlIlllIII1_llllIllIl1__V ();
+│           0x004ea81c      5433be84       iget-object v3, v3, LllIIIIlIlllIII1/llllIllIl1;->llllIIIIll1 Lorg/webrtc/SurfaceTextureHelper; ; SourceFile:1
+│       ┌─< 0x004ea820      38030500       if-eqz v3, 0x004ea82a
+│       │   0x004ea824      6e1060fe0300   invoke-virtual {v3}, Lorg/webrtc/SurfaceTextureHelper.forceFrame()V ; 0xfe60
+│       └─> 0x004ea82a      13031600       const/16 v3, 0x16
+│           0x004ea82e      23338820       new-array v3, v3, [B
+│           0x004ea832      26031f000000   fill-array-data v3, 0x004ea878
+│           0x004ea838      13000800       const/16 v0, 0x08           ; SourceFile:4
+│           0x004ea83c      23018820       new-array v1, v0, [B
+│           0x004ea840      260128000000   fill-array-data v1, 0x004ea898
+│           0x004ea846      6202ef00       sget-object v2, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x004ea84a      6e30c2023201   invoke-virtual {v2, v3, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004ea850      13032400       const/16 v3, 0x24           ; '$'
+│           0x004ea854      23338820       new-array v3, v3, [B
+│           0x004ea858      260324000000   fill-array-data v3, 0x004ea8a8
+│           0x004ea85e      23008820       new-array v0, v0, [B
+│           0x004ea862      260035000000   fill-array-data v0, 0x004ea8d4
+│           0x004ea868      6e30c2023200   invoke-virtual {v2, v3, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004ea86e      0e00           return-void

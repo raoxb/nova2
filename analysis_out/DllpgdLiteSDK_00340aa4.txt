@@ -1,0 +1,198 @@
+            ;-- Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK.method.createSampleAtom()Lorg/json/JSONObject;:
+┌ 902: method.static.public.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method.createSampleAtom__Lorg_json_JSONObject_ ();
+│           0x00340aa4      22004620       new-instance v0, Lorg/json/JSONObject; ; SourceFile:1 ; 0x46cec
+│           0x00340aa8      70100dfe0000   invoke-direct {v0}, Lorg/json/JSONObject.<init>()V ; 0xfe0d
+│           0x00340aae      13010800       const/16 v1, 0x08
+│           0x00340ab2      23128820       new-array v2, v1, [B
+│           0x00340ab6      2602bb010000   fill-array-data v2, 0x00340e34
+│           0x00340abc      23138820       new-array v3, v1, [B
+│           0x00340ac0      2603be010000   fill-array-data v3, 0x00340e44
+│           0x00340ac6      712012023200   invoke-static {v2, v3}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340acc      0c02           move-result-object v2
+│           0x00340ace      13031000       const/16 v3, 0x10
+│           0x00340ad2      23338820       new-array v3, v3, [B
+│           0x00340ad6      2603bb010000   fill-array-data v3, 0x00340e54
+│           0x00340adc      23148820       new-array v4, v1, [B
+│           0x00340ae0      2604c2010000   fill-array-data v4, 0x00340e6c
+│           0x00340ae6      712012024300   invoke-static {v3, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340aec      0c03           move-result-object v3
+│           0x00340aee      6e3022fe2003   invoke-virtual {v0, v2, v3}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340af4      1272           const/4 v2, 0x7
+│           0x00340af6      23228820       new-array v2, v2, [B
+│           0x00340afa      2602bd010000   fill-array-data v2, 0x00340e7c
+│           0x00340b00      23138820       new-array v3, v1, [B
+│           0x00340b04      2603c0010000   fill-array-data v3, 0x00340e8c
+│           0x00340b0a      712012023200   invoke-static {v2, v3}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340b10      0c02           move-result-object v2
+│           0x00340b12      1303d000       const/16 v3, 0xd0
+│           0x00340b16      6e3020fe2003   invoke-virtual {v0, v2, v3}, Lorg/json/JSONObject.put(Ljava/lang/String;I)Lorg/json/JSONObject; ; 0xfe20
+│           0x00340b1c      13020e00       const/16 v2, 0x0e
+│           0x00340b20      23228820       new-array v2, v2, [B
+│           0x00340b24      2602b8010000   fill-array-data v2, 0x00340e9c
+│           0x00340b2a      23138820       new-array v3, v1, [B
+│           0x00340b2e      2603bf010000   fill-array-data v3, 0x00340eb4
+│           0x00340b34      712012023200   invoke-static {v2, v3}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340b3a      0c02           move-result-object v2
+│           0x00340b3c      13030f00       const/16 v3, 0x0f
+│           0x00340b40      23338820       new-array v3, v3, [B
+│           0x00340b44      2603bc010000   fill-array-data v3, 0x00340ec4
+│           0x00340b4a      23148820       new-array v4, v1, [B
+│           0x00340b4e      2604c3010000   fill-array-data v4, 0x00340edc
+│           0x00340b54      712012024300   invoke-static {v3, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340b5a      0c03           move-result-object v3
+│           0x00340b5c      6e3022fe2003   invoke-virtual {v0, v2, v3}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340b62      13020a00       const/16 v2, 0x0a
+│           0x00340b66      23238820       new-array v3, v2, [B
+│           0x00340b6a      2603bd010000   fill-array-data v3, 0x00340eec ; SourceFile:8
+│           0x00340b70      23148820       new-array v4, v1, [B
+│           0x00340b74      2604c2010000   fill-array-data v4, 0x00340f00
+│           0x00340b7a      712012024300   invoke-static {v3, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340b80      0c03           move-result-object v3
+│           0x00340b82      1254           const/4 v4, 0x5
+│           0x00340b84      23448820       new-array v4, v4, [B
+│           0x00340b88      2604c0010000   fill-array-data v4, 0x00340f10
+│           0x00340b8e      23158820       new-array v5, v1, [B
+│           0x00340b92      2605c3010000   fill-array-data v5, 0x00340f20
+│           0x00340b98      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340b9e      0c04           move-result-object v4       ; SourceFile:12
+│           0x00340ba0      6e3022fe3004   invoke-virtual {v0, v3, v4}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340ba6      1243           const/4 v3, 0x4
+│           0x00340ba8      23338820       new-array v3, v3, [B
+│           0x00340bac      2603be010000   fill-array-data v3, 0x00340f30
+│           0x00340bb2      23148820       new-array v4, v1, [B
+│           0x00340bb6      2604bf010000   fill-array-data v4, 0x00340f3c
+│           0x00340bbc      712012024300   invoke-static {v3, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340bc2      0c03           move-result-object v3
+│           0x00340bc4      13040c00       const/16 v4, 0x0c           ; SourceFile:14
+│           0x00340bc8      23448820       new-array v4, v4, [B
+│           0x00340bcc      2604bc010000   fill-array-data v4, 0x00340f4c
+│           0x00340bd2      23158820       new-array v5, v1, [B
+│           0x00340bd6      2605c1010000   fill-array-data v5, 0x00340f60
+│           0x00340bdc      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340be2      0c04           move-result-object v4
+│           0x00340be4      6e3022fe3004   invoke-virtual {v0, v3, v4}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340bea      13030900       const/16 v3, 0x09
+│           0x00340bee      23338820       new-array v3, v3, [B
+│           0x00340bf2      2603bb010000   fill-array-data v3, 0x00340f70
+│           0x00340bf8      23148820       new-array v4, v1, [B
+│           0x00340bfc      2604c0010000   fill-array-data v4, 0x00340f84
+│           0x00340c02      712012024300   invoke-static {v3, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340c08      0c03           move-result-object v3
+│           0x00340c0a      13041100       const/16 v4, 0x11
+│           0x00340c0e      23448820       new-array v4, v4, [B
+│           0x00340c12      2604bd010000   fill-array-data v4, 0x00340f94
+│           0x00340c18      23158820       new-array v5, v1, [B
+│           0x00340c1c      2605c6010000   fill-array-data v5, 0x00340fb0
+│           0x00340c22      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340c28      0c04           move-result-object v4       ; SourceFile:17
+│           0x00340c2a      6e3022fe3004   invoke-virtual {v0, v3, v4}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340c30      23238820       new-array v3, v2, [B
+│           0x00340c34      2603c2010000   fill-array-data v3, 0x00340fc0
+│           0x00340c3a      23148820       new-array v4, v1, [B
+│           0x00340c3e      2604c7010000   fill-array-data v4, 0x00340fd4
+│           0x00340c44      712012024300   invoke-static {v3, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340c4a      0c03           move-result-object v3
+│           0x00340c4c      1274           const/4 v4, 0x7
+│           0x00340c4e      23448820       new-array v4, v4, [B
+│           0x00340c52      2604c5010000   fill-array-data v4, 0x00340fe4
+│           0x00340c58      23158820       new-array v5, v1, [B
+│           0x00340c5c      2605c8010000   fill-array-data v5, 0x00340ff4
+│           0x00340c62      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340c68      0c04           move-result-object v4
+│           0x00340c6a      6e3022fe3004   invoke-virtual {v0, v3, v4}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340c70      13031700       const/16 v3, 0x17
+│           0x00340c74      23338820       new-array v3, v3, [B
+│           0x00340c78      2603c2010000   fill-array-data v3, 0x00341004
+│           0x00340c7e      23148820       new-array v4, v1, [B
+│           0x00340c82      2604cd010000   fill-array-data v4, 0x00341024
+│           0x00340c88      712012024300   invoke-static {v3, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340c8e      0c03           move-result-object v3
+│           0x00340c90      1204           const/4 v4, 0
+│           0x00340c92      6e3023fe3004   invoke-virtual {v0, v3, v4}, Lorg/json/JSONObject.put(Ljava/lang/String;Z)Lorg/json/JSONObject; ; 0xfe23
+│           0x00340c98      22034620       new-instance v3, Lorg/json/JSONObject; ; 0x46cec
+│           0x00340c9c      70100dfe0300   invoke-direct {v3}, Lorg/json/JSONObject.<init>()V ; 0xfe0d
+│           0x00340ca2      1264           const/4 v4, 0x6
+│           0x00340ca4      23448820       new-array v4, v4, [B
+│           0x00340ca8      2604c2010000   fill-array-data v4, 0x00341034
+│           0x00340cae      23158820       new-array v5, v1, [B
+│           0x00340cb2      2605c5010000   fill-array-data v5, 0x00341044
+│           0x00340cb8      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340cbe      0c04           move-result-object v4
+│           0x00340cc0      1255           const/4 v5, 0x5
+│           0x00340cc2      23558820       new-array v5, v5, [B
+│           0x00340cc6      2605c3010000   fill-array-data v5, 0x00341054
+│           0x00340ccc      23168820       new-array v6, v1, [B
+│           0x00340cd0      2606c6010000   fill-array-data v6, 0x00341064
+│           0x00340cd6      712012026500   invoke-static {v5, v6}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340cdc      0c05           move-result-object v5
+│           0x00340cde      6e3022fe4305   invoke-virtual {v3, v4, v5}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340ce4      23148820       new-array v4, v1, [B
+│           0x00340ce8      2604c2010000   fill-array-data v4, 0x00341074
+│           0x00340cee      23158820       new-array v5, v1, [B
+│           0x00340cf2      2605c5010000   fill-array-data v5, 0x00341084
+│           0x00340cf8      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340cfe      0c04           move-result-object v4
+│           0x00340d00      13050d00       const/16 v5, 0x0d
+│           0x00340d04      23558820       new-array v5, v5, [B
+│           0x00340d08      2605c2010000   fill-array-data v5, 0x00341094
+│           0x00340d0e      23168820       new-array v6, v1, [B
+│           0x00340d12      2606c9010000   fill-array-data v6, 0x003410ac
+│           0x00340d18      712012026500   invoke-static {v5, v6}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340d1e      0c05           move-result-object v5
+│           0x00340d20      6e3022fe4305   invoke-virtual {v3, v4, v5}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340d26      23248820       new-array v4, v2, [B
+│           0x00340d2a      2604c5010000   fill-array-data v4, 0x003410bc
+│           0x00340d30      23158820       new-array v5, v1, [B
+│           0x00340d34      2605ca010000   fill-array-data v5, 0x003410d0
+│           0x00340d3a      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340d40      0c04           move-result-object v4
+│           0x00340d42      23258820       new-array v5, v2, [B
+│           0x00340d46      2605c9010000   fill-array-data v5, 0x003410e0
+│           0x00340d4c      23168820       new-array v6, v1, [B
+│           0x00340d50      2606ce010000   fill-array-data v6, 0x003410f4
+│           0x00340d56      712012026500   invoke-static {v5, v6}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340d5c      0c05           move-result-object v5
+│           0x00340d5e      6e3022fe4305   invoke-virtual {v3, v4, v5}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340d64      13040e00       const/16 v4, 0x0e
+│           0x00340d68      23448820       new-array v4, v4, [B
+│           0x00340d6c      2604c8010000   fill-array-data v4, 0x00341104
+│           0x00340d72      23158820       new-array v5, v1, [B
+│           0x00340d76      2605cf010000   fill-array-data v5, 0x0034111c
+│           0x00340d7c      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340d82      0c04           move-result-object v4
+│           0x00340d84      1225           const/4 v5, 0x2
+│           0x00340d86      23558820       new-array v5, v5, [B
+│           0x00340d8a      2605cd010000   fill-array-data v5, 0x0034112c
+│           0x00340d90      23168820       new-array v6, v1, [B
+│           0x00340d94      2606ce010000   fill-array-data v6, 0x00341138
+│           0x00340d9a      712012026500   invoke-static {v5, v6}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340da0      0c05           move-result-object v5
+│           0x00340da2      6e3022fe4305   invoke-virtual {v3, v4, v5}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340da8      13040e00       const/16 v4, 0x0e
+│           0x00340dac      23448820       new-array v4, v4, [B
+│           0x00340db0      2604c8010000   fill-array-data v4, 0x00341148
+│           0x00340db6      23158820       new-array v5, v1, [B
+│           0x00340dba      2605cf010000   fill-array-data v5, 0x00341160
+│           0x00340dc0      712012025400   invoke-static {v4, v5}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340dc6      0c04           move-result-object v4
+│           0x00340dc8      710011b80000   invoke-static {}, Ljava/lang/System.currentTimeMillis()J ; 0xb811
+│           0x00340dce      0b05           move-result-wide v5
+│           0x00340dd0      6e4021fe4365   invoke-virtual {v3, v4, v5, v6}, Lorg/json/JSONObject.put(Ljava/lang/String;J)Lorg/json/JSONObject; ; 0xfe21
+│           0x00340dd6      23228820       new-array v2, v2, [B
+│           0x00340dda      2602c7010000   fill-array-data v2, 0x00341170
+│           0x00340de0      23148820       new-array v4, v1, [B
+│           0x00340de4      2604cc010000   fill-array-data v4, 0x00341184
+│           0x00340dea      712012024200   invoke-static {v2, v4}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340df0      0c02           move-result-object v2
+│           0x00340df2      6e3022fe2003   invoke-virtual {v0, v2, v3}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340df8      13020b00       const/16 v2, 0x0b
+│           0x00340dfc      23228820       new-array v2, v2, [B
+│           0x00340e00      2602c6010000   fill-array-data v2, 0x00341194
+│           0x00340e06      23118820       new-array v1, v1, [B
+│           0x00340e0a      2601cb010000   fill-array-data v1, 0x003411a8
+│           0x00340e10      712012021200   invoke-static {v2, v1}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212 ; method.static.public.LIlIlllIIlI1_IllIIlIIII1.LIlIlllIIlI1_IllIIlIIII1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00340e16      0c01           move-result-object v1
+│           0x00340e18      22024420       new-instance v2, Lorg/json/JSONArray; ; 0x46ce4
+│           0x00340e1c      701002fe0200   invoke-direct {v2}, Lorg/json/JSONArray.<init>()V ; 0xfe02
+│           0x00340e22      6e3022fe1002   invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject.put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject; ; 0xfe22
+│           0x00340e28      1100           return-object v0

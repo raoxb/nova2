@@ -1,0 +1,88 @@
+            ;-- Lc13/nim5/ez8/h5_proto/HttpGatewayClient.method.aesDecryptString(Ljava/lang/String;)Ljava/lang/String;:
+┌ 336: method.static.public.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.aesDecryptString_Ljava_lang_String__Ljava_lang_String_ ();
+│           0x0034292c      6200654a       sget-object v0, Lc13/nim5/ez8/h5_proto/HttpGatewayClient;->AES_KEY Ljava/lang/String; ; SourceFile:1 ; sym.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.sfield_AES_KEY:Ljava_lang_String
+│                                                                      ; 0x94db8 ; "p\x11B\x17\x03\x19"
+│           0x00342930      711020010000   invoke-static {v0}, LIlIlIIIlIlIlll1/IIlIllIIll1.IlIllIlllIllI1(Ljava/lang/String;)Ljava/lang/String; ; 0x120 ; method.static.public.LIlIlIIIlIlIlll1_IIlIllIIll1.LIlIlIIIlIlIlll1_IIlIllIIll1.method.IlIllIlllIllI1_Ljava_lang_String__Ljava_lang_String_
+│           0x00342936      0c00           move-result-object v0
+│           0x00342938      1251           const/4 v1, 0x5
+│           0x0034293a      23128820       new-array v2, v1, [B
+│           0x0034293e      26029f000000   fill-array-data v2, 0x00342a84
+│           0x00342944      13030800       const/16 v3, 0x08
+│           0x00342948      23348820       new-array v4, v3, [B
+│           0x0034294c      2604a0000000   fill-array-data v4, 0x00342a94
+│           0x00342952      6205ef00       sget-object v5, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x00342956      6e30c2022504   invoke-virtual {v5, v2, v4}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; SourceFile:9 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x0034295c      0c02           move-result-object v2
+│           0x0034295e      6e20c6b72000   invoke-virtual {v0, v2}, Ljava/lang/String.getBytes(Ljava/lang/String;)[B ; 0xb7c6
+│           0x00342964      0c00           move-result-object v0
+│           0x00342966      2102           array-length v2, v0
+│           0x00342968      1204           const/4 v4, 0
+│           0x0034296a      13062000       const/16 v6, 0x20
+│       ┌─< 0x0034296e      37620900       if-le v2, v6, 0x00342980
+│       │   0x00342972      23628820       new-array v2, v6, [B
+│       │   0x00342976      715610b84042   invoke-static {v0, v4, v2, v4, v6}, Ljava/lang/System.arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V ; 0xb810
+│       │   ; CODE XREF from method.static.public.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.aesDecryptString_Ljava_lang_String__Ljava_lang_String_ @ 0x342992
+│      ┌──> 0x0034297c      0720           move-object v0, v2
+│     ┌───< 0x0034297e      280b           goto 0x00342994             ; SourceFile:26
+│     │╎└─> 0x00342980      2102           array-length v2, v0         ; SourceFile:27
+│     │╎┌─< 0x00342982      35620900       if-ge v2, v6, 0x00342994
+│     │╎│   0x00342986      23628820       new-array v2, v6, [B
+│     │╎│   0x0034298a      2106           array-length v6, v0
+│     │╎│   0x0034298c      715610b84042   invoke-static {v0, v4, v2, v4, v6}, Ljava/lang/System.arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V ; 0xb810 ; SourceFile:32
+│     │└──< 0x00342992      28f5           goto 0x0034297c
+│     │ │   ; CODE XREF from method.static.public.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.Lc13_nim5_ez8_h5_proto_HttpGatewayClient.method.aesDecryptString_Ljava_lang_String__Ljava_lang_String_ @ 0x34297e
+│     └─└─> 0x00342994      22024118       new-instance v2, Ljavax/crypto/spec/SecretKeySpec; ; 0x44cd8
+│           0x00342998      1236           const/4 v6, 0x3
+│           0x0034299a      23668820       new-array v6, v6, [B
+│           0x0034299e      26067f000000   fill-array-data v6, 0x00342aa4
+│           0x003429a4      23378820       new-array v7, v3, [B
+│           0x003429a8      260780000000   fill-array-data v7, 0x00342ab0
+│           0x003429ae      6e30c2026507   invoke-virtual {v5, v6, v7}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x003429b4      0c06           move-result-object v6
+│           0x003429b6      703071bc0206   invoke-direct {v2, v0, v6}, Ljavax/crypto/spec/SecretKeySpec.<init>([BLjava/lang/String;)V ; 0xbc71 ; SourceFile:43
+│           0x003429bc      1220           const/4 v0, 0x2
+│           0x003429be      7120fd0c0a00   invoke-static {v10, v0}, Landroid/util/Base64.decode(Ljava/lang/String;I)[B ; 0xcfd ; SourceFile:45
+│           0x003429c4      0c0a           move-result-object v10
+│           0x003429c6      21a6           array-length v6, v10
+│           0x003429c8      13071000       const/16 v7, 0x10
+│       ┌─< 0x003429cc      34764200       if-lt v6, v7, 0x00342a50    ; SourceFile:46
+│       │   0x003429d0      23768820       new-array v6, v7, [B        ; SourceFile:47
+│       │   0x003429d4      715710b84a46   invoke-static {v10, v4, v6, v4, v7}, Ljava/lang/System.arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V ; 0xb810
+│       │   0x003429da      22084018       new-instance v8, Ljavax/crypto/spec/IvParameterSpec; ; 0x44cd4
+│       │   0x003429de      702070bc6800   invoke-direct {v8, v6}, Ljavax/crypto/spec/IvParameterSpec.<init>([B)V ; 0xbc70
+│       │   0x003429e4      21a6           array-length v6, v10
+│       │   0x003429e6      b176           sub-int/2addr v6, v7
+│       │   0x003429e8      23698820       new-array v9, v6, [B
+│       │   0x003429ec      715610b87a49   invoke-static {v10, v7, v9, v4, v6}, Ljava/lang/System.arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V ; 0xb810
+│       │   0x003429f2      130a1100       const/16 v10, 0x11
+│       │   0x003429f6      23aa8820       new-array v10, v10, [B
+│       │   0x003429fa      260a5f000000   fill-array-data v10, 0x00342ac0
+│       │   0x00342a00      23348820       new-array v4, v3, [B
+│       │   0x00342a04      260468000000   fill-array-data v4, 0x00342adc
+│       │   0x00342a0a      6e30c202a504   invoke-virtual {v5, v10, v4}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│       │   0x00342a10      0c0a           move-result-object v10
+│       │   0x00342a12      71106cbc0a00   invoke-static {v10}, Ljavax/crypto/Cipher.getInstance(Ljava/lang/String;)Ljavax/crypto/Cipher; ; 0xbc6c
+│       │   0x00342a18      0c0a           move-result-object v10
+│       │   0x00342a1a      6e406ebc0a82   invoke-virtual {v10, v0, v2, v8}, Ljavax/crypto/Cipher.init(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;)V ; 0xbc6e
+│       │   0x00342a20      6e206bbc9a00   invoke-virtual {v10, v9}, Ljavax/crypto/Cipher.doFinal([B)[B ; 0xbc6b
+│       │   0x00342a26      0c0a           move-result-object v10
+│       │   0x00342a28      22004217       new-instance v0, Ljava/lang/String; ; 0x448dc
+│       │   0x00342a2c      23118820       new-array v1, v1, [B
+│       │   0x00342a30      26015a000000   fill-array-data v1, 0x00342aec
+│       │   0x00342a36      23328820       new-array v2, v3, [B
+│       │   0x00342a3a      26025d000000   fill-array-data v2, 0x00342afc
+│       │   0x00342a40      6e30c2021502   invoke-virtual {v5, v1, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│       │   0x00342a46      0c01           move-result-object v1
+│       │   0x00342a48      7030b1b7a001   invoke-direct {v0, v10, v1}, Ljava/lang/String.<init>([BLjava/lang/String;)V ; 0xb7b1
+│       │   0x00342a4e      1100           return-object v0
+│       └─> 0x00342a50      220a2317       new-instance v10, Ljava/lang/IllegalArgumentException; ; 0x44860
+│           0x00342a54      13002900       const/16 v0, 0x29           ; ')'
+│           0x00342a58      23008820       new-array v0, v0, [B
+│           0x00342a5c      260054000000   fill-array-data v0, 0x00342b0c
+│           0x00342a62      23318820       new-array v1, v3, [B
+│           0x00342a66      260169000000   fill-array-data v1, 0x00342b40
+│           0x00342a6c      6e30c2020501   invoke-virtual {v5, v0, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x00342a72      0c00           move-result-object v0
+│           0x00342a74      70200ab70a00   invoke-direct {v10, v0}, Ljava/lang/IllegalArgumentException.<init>(Ljava/lang/String;)V ; 0xb70a
+│           0x00342a7a      270a           throw v10

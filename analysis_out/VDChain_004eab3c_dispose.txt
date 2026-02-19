@@ -1,0 +1,25 @@
+            ;-- LllIIIIlIlllIII1/llllIllIl1.method.dispose()V:
+┌ 92: method.public.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.dispose__V ();
+│           0x004eab3c      13001600       const/16 v0, 0x16
+│           0x004eab40      23008820       new-array v0, v0, [B
+│           0x004eab44      26002a000000   fill-array-data v0, 0x004eaba0
+│           0x004eab4a      13010800       const/16 v1, 0x08           ; SourceFile:2
+│           0x004eab4e      23128820       new-array v2, v1, [B
+│           0x004eab52      260233000000   fill-array-data v2, 0x004eabc0
+│           0x004eab58      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x004eab5c      6e30c2020302   invoke-virtual {v3, v0, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004eab62      13000e00       const/16 v0, 0x0e
+│           0x004eab66      23008820       new-array v0, v0, [B
+│           0x004eab6a      26002f000000   fill-array-data v0, 0x004eabd0
+│           0x004eab70      23118820       new-array v1, v1, [B
+│           0x004eab74      260136000000   fill-array-data v1, 0x004eabe8
+│           0x004eab7a      6e30c2020301   invoke-virtual {v3, v0, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x004eab80      5540bb84       iget-boolean v0, v4, LllIIIIlIlllIII1/llllIllIl1;->IllIIlIIII1 Z
+│       ┌─< 0x004eab84      38000300       if-eqz v0, 0x004eab8a
+│       │   0x004eab88      0e00           return-void
+│       └─> 0x004eab8a      6e10d4fb0400   invoke-virtual {v4}, LllIIIIlIlllIII1/llllIllIl1.stopCapture()V ; 0xfbd4 ; method.public.LllIIIIlIlllIII1_llllIllIl1.LllIIIIlIlllIII1_llllIllIl1.method.stopCapture__V
+│           0x004eab90      1210           const/4 v0, 0x1
+│           0x004eab92      5c40bb84       iput-boolean v0, v4, LllIIIIlIlllIII1/llllIllIl1;->IllIIlIIII1 Z ; sym.LllIIIIlIlllIII1_llllIllIl1.ifield_IllIIlIIII1:Z
+│                                                                      ; 0xb2068
+│           0x004eab96      0e00           return-void

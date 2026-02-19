@@ -1,0 +1,17 @@
+# JADX @JavascriptInterface methods
+annotation_line=294, method_line=295:     public void back() {
+annotation_line=303, method_line=304:     public void debugLog(String str) {
+annotation_line=310, method_line=311:     public String detectCloseBtn() {
+annotation_line=316, method_line=317:     public void done(String str) {
+annotation_line=333, method_line=334:     public String getConfig() {
+annotation_line=339, method_line=340:     public String getGAID() {
+annotation_line=345, method_line=346:     public long getTime() {
+annotation_line=351, method_line=352:     public boolean isSignaling() {
+annotation_line=365, method_line=366:     public String screenshot() {
+annotation_line=390, method_line=391:     public boolean scroll(float f, float f2, float f3, float f4, long j) {
+annotation_line=399, method_line=400:     public void setConfig(String str, String str2) {
+annotation_line=412, method_line=413:     public void setTime(long j) {
+annotation_line=418, method_line=419:     public void touch(float f, float f2) {
+annotation_line=427, method_line=428:     public void updateSignalStatus(int i) {
+annotation_line=433, method_line=434:     public void upload_event(String str) {
+annotation_line=443, method_line=444:     public void upload_log(String str) {

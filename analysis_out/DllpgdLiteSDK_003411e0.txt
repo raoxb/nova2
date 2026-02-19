@@ -1,0 +1,17 @@
+            ;-- Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK.method.<clinit>()V:
+┌ 56: method.static.constructor.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method._clinit___V ();
+│           0x003411e0      22006c11       new-instance v0, Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK; ; SourceFile:1 ; 0x43184
+│           0x003411e4      13010c00       const/16 v1, 0x0c
+│           0x003411e8      23118820       new-array v1, v1, [B
+│           0x003411ec      260116000000   fill-array-data v1, 0x00341220
+│           0x003411f2      13020800       const/16 v2, 0x08
+│           0x003411f6      23228820       new-array v2, v2, [B        ; SourceFile:3
+│           0x003411fa      260219000000   fill-array-data v2, 0x00341234
+│           0x00341200      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+│                                                                      ; 0x70208 ; u"as\ub6b1"
+│           0x00341204      6e30c2021302   invoke-virtual {v3, v1, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2 ; method.public.LIllIIlIIII1_llllIIIIll1.LIllIIlIIII1_llllIIIIll1.method.llllIIIIll1__B_B_Ljava_lang_String_
+│           0x0034120a      0c01           move-result-object v1
+│           0x0034120c      70204c861000   invoke-direct {v0, v1}, Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK.<init>(Ljava/lang/String;)V ; 0x864c ; method.public.constructor.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.method._init__Ljava_lang_String__V
+│           0x00341212      69005b4a       sput-object v0, Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK;->INSTANCE Lc13/nim5/ez8/h5_proto/DllpgdLiteSDK; ; sym.Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK.sfield_INSTANCE:Lc13_nim5_ez8_h5_proto_DllpgdLiteSDK
+│                                                                      ; 0x94d68 ; "l\x11l\x11\xba/"
+│           0x00341216      0e00           return-void

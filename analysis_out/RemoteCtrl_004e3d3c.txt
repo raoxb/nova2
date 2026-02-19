@@ -1,0 +1,296 @@
+            ;-- method.static.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_IILllIIIIlIlllIII1_IllIIlIIII1_Ljava_lang_String__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(IILllIIIIlIlllIII1/IllIIlIIII1;Ljava/lang/String;)V:
+            0x004e3d3c      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57 ; SourceFile:7471
+            0x004e3d42      0b00           move-result-wide v0
+            0x004e3d44      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57
+            0x004e3d4a      0b02           move-result-wide v2         ; SourceFile:7473
+            0x004e3d4c      82c9           int-to-float v9, v12
+            0x004e3d4e      82da           int-to-float v10, v13       ; SourceFile:7481
+            0x004e3d50      1204           const/4 v4, 0
+            0x004e3d52      1207           const/4 v7, 0
+            0x004e3d54      0195           move v5, v9
+            0x004e3d56      01a6           move v6, v10                ; SourceFile:7485
+            0x004e3d58      77083c0e0000   invoke-static/range {v0..v7}, Landroid/view/MotionEvent.obtain(JJIFFI)Landroid/view/MotionEvent;
+            0x004e3d5e      0c0c           move-result-object v12
+            0x004e3d60      54ed7c84       iget-object v13, v14, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+            0x004e3d64      6e20a10ecd00   invoke-virtual {v13, v12}, Landroid/view/View.dispatchTouchEvent(Landroid/view/MotionEvent;)Z ; 0xea1
+            0x004e3d6a      6e10410e0c00   invoke-virtual {v12}, Landroid/view/MotionEvent.recycle()V ; 0xe41
+            0x004e3d70      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57
+            0x004e3d76      0b04           move-result-wide v4
+            0x004e3d78      7100570b0000   invoke-static {}, Landroid/os/SystemClock.uptimeMillis()J ; 0xb57
+            0x004e3d7e      0b0c           move-result-wide v12
+            0x004e3d80      13003200       const/16 v0, 0x32           ; '2'
+            0x004e3d84      8100           int-to-long v0, v0
+            0x004e3d86      9b060c00       add-long v6, v12, v0
+            0x004e3d8a      1218           const/4 v8, 0x1
+            0x004e3d8c      120b           const/4 v11, 0
+            0x004e3d8e      77083c0e0400   invoke-static/range {v4..v11}, Landroid/view/MotionEvent.obtain(JJIFFI)Landroid/view/MotionEvent;
+            0x004e3d94      0c0c           move-result-object v12
+            0x004e3d96      54ed7c84       iget-object v13, v14, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+            0x004e3d9a      6e20a10ecd00   invoke-virtual {v13, v12}, Landroid/view/View.dispatchTouchEvent(Landroid/view/MotionEvent;)Z ; 0xea1
+            0x004e3da0      6e10410e0c00   invoke-virtual {v12}, Landroid/view/MotionEvent.recycle()V ; 0xe41
+            0x004e3da6      54ec7c84       iget-object v12, v14, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView;
+            0x004e3daa      220da91f       new-instance v13, LllIIIIlIlllIII1/IllIIlIIII1$$ExternalSyntheticLambda17; ; 0x46a78
+            0x004e3dae      7030e3faed0f   invoke-direct {v13, v14, v15}, LllIIIIlIlllIII1/IllIIlIIII1$$ExternalSyntheticLambda17.<init>(LllIIIIlIlllIII1/IllIIlIIII1;Ljava/lang/String;)V ; 0xfae3
+            0x004e3db4      160e6400       const-wide/16 v14, 0x64     ; 'd'
+            0x004e3db8      6e40490fdcfe   invoke-virtual {v12, v13, v14, v15}, Landroid/view/View.postDelayed(Ljava/lang/Runnable;J)Z ; 0xf49
+            0x004e3dbe      0e00           return-void
+            0x004e3dc0      08000400       move-object/from16 v0, v4
+            0x004e3dc4      030000004c5c   move/16 v0, v23628
+            0x004e3dca      5400ec00       iget-object v0, v0, LIlIllIlllIllI1/lIIIIlllllIlll1;->llllIIIIll1 Ljava/lang/String;
+            0x004e3dce      0000           nop
+            ;-- method.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_ILjava_lang_String_Ljava_lang_Object__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(ILjava/lang/String;Ljava/lang/Object;)V:
+        ┌─< 0x004e3dd0      3a057d00       if-ltz v5, 0x004e3eca
+        │   0x004e3dd4      1226           const/4 v6, 0x2
+        │   0x004e3dd6      13000e00       const/16 v0, 0x0e
+        │   0x004e3dda      13010800       const/16 v1, 0x08
+       ┌──< 0x004e3dde      38054c00       if-eqz v5, 0x004e3e76
+       ││   0x004e3de2      1212           const/4 v2, 0x1
+       ││   0x004e3de4      13030d00       const/16 v3, 0x0d
+      ┌───< 0x004e3de8      32253700       if-eq v5, v2, 0x004e3e56
+     ┌────< 0x004e3dec      32652500       if-eq v5, v6, 0x004e3e36
+     ││││   0x004e3df0      1232           const/4 v2, 0x3
+    ┌─────< 0x004e3df2      32251200       if-eq v5, v2, 0x004e3e16
+    │││││   0x004e3df6      23158820       new-array v5, v1, [B
+    │││││   0x004e3dfa      260569000000   fill-array-data v5, 0x004e3ed4
+    │││││   0x004e3e00      23108820       new-array v0, v1, [B
+    │││││   0x004e3e04      26006c000000   fill-array-data v0, 0x004e3ee4
+    │││││   0x004e3e0a      6202ef00       sget-object v2, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+    │││││                                                              ; 0x70208 ; u"as\ub6b1"
+    │││││   0x004e3e0e      6e30c2025200   invoke-virtual {v2, v5, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+   ┌──────< 0x004e3e14      2840           goto 0x004e3e94
+   │└─────> 0x004e3e16      23058820       new-array v5, v0, [B
+   │ ││││   0x004e3e1a      260569000000   fill-array-data v5, 0x004e3ef4
+   │ ││││   0x004e3e20      23108820       new-array v0, v1, [B
+   │ ││││   0x004e3e24      260070000000   fill-array-data v0, 0x004e3f0c
+   │ ││││   0x004e3e2a      6202ef00       sget-object v2, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+   │ ││││                                                              ; 0x70208 ; u"as\ub6b1"
+   │ ││││   0x004e3e2e      6e30c2025200   invoke-virtual {v2, v5, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+   │┌─────< 0x004e3e34      2830           goto 0x004e3e94             ; SourceFile:7621
+   ││└────> 0x004e3e36      23358820       new-array v5, v3, [B
+   ││ │││   0x004e3e3a      2605           invalid
+   ││ │││   0x004e3e3c      6d000000       sput-short v0, LIIIlIllIlI1/IlIlIIlIII1;->lIIIIlllllIlll1 Ljava/lang/String; ; sym.LIIIlIllIlI1_IlIlIIlIII1.sfield_lIIIIlllllIlll1:Ljava_lang_String
+   ││ │││                                                              ; 0x6fa90
+   ││ │││   0x004e3e40      23108820       new-array v0, v1, [B
+   ││ │││   0x004e3e44      260074000000   fill-array-data v0, 0x004e3f34
+   ││ │││   0x004e3e4a      6202ef00       sget-object v2, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; SourceFile:7625 ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+   ││ │││                                                              ; 0x70208 ; u"as\ub6b1"
+   ││ │││   0x004e3e4e      6e30c2025200   invoke-virtual {v2, v5, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+   ││ │││   0x004e3e54      2820           goto 0x004e3e94
+   ││ └───> 0x004e3e56      23358820       new-array v5, v3, [B
+   ││  ││   0x004e3e5a      260571000000   fill-array-data v5, 0x004e3f44
+   ││  ││   0x004e3e60      23108820       new-array v0, v1, [B
+   ││  ││   0x004e3e64      260078000000   fill-array-data v0, 0x004e3f5c
+   ││  ││   0x004e3e6a      6202ef00       sget-object v2, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+   ││  ││                                                              ; 0x70208 ; u"as\ub6b1"
+   ││  ││   0x004e3e6e      6e30c2025200   invoke-virtual {v2, v5, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+   ││  ││   0x004e3e74      2810           goto 0x004e3e94
+   ││  └──> 0x004e3e76      23058820       new-array v5, v0, [B
+   ││   │   0x004e3e7a      260575000000   fill-array-data v5, 0x004e3f6c
+   ││   │   0x004e3e80      23108820       new-array v0, v1, [B
+   ││   │   0x004e3e84      26007c000000   fill-array-data v0, 0x004e3f84
+   ││   │   0x004e3e8a      6202ef00       sget-object v2, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+   ││   │                                                              ; 0x70208 ; u"as\ub6b1"
+   ││   │   0x004e3e8e      6e30c2025200   invoke-virtual {v2, v5, v0}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+   └└─────> 0x004e3e94      38071800       if-eqz v7, 0x004e3ec4
+        │   0x004e3e98      6e1044fb0400   invoke-virtual {v4}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44
+        │   0x004e3e9e      23658820       new-array v5, v6, [B
+        │   0x004e3ea2      260575000000   fill-array-data v5, 0x004e3f94
+        │   0x004e3ea8      23168820       new-array v6, v1, [B
+        │   0x004e3eac      260676000000   fill-array-data v6, 0x004e3fa0
+        │   0x004e3eb2      6200ef00       sget-object v0, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+        │                                                              ; 0x70208 ; u"as\ub6b1"
+        │   0x004e3eb6      6e30c2025006   invoke-virtual {v0, v5, v6}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+        │   0x004e3ebc      6e108cb70700   invoke-virtual {v7}, Ljava/lang/Object.toString()Ljava/lang/String; ; 0xb78c
+        │   0x004e3ec2      2804           goto 0x004e3eca
+        │   0x004e3ec4      6e1044fb0400   invoke-virtual {v4}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44
+        └─> 0x004e3eca      0e00           return-void
+            0x004e3ecc      00             invalid
+; .. payload of 8 byte(s)
+            0x004e3ed5      0a86           move-result v134
+            0x004e3ed7      091969558900   move-object/16 v21865, v137
+            0x004e3edd      030100080000   move/16 v2048, v0
+            0x004e3ee3      00e3           nop
+            0x004e3ee5      5de36b4b       iput-byte v3, v14, Lcom/google/android/material/R$attr;->backgroundInsetBottom I ; sym.Lcom_google_android_material_R_attr.sfield_backgroundInsetBottom:I
+                                                                       ; 0x955e8
+            0x004e3ee9      3d16d400       if-lez v22, 0x004e4091
+            0x004e3eed      0301000e0000   move/16 v3584, v0
+            0x004e3ef3      0018           nop
+            0x004e3ef5      0f7c           return v124
+            0x004e3ef7      2bfcd1cd1106   packed-switch v252, 0x004ddaa1
+            0x004e3efd      0a4b           move-result v75
+            0x004e3eff      06fcd8000000   move-wide/16 v216, v0
+            0x004e3f05      030100080000   move/16 v2048, v0
+            0x004e3f0b      0043           nop
+            0x004e3f0d      581949ae       iget-short v9, v1, field+44617
+            0x004e3f11      858e           long-to-float v14, v8
+            0x004e3f13      3c000301       if-gtz v0, 0x004e4119
+            0x004e3f17      000d           nop
+            0x004e3f19      0000           nop
+            0x004e3f1b      00dc           nop
+            0x004e3f1d      5a782893       iput-wide v8, v7, field+37672 ; sym.imp.Landroid_util_StateSet.method.trimStateSet__II__I
+                                                                       ; 0xb93d0 ; "o\x02T4\xce\xf4"
+            0x004e3f21      4020           invalid
+            0x004e3f23      4ad04c4f       aget-short v208, v76, v79
+            0x004e3f27      049c           move-wide v12, v9
+            0x004e3f29      0000           nop
+            0x004e3f2b      0000           nop
+            0x004e3f2d      030100080000   move/16 v2048, v0
+            0x004e3f33      0087           nop
+            0x004e3f35      0d1d           move-exception v29
+            0x004e3f37      4ac11463       aget-short v193, v20, v99
+            0x004e3f3b      67             invalid
+            0x004e3f3c      00             invalid
+; .. payload of 13 byte(s)
+            0x004e3f4b      68bfbe93       sput-wide v191, field+37822 ; sym.imp.Landroid_view_MenuItem_OnMenuItemClickListener.method.onMenuItemClick_Landroid_view_MenuItem__Z
+                                                                       ; 0xb9880
+            0x004e3f4f      6a7c0000       sput-boolean v124, LIIIlIllIlI1/IlIlIIlIII1;->lIIIIlllllIlll1 Ljava/lang/String; ; sym.LIIIlIllIlI1_IlIlIIlIII1.sfield_lIIIIlllllIlll1:Ljava_lang_String
+                                                                       ; 0x6fa90
+            0x004e3f53      0000           nop
+            0x004e3f55      030100080000   move/16 v2048, v0
+            0x004e3f5b      00f6           nop
+            0x004e3f5d      f0d52521bdb0   +invoke-object-init-range {}, Landroidx/appcompat/view/menu/MenuItemImpl.requestsActionButton()Z ; 0x2125
+            0x004e3f63      45000301       aget-wide v0, v3, v1
+            0x004e3f67      000e           nop
+            0x004e3f69      0000           nop
+            0x004e3f6b      00e9           nop
+            0x004e3f6d      b86d           shl-int/2addr v13, v6
+            0x004e3f6f      ea1b7594       +sget-wide-volatile v11, v1, field+38005
+            0x004e3f73      e5f6aa4a       +sget-volatile v6, v15, Lc13/nim5/ez8/h5_proto/signaling/ScrollEvent;->deltaY D
+            0x004e3f77      dd0e7c00       and-int/lit8 v14, v124, 0
+            0x004e3f7b      0000           nop
+            0x004e3f7d      030100080000   move/16 v2048, v0
+            0x004e3f83      00b2           nop
+            0x004e3f85      ef08884921d7   +execute-inline/range {v55073..v55080}, [4988]
+            0x004e3f8b      c800           mul-float/2addr v0, v0
+            0x004e3f8d      030100020000   move/16 v512, v0
+            0x004e3f93      00c6           nop
+            0x004e3f95      46000000       aget-object v0, v0, v0
+            0x004e3f99      030100080000   move/16 v2048, v0
+            0x004e3f9f      00fc           nop
+            0x004e3fa1      66963fd9       sget-short v150, field+55615
+            0x004e3fa5      73e0           invalid
+            0x004e3fa7      dd070002       and-int/lit8 v7, v0, 0x2
+            0x004e3fab      00             invalid
+            0x004e3fac      03000000635c   move/16 v0, v23651
+            0x004e3fb2      54006600       iget-object v0, v0, LIlIIIlIlIlIII1/llllIIIIll1$llllIIIIll1;->IlIlllIIlI1 I
+            0x004e3fb6      0000           nop
+            ;-- method.public.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_Ljava_lang_Exception__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(Ljava/lang/Exception;)V:
+            0x004e3fb8      1250           const/4 v0, 0x5
+            0x004e3fba      23008820       new-array v0, v0, [B
+            0x004e3fbe      26003d000000   fill-array-data v0, 0x004e4040
+            0x004e3fc4      13010800       const/16 v1, 0x08
+            0x004e3fc8      23128820       new-array v2, v1, [B
+            0x004e3fcc      26023e000000   fill-array-data v2, 0x004e4050
+            0x004e3fd2      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+                                                                       ; 0x70208 ; u"as\ub6b1"
+            0x004e3fd6      6e30c2020302   invoke-virtual {v3, v0, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004e3fdc      0c00           move-result-object v0
+            0x004e3fde      71201dd90600   invoke-static {v6, v0}, Lkotlin/jvm/internal/Intrinsics.checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V ; 0xd91d
+            0x004e3fe4      6e1044fb0500   invoke-virtual {v5}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44
+            0x004e3fea      0c00           move-result-object v0
+            0x004e3fec      22024417       new-instance v2, Ljava/lang/StringBuilder; ; 0x448e4
+            0x004e3ff0      7010f2b70200   invoke-direct {v2}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+            0x004e3ff6      13041400       const/16 v4, 0x14
+            0x004e3ffa      23448820       new-array v4, v4, [B
+            0x004e3ffe      26042d000000   fill-array-data v4, 0x004e4060
+            0x004e4004      23118820       new-array v1, v1, [B
+            0x004e4008      260136000000   fill-array-data v1, 0x004e407c
+            0x004e400e      6e30c2024301   invoke-virtual {v3, v4, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004e4014      0c01           move-result-object v1
+            0x004e4016      6e20feb71200   invoke-virtual {v2, v1}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+            0x004e401c      0c01           move-result-object v1
+            0x004e401e      712013fd1600   invoke-static {v6, v1}, LllllIIIIll1/lIIIIlllllIlll1.llllIIIIll1(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String; ; 0xfd13
+            0x004e4024      0c06           move-result-object v6
+            0x004e4026      6201704a       sget-object v1, Lc13/nim5/ez8/h5_proto/Log$LogLevel;->ERROR Lc13/nim5/ez8/h5_proto/Log$LogLevel; ; sym.Lc13_nim5_ez8_h5_proto_Log_LogLevel.sfield_ERROR:Lc13_nim5_ez8_h5_proto_Log_LogLevel
+                                                                       ; 0x94e10 ; "s\x11s\x11\xe5("
+            0x004e402a      71301afd0106   invoke-static {v1, v0, v6}, LlllllIllIl1/IllIIlIIII1.lIIIIlllllIlll1(Lc13/nim5/ez8/h5_proto/Log$LogLevel;Ljava/lang/String;Ljava/lang/String;)V ; 0xfd1a
+            0x004e4030      6e105efb0500   invoke-virtual {v5}, LllIIIIlIlllIII1/IllIIlIIII1.llIIllIl1()V ; 0xfb5e
+            0x004e4036      0e00           return-void
+            0x004e4038      00             invalid
+            0x004e4039      030100         invalid
+            0x004e403c      05000000       move-wide/from16 v0, v0
+            0x004e4040      9d015141       mul-long v1, v81, v65
+            0x004e4044      e9000000       +iput-wide-volatile v0, v0, LIIIlIllIlI1/IlIlIIlIII1;->lIIIIlllllIlll1 Ljava/lang/String; ; sym.LIIIlIllIlI1_IlIlIIlIII1.sfield_lIIIIlllllIlll1:Ljava_lang_String
+                                                                       ; 0x6fa90
+            0x004e4048      00             invalid
+; .. payload of 8 byte(s)
+            0x004e4051      7323           invalid
+            0x004e4053      2e9b88a2       cmpg-float v155, v136, v162
+            0x004e4057      59000301       iput v0, v0, LIlIlllIIlI1/llllIIIIll1;->llllllIlIIIlll1 Ljava/lang/String; ; sym.LIlIlllIIlI1_llllIIIIll1.sfield_llllllIlIIIlll1:Ljava_lang_String
+                                                                       ; 0x702a8 ; "e"
+            0x004e405b      0014           nop
+            0x004e405d      0000           nop
+            0x004e405f      000f           nop
+            0x004e4061      a07b55f7       and-long v123, v85, v247
+            0x004e4065      35b4a36a       if-ge v4, v11, 0x004f15ab
+            0x004e4069      a1605deb       or-long v96, v93, v235
+            0x004e406d      74b1a424b533   invoke-virtual/range {v13237..v13413}, Landroidx/appcompat/widget/AlertDialogLayout.tryOnMeasure(II)Z
+            0x004e4073      1a000301       const-string v0, str.200B   ; 0x55f1e0 ; "-\u0000\x10\n\x02\x18\x02\n\x02\x18\x02\n\x02\x18\x02\n\x02\b\x02\b\u00c2\x02\x18\u00002\b\x12\x04\x12\x020\x020\x01B\a\b\x02\u00a2\x06\x02\x10\x03\u00a8\x06\x04"
+            0x004e4077      0008           nop
+            0x004e4079      0000           nop
+            0x004e407b      004a           nop
+            0x004e407d      d2093a85       mul-int/lit16 v9, v0, 0x853a
+            0x004e4081      15ddcd03       const/high16 v221, 0x03cd0000
+            0x004e4085      00             invalid
+; .. payload of 6144 byte(s)
+            0x004e5886      54000300       iget-object v0, v0, LIIIlIllIlI1/IllIIlIIII1$lIIIIlllllIlll1;->llllIIIIll1 Landroid/webkit/WebView;
+            0x004e588a      0000           nop
+            ;-- method.static.public.final.synthetic.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_LllIIIIlIlllIII1_IllIIlIIII1_J_V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(LllIIIIlIlllIII1/IllIIlIIII1;J)V:
+            0x004e588c      5a018284       iput-wide v1, v0, LllIIIIlIlllIII1/IllIIlIIII1;->lIIIllllllIIII1 J ; SourceFile:6851 ; sym.LllIIIIlIlllIII1_IllIIlIIII1.ifield_lIIIllllllIIII1:J
+                                                                       ; 0xb1ea0
+            0x004e5890      0e00           return-void
+            0x004e5892      0000           nop
+            0x004e5894      02000200       move/from16 v0, v2
+            0x004e5898      02000000       move/from16 v0, v0
+            0x004e589c      9d5d5400       mul-long v93, v84, v0
+            0x004e58a0      0400           move-wide v0, v0
+            0x004e58a2      0000           nop
+            ;-- method.static.public.final.synthetic.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_LllIIIIlIlllIII1_IllIIlIIII1_Lorg_webrtc_DataChannel_Buffer__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(LllIIIIlIlllIII1/IllIIlIIII1;Lorg/webrtc/DataChannel$Buffer;)V:
+            0x004e58a4      6e2082fb1000   invoke-virtual {v0, v1}, LllIIIIlIlllIII1/IllIIlIIII1.llllIIIIll1(Lorg/webrtc/DataChannel$Buffer;)V ; 0xfb82 ; SourceFile:6849
+            0x004e58aa      0e00           return-void
+            0x004e58ac      02000200       move/from16 v0, v2
+            0x004e58b0      0000           nop
+            0x004e58b2      0000           nop
+            0x004e58b4      a45d5400       shr-long v93, v84, v0
+            0x004e58b8  ~   030000005b01   move/16 v0, v347
+            ;-- method.static.public.final.synthetic.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_LllIIIIlIlllIII1_IllIIlIIII1_Lorg_webrtc_DataChannel__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(LllIIIIlIlllIII1/IllIIlIIII1;Lorg/webrtc/DataChannel;)V:
+            0x004e58bc      5b017b84       iput-object v1, v0, LllIIIIlIlllIII1/IllIIlIIII1;->IlIlllIIlI1 Lorg/webrtc/DataChannel; ; SourceFile:6850 ; sym.LllIIIIlIlllIII1_IllIIlIIII1.ifield_IlIlllIIlI1:Lorg_webrtc_DataChannel
+                                                                       ; 0xb1e68
+            0x004e58c0      0e00           return-void
+            0x004e58c2      0000           nop
+            0x004e58c4      1200           const/4 v0, 0
+            0x004e58c6      02000900       move/from16 v0, v9
+            0x004e58ca      0100           move v0, v0
+            0x004e58cc      ab5d5400       add-double v93, v84, v0
+            0x004e58d0      8805           float-to-long v5, v0
+            0x004e58d2      0000           nop
+            ;-- method.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.llllIIIIll1_Lorg_webrtc_DataChannel_Buffer__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.llllIIIIll1(Lorg/webrtc/DataChannel$Buffer;)V:
+            0x004e58d4      080a1000       move-object/from16 v10, v16
+            0x004e58d8      130b0800       const/16 v11, 0x08
+            0x004e58dc      08001100       move-object/from16 v0, v17  ; SourceFile:6854
+            0x004e58e0      5400a085       iget-object v0, v0, Lorg/webrtc/DataChannel$Buffer;->data Ljava/nio/ByteBuffer;
+            0x004e58e4      6e10e3b80000   invoke-virtual {v0}, Ljava/nio/Buffer.remaining()I ; 0xb8e3
+            0x004e58ea      0a01           move-result v1
+            0x004e58ec      23118820       new-array v1, v1, [B        ; SourceFile:6858
+            0x004e58f0      6e20f0b81000   invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer.get([B)Ljava/nio/ByteBuffer; ; 0xb8f0
+            0x004e58f6      22004217       new-instance v0, Ljava/lang/String; ; 0x448dc
+            0x004e58fa      6202e67a       sget-object v2, Lkotlin/text/Charsets;->UTF_8 Ljava/nio/charset/Charset; ; sym.Lkotlin_text_Charsets.sfield_UTF_8:Ljava_nio_charset_Charset
+                                                                       ; 0xad1c0
+            0x004e58fe      7030b2b71002   invoke-direct {v0, v1, v2}, Ljava/lang/String.<init>([BLjava/nio/charset/Charset;)V ; 0xb7b2
+            0x004e5904      22014620       new-instance v1, Lorg/json/JSONObject; ; SourceFile:6862 ; 0x46cec
+            0x004e5908      70200efe0100   invoke-direct {v1, v0}, Lorg/json/JSONObject.<init>(Ljava/lang/String;)V ; 0xfe0e ; SourceFile:6863
+            0x004e590e      1260           const/4 v0, 0x6
+            0x004e5910      23028820       new-array v2, v0, [B
+            0x004e5914      260234030000   fill-array-data v2, 0x004e5f84
+            0x004e591a      23b38820       new-array v3, v11, [B
+            0x004e591e      260337030000   fill-array-data v3, 0x004e5f94
+            0x004e5924      712012023200   invoke-static {v2, v3}, LIlIlllIIlI1/IllIIlIIII1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x212
+            0x004e592a      0c02           move-result-object v2
+            0x004e592c      6e2015fe2100   invoke-virtual {v1, v2}, Lorg/json/JSONObject.getString(Ljava/lang/String;)Ljava/lang/String; ; 0xfe15

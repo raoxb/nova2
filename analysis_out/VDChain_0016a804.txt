@@ -1,0 +1,23 @@
+            ;-- LIIIlIllIlI1/IllIIlIIII1.method.llllIIIIll1()Landroid/graphics/Bitmap;:
+            ; CALL XREF from method.public.LlIllIlIll1_llllIllIl1.LlIllIlIll1_llllIllIl1.method.llllIIIIll1_Landroid_webkit_WebView__Landroid_graphics_Bitmap_ @ 0x4d8588
+┌ 54: method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1__Landroid_graphics_Bitmap_ ();
+│           0x0016a804      1200           const/4 v0, 0
+│           0x0016a806      54810b00       iget-object v1, v8, LIIIlIllIlI1/IllIIlIIII1;->llllIllIl1 Landroid/media/ImageReader;
+│           0x0016a80a      6e10190a0100   invoke-virtual {v1}, Landroid/media/ImageReader.acquireLatestImage()Landroid/media/Image; ; 0xa19
+│           0x0016a810      0c01           move-result-object v1
+│           0x0016a812      71100e000100   invoke-static {v1}, LIIIlIllIlI1/IllIIlIIII1.lIIIIlllllIlll1(Landroid/media/Image;)Landroid/graphics/Bitmap; ; 0xe ; method.static.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.lIIIIlllllIlll1_Landroid_media_Image__Landroid_graphics_Bitmap_
+│           0x0016a818      0c00           move-result-object v0
+│       ┌─< 0x0016a81a      38013800       if-eqz v1, 0x0016a88a
+│      ┌──< 0x0016a81e      2833           goto 0x0016a884
+..
+│     │││   ; CODE XREF from method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1__Landroid_graphics_Bitmap_ @ 0x16a81e
+│     │└──> 0x0016a884      6e10150a0100   invoke-virtual {v1}, Landroid/media/Image.close()V ; 0xa15
+│     └┌└─> 0x0016a88a      39000c00       if-nez v0, 0x0016a8a2
+│      │    0x0016a88e      1c010b00       const-class v1, LIIIlIllIlI1/IllIIlIIII1; ; 0x55a91c
+│      │    0x0016a892      1d01           monitor-enter v1
+│      │    0x0016a894      54800800       iget-object v0, v8, LIIIlIllIlI1/IllIIlIIII1;->IllIIlIIII1 Landroid/graphics/Bitmap;
+│      │    0x0016a898      1e01           monitor-exit v1
+│      │┌─< 0x0016a89a      2804           goto 0x0016a8a2
+..
+│      ││   ; CODE XREF from method.public.LIIIlIllIlI1_IllIIlIIII1.LIIIlIllIlI1_IllIIlIIII1.method.llllIIIIll1__Landroid_graphics_Bitmap_ @ 0x16a89a
+│      └└─> 0x0016a8a2      1100           return-object v0

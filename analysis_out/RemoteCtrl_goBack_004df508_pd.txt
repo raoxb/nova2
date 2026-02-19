@@ -1,0 +1,239 @@
+            ;-- method.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.IlIlIIIlIlIlll1__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.IlIlIIIlIlIlll1()V:
+            0x004df508      54207c84       iget-object v0, v2, LllIIIIlIlllIII1/IllIIlIIII1;->IlIllll1 Landroid/webkit/WebView; ; SourceFile:1
+            0x004df50c      2201b21f       new-instance v1, LllIIIIlIlllIII1/IllIIlIIII1$$ExternalSyntheticLambda4; ; 0x46a9c
+            0x004df510      7020f5fa2100   invoke-direct {v1, v2}, LllIIIIlIlllIII1/IllIIlIIII1$$ExternalSyntheticLambda4.<init>(LllIIIIlIlllIII1/IllIIlIIII1;)V ; 0xfaf5
+            0x004df516      6e20480f1000   invoke-virtual {v0, v1}, Landroid/view/View.post(Ljava/lang/Runnable;)Z ; 0xf48
+            0x004df51c      0e00           return-void
+            0x004df51e      0000           nop
+            0x004df520      0a00           move-result v0
+            0x004df522      0100           move v0, v0
+            0x004df524      030000005559   move/16 v0, v22869
+            0x004df52a      5400d800       iget-object v0, v0, LIlIlIIlIII1/llllIIIIll1$llllIIIIll1;->llllIIIIll1 I
+            0x004df52e      0000           nop
+            ;-- method.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.IlIlIIlIII1__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.IlIlIIlIII1()V:
+            0x004df530      6e1044fb0900   invoke-virtual {v9}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44 ; SourceFile:2
+            0x004df536      13001200       const/16 v0, 0x12
+            0x004df53a      23008820       new-array v0, v0, [B
+            0x004df53e      260071000000   fill-array-data v0, 0x004df628
+            0x004df544      13010800       const/16 v1, 0x08
+            0x004df548      23128820       new-array v2, v1, [B
+            0x004df54c      260278000000   fill-array-data v2, 0x004df644
+            0x004df552      6203ef00       sget-object v3, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+                                                                       ; 0x70208 ; u"as\ub6b1"
+            0x004df556      6e30c2020302   invoke-virtual {v3, v0, v2}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df55c      22005520       new-instance v0, Lorg/webrtc/MediaConstraints; ; 0x46d28
+            0x004df560      701036fe0000   invoke-direct {v0}, Lorg/webrtc/MediaConstraints.<init>()V ; 0xfe36 ; SourceFile:7
+            0x004df566      5402a985       iget-object v2, v0, Lorg/webrtc/MediaConstraints;->mandatory Ljava/util/List;
+            0x004df56a      22045420       new-instance v4, Lorg/webrtc/MediaConstraints$KeyValuePair; ; SourceFile:8 ; 0x46d24
+            0x004df56e      13051300       const/16 v5, 0x13           ; SourceFile:9
+            0x004df572      23568820       new-array v6, v5, [B
+            0x004df576      26066b000000   fill-array-data v6, 0x004df654
+            0x004df57c      23178820       new-array v7, v1, [B
+            0x004df580      260774000000   fill-array-data v7, 0x004df670
+            0x004df586      6e30c2026307   invoke-virtual {v3, v6, v7}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df58c      0c06           move-result-object v6
+            0x004df58e      1247           const/4 v7, 0x4
+            0x004df590      23778820       new-array v7, v7, [B
+            0x004df594      260772000000   fill-array-data v7, 0x004df680
+            0x004df59a      23188820       new-array v8, v1, [B
+            0x004df59e      260873000000   fill-array-data v8, 0x004df68c
+            0x004df5a4      6e30c2027308   invoke-virtual {v3, v7, v8}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df5aa      0c07           move-result-object v7
+            0x004df5ac      703035fe6407   invoke-direct {v4, v6, v7}, Lorg/webrtc/MediaConstraints$KeyValuePair.<init>(Ljava/lang/String;Ljava/lang/String;)V ; 0xfe35
+            0x004df5b2      7220e9ba4200   invoke-interface {v2, v4}, Ljava/util/List.add(Ljava/lang/Object;)Z ; 0xbae9
+            0x004df5b8      5402a985       iget-object v2, v0, Lorg/webrtc/MediaConstraints;->mandatory Ljava/util/List;
+            0x004df5bc      22045420       new-instance v4, Lorg/webrtc/MediaConstraints$KeyValuePair; ; 0x46d24
+            0x004df5c0      23558820       new-array v5, v5, [B
+            0x004df5c4      260568000000   fill-array-data v5, 0x004df69c
+            0x004df5ca      23168820       new-array v6, v1, [B
+            0x004df5ce      260671000000   fill-array-data v6, 0x004df6b8
+            0x004df5d4      6e30c2025306   invoke-virtual {v3, v5, v6}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df5da      0c05           move-result-object v5
+            0x004df5dc      1256           const/4 v6, 0x5
+            0x004df5de      23668820       new-array v6, v6, [B
+            0x004df5e2      26066f000000   fill-array-data v6, 0x004df6c8
+            0x004df5e8      23118820       new-array v1, v1, [B
+            0x004df5ec      260172000000   fill-array-data v1, 0x004df6d8
+            0x004df5f2      6e30c2026301   invoke-virtual {v3, v6, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df5f8      0c01           move-result-object v1
+            0x004df5fa      703035fe5401   invoke-direct {v4, v5, v1}, Lorg/webrtc/MediaConstraints$KeyValuePair.<init>(Ljava/lang/String;Ljava/lang/String;)V ; 0xfe35
+            0x004df600      7220e9ba4200   invoke-interface {v2, v4}, Ljava/util/List.add(Ljava/lang/Object;)Z ; 0xbae9
+            0x004df606      5491           invalid
+            0x004df608      7d84           neg-long v4, v8
+            0x004df60a      38010a00       if-eqz v1, 0x004df61e
+            0x004df60e      2202bd1f       new-instance v2, LllIIIIlIlllIII1/IllIIlIIII1$lIIIIlllllIlll1; ; 0x46ac8
+            0x004df612      702013fb9200   invoke-direct {v2, v9}, LllIIIIlIlllIII1/IllIIlIIII1$lIIIIlllllIlll1.<init>(LllIIIIlIlllIII1/IllIIlIIII1;)V ; 0xfb13
+            0x004df618      6e3042fe2100   invoke-virtual {v1, v2, v0}, Lorg/webrtc/PeerConnection.createAnswer(Lorg/webrtc/SdpObserver;Lorg/webrtc/MediaConstraints;)V ; 0xfe42
+            0x004df61e      0e00           return-void
+            0x004df620      00             invalid
+; .. payload of 18 byte(s)
+            0x004df633      0b0b           move-result-wide v11
+            0x004df635      f7c645a0       +iput-object-quick v6, v12, [0x0]
+            0x004df639      fd0000000301   invoke-custom/range {v259..v258}, call_site+0
+            0x004df63f      0008           nop
+            0x004df641      0000           nop
+            0x004df643      00c5           nop
+            0x004df645      8ff9           int-to-short v9, v15
+            0x004df647      b14a           sub-int/2addr v10, v4
+            0x004df649      99b53200       shr-int v181, v50, v0
+            0x004df64d      030100130000   move/16 v4864, v0
+            0x004df653      008c           nop
+            0x004df655      fa504f3eb0c9.  invoke-polymorphic {v0, v11, v9, v12, v0}, Landroidx/constraintlayout/motion/utils/ViewSpline$ScaleYset.<init>()V, proto+42496
+            0x004df65d      ff53           invalid
+            0x004df65f      433a           invalid
+            0x004df661      81f0           int-to-long v0, v15
+            0x004df663      3ba7f959       if-gez v167, 0x004eaa55
+            0x004df667      0000           nop
+            0x004df669      030100080000   move/16 v2048, v0
+            0x004df66f      00c3           nop
+            0x004df671      9c362a4c       sub-long v54, v42, v76
+            0x004df675      e4a65200       +iput-volatile v6, v10, LIlIIIIllllIlI1/lIIIIlllllIlll1;->llIIllIl1 I
+            0x004df679      030100040000   move/16 v1024, v0
+            0x004df67f      00d8           nop
+            0x004df681      09f839000301   move-object/16 v57, v259
+            0x004df687      0008           nop
+            0x004df689      0000           nop
+            0x004df68b      00ac           nop
+            0x004df68d      7b8d           neg-int v13, v8
+            0x004df68f      5c58e6c9       iput-boolean v8, v5, field+51686 ; 0xd49c0
+            0x004df693      740003010013   invoke-virtual/range {v4864..v4863}, LIlIIIlIlIlIII1/llllIIIIll1.llllIIIIll1([BIII)Ljava/lang/String;
+            0x004df699      0000           nop
+            0x004df69b      00fd           nop
+            0x004df69d      f212085a       +iget-quick v2, v1, [0x0]
+            0x004df6a1      9502a8d7       and-int v2, v168, v215
+            0x004df6a5      f711045e       +iput-object-quick v1, v1, [0x0]
+            0x004df6a9      a42c8fd6       shr-long v44, v143, v214
+            0x004df6ad      fd1b00000301   invoke-custom/range {v259..v285}, call_site+0
+            0x004df6b3      0008           nop
+            0x004df6b5      0000           nop
+            0x004df6b7      00b2           nop
+            0x004df6b9      94746d28       rem-int v116, v109, v40
+            0x004df6bd      c16d           or-long/2addr v13, v6
+            0x004df6bf      fa0003010005.  invoke-polymorphic 0, LIlIIIlIlIlIII1/llllIIIIll1.llllIIIIll1([BIII)Ljava/lang/String;, ()B
+            0x004df6c7      00f9           nop
+            0x004df6c9      4580245a       aget-wide v128, v36, v90
+            0x004df6cd      0000           nop
+            0x004df6cf      0000           nop
+            0x004df6d1      030100080000   move/16 v2048, v0
+            0x004df6d7      009f           nop
+            0x004df6d9      24ec573fcadb   filled-new-array {}, class+16215
+            0x004df6df      33010001       if-ne v1, v0, 0x004df8df
+            0x004df6e3      00             invalid
+            0x004df6e4      0100           move v0, v0
+            0x004df6e6      0000           nop
+            0x004df6e8      9e2a4f00       div-long v42, v79, v0
+            0x004df6ec      0400           move-wide v0, v0
+            0x004df6ee      0000           nop
+            ;-- method.static.public.final.synthetic.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.IlIlIIlIII1_LllIIIIlIlllIII1_IllIIlIIII1__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.IlIlIIlIII1(LllIIIIlIlllIII1/IllIIlIIII1;)V:
+            0x004df6f0      6e105bfb0000   invoke-virtual {v0}, LllIIIIlIlllIII1/IllIIlIIII1.lIlllIIIII1()V ; 0xfb5b ; SourceFile:1
+            0x004df6f6      0e00           return-void
+            0x004df6f8      090001000300   move-object/16 v1, v3
+            0x004df6fe      030068595400   move/16 v22888, v84
+            0x004df704      08010000       move-object/from16 v1, v0
+            ;-- method.public.final.LllIIIIlIlllIII1_IllIIlIIII1.LllIIIIlIlllIII1_IllIIlIIII1.method.IlIllIlllIllI1__V:
+            ;-- LllIIIIlIlllIII1/IllIIlIIII1.method.IlIllIlllIllI1()V:
+            0x004df708      54807d84       iget-object v0, v8, LllIIIIlIlllIII1/IllIIlIIII1;->IllIIlIIII1 Lorg/webrtc/PeerConnection; ; SourceFile:2
+            0x004df70c      13010800       const/16 v1, 0x08
+            0x004df710      38004a00       if-eqz v0, 0x004df7a4
+            0x004df714      6e1045fe0000   invoke-virtual {v0}, Lorg/webrtc/PeerConnection.getSenders()Ljava/util/List; ; 0xfe45 ; SourceFile:1681
+            0x004df71a      0c00           move-result-object v0
+            0x004df71c      38004400       if-eqz v0, 0x004df7a4
+            0x004df720      721030b70000   invoke-interface {v0}, Ljava/lang/Iterable.iterator()Ljava/util/Iterator; ; 0xb730
+            0x004df726      0c00           move-result-object v0
+            0x004df728      7210cdba0000   invoke-interface {v0}, Ljava/util/Iterator.hasNext()Z ; 0xbacd
+            0x004df72e      0a02           move-result v2
+            0x004df730      38023a00       if-eqz v2, 0x004df7a4
+            0x004df734      7210ceba0000   invoke-interface {v0}, Ljava/util/Iterator.next()Ljava/lang/Object; ; 0xbace
+            0x004df73a      0c02           move-result-object v2
+            0x004df73c      1f026c20       check-cast v2, Lorg/webrtc/RtpSender;
+            0x004df740      54837d84       iget-object v3, v8, LllIIIIlIlllIII1/IllIIlIIII1;->IllIIlIIII1 Lorg/webrtc/PeerConnection;
+            0x004df744      3803f2ff       if-eqz v3, 0x004ff728
+            0x004df748      6e2047fe2300   invoke-virtual {v3, v2}, Lorg/webrtc/PeerConnection.removeTrack(Lorg/webrtc/RtpSender;)Z ; 0xfe47 ; SourceFile:1686
+            0x004df74e      28ed           goto 0x004df728
+            0x004df750      0d02           move-exception v2           ; SourceFile:1688
+            0x004df752      6e1044fb0800   invoke-virtual {v8}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44
+            0x004df758      0c03           move-result-object v3
+            0x004df75a      22044417       new-instance v4, Ljava/lang/StringBuilder; ; 0x448e4
+            0x004df75e      7010f2b70400   invoke-direct {v4}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+            0x004df764      13051400       const/16 v5, 0x14
+            0x004df768      23558820       new-array v5, v5, [B
+            0x004df76c      26058a000000   fill-array-data v5, 0x004df888
+            0x004df772      23168820       new-array v6, v1, [B
+            0x004df776      260693000000   fill-array-data v6, 0x004df8a4
+            0x004df77c      6207ef00       sget-object v7, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+                                                                       ; 0x70208 ; u"as\ub6b1"
+            0x004df780      6e30c2025706   invoke-virtual {v7, v5, v6}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df786      0c05           move-result-object v5
+            0x004df788      6e20feb75400   invoke-virtual {v4, v5}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe ; SourceFile:1696
+            0x004df78e      0c04           move-result-object v4
+            0x004df790      712013fd4200   invoke-static {v2, v4}, LllllIIIIll1/lIIIIlllllIlll1.llllIIIIll1(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String; ; 0xfd13
+            0x004df796      0c02           move-result-object v2
+            0x004df798      6204704a       sget-object v4, Lc13/nim5/ez8/h5_proto/Log$LogLevel;->ERROR Lc13/nim5/ez8/h5_proto/Log$LogLevel; ; sym.Lc13_nim5_ez8_h5_proto_Log_LogLevel.sfield_ERROR:Lc13_nim5_ez8_h5_proto_Log_LogLevel
+                                                                       ; 0x94e10 ; "s\x11s\x11\xe5("
+            0x004df79c      71301afd3402   invoke-static {v4, v3, v2}, LlllllIllIl1/IllIIlIIII1.lIIIIlllllIlll1(Lc13/nim5/ez8/h5_proto/Log$LogLevel;Ljava/lang/String;Ljava/lang/String;)V ; 0xfd1a
+            0x004df7a2      28c3           goto 0x004df728
+            0x004df7a4      54807d84       iget-object v0, v8, LllIIIIlIlllIII1/IllIIlIIII1;->IllIIlIIII1 Lorg/webrtc/PeerConnection;
+            0x004df7a8      38002f00       if-eqz v0, 0x004df806       ; SourceFile:1702
+            0x004df7ac      6e1043fe0000   invoke-virtual {v0}, Lorg/webrtc/PeerConnection.dispose()V ; 0xfe43
+            0x004df7b2      282a           goto 0x004df806             ; SourceFile:1704
+            0x004df7b4      0d00           move-exception v0
+            0x004df7b6      6e1044fb0800   invoke-virtual {v8}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44 ; SourceFile:1705
+            0x004df7bc      0c02           move-result-object v2
+            0x004df7be      22034417       new-instance v3, Ljava/lang/StringBuilder; ; 0x448e4
+            0x004df7c2      7010f2b70300   invoke-direct {v3}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+            0x004df7c8      13041e00       const/16 v4, 0x1e
+            0x004df7cc      23448820       new-array v4, v4, [B
+            0x004df7d0      26046e000000   fill-array-data v4, 0x004df8b4
+            0x004df7d6      23158820       new-array v5, v1, [B
+            0x004df7da      26057d000000   fill-array-data v5, 0x004df8dc
+            0x004df7e0      6206ef00       sget-object v6, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+                                                                       ; 0x70208 ; u"as\ub6b1"
+            0x004df7e4      6e30c2024605   invoke-virtual {v6, v4, v5}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df7ea      0c04           move-result-object v4
+            0x004df7ec      6e20feb74300   invoke-virtual {v3, v4}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+            0x004df7f2      0c03           move-result-object v3
+            0x004df7f4      712013fd3000   invoke-static {v0, v3}, LllllIIIIll1/lIIIIlllllIlll1.llllIIIIll1(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String; ; 0xfd13
+            0x004df7fa      0c00           move-result-object v0
+            0x004df7fc      6203704a       sget-object v3, Lc13/nim5/ez8/h5_proto/Log$LogLevel;->ERROR Lc13/nim5/ez8/h5_proto/Log$LogLevel; ; sym.Lc13_nim5_ez8_h5_proto_Log_LogLevel.sfield_ERROR:Lc13_nim5_ez8_h5_proto_Log_LogLevel
+                                                                       ; 0x94e10 ; "s\x11s\x11\xe5("
+            0x004df800      71301afd2300   invoke-static {v3, v2, v0}, LlllllIllIl1/IllIIlIIII1.lIIIIlllllIlll1(Lc13/nim5/ez8/h5_proto/Log$LogLevel;Ljava/lang/String;Ljava/lang/String;)V ; 0xfd1a
+            0x004df806      1200           const/4 v0, 0
+            0x004df808      5b807d84       iput-object v0, v8, LllIIIIlIlllIII1/IllIIlIIII1;->IllIIlIIII1 Lorg/webrtc/PeerConnection; ; sym.LllIIIIlIlllIII1_IllIIlIIII1.ifield_IllIIlIIII1:Lorg_webrtc_PeerConnection
+                                                                       ; 0xb1e78
+            0x004df80c      54827b84       iget-object v2, v8, LllIIIIlIlllIII1/IllIIlIIII1;->IlIlllIIlI1 Lorg/webrtc/DataChannel;
+            0x004df810      38022f00       if-eqz v2, 0x004df86e
+            0x004df814      6e102bfe0200   invoke-virtual {v2}, Lorg/webrtc/DataChannel.close()V ; 0xfe2b
+            0x004df81a      282a           goto 0x004df86e
+            0x004df81c      0d02           move-exception v2
+            0x004df81e      6e1044fb0800   invoke-virtual {v8}, LllIIIIlIlllIII1/IllIIlIIII1.IlIllll1()Ljava/lang/String; ; 0xfb44
+            0x004df824      0c03           move-result-object v3
+            0x004df826      22044417       new-instance v4, Ljava/lang/StringBuilder; ; 0x448e4
+            0x004df82a      7010f2b70400   invoke-direct {v4}, Ljava/lang/StringBuilder.<init>()V ; 0xb7f2
+            0x004df830      13051a00       const/16 v5, 0x1a
+            0x004df834      23558820       new-array v5, v5, [B
+            0x004df838      260556000000   fill-array-data v5, 0x004df8ec
+            0x004df83e      23118820       new-array v1, v1, [B
+            0x004df842      260163000000   fill-array-data v1, 0x004df910
+            0x004df848      6206ef00       sget-object v6, LIlIlllIIlI1/IllIIlIIII1;->llllIIIIll1 LIllIIlIIII1/llllIIIIll1; ; sym.LIlIlllIIlI1_IllIIlIIII1.sfield_llllIIIIll1:LIllIIlIIII1_llllIIIIll1
+                                                                       ; 0x70208 ; u"as\ub6b1"
+            0x004df84c      6e30c2025601   invoke-virtual {v6, v5, v1}, LIllIIlIIII1/llllIIIIll1.llllIIIIll1([B[B)Ljava/lang/String; ; 0x2c2
+            0x004df852      0c01           move-result-object v1
+            0x004df854      6e20feb71400   invoke-virtual {v4, v1}, Ljava/lang/StringBuilder.append(Ljava/lang/String;)Ljava/lang/StringBuilder; ; 0xb7fe
+            0x004df85a      0c01           move-result-object v1
+            0x004df85c      712013fd1200   invoke-static {v2, v1}, LllllIIIIll1/lIIIIlllllIlll1.llllIIIIll1(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String; ; 0xfd13
+            0x004df862      0c01           move-result-object v1
+            0x004df864      6202704a       sget-object v2, Lc13/nim5/ez8/h5_proto/Log$LogLevel;->ERROR Lc13/nim5/ez8/h5_proto/Log$LogLevel; ; sym.Lc13_nim5_ez8_h5_proto_Log_LogLevel.sfield_ERROR:Lc13_nim5_ez8_h5_proto_Log_LogLevel
+                                                                       ; 0x94e10 ; "s\x11s\x11\xe5("
+            0x004df868      71301afd3201   invoke-static {v2, v3, v1}, LlllllIllIl1/IllIIlIIII1.lIIIIlllllIlll1(Lc13/nim5/ez8/h5_proto/Log$LogLevel;Ljava/lang/String;Ljava/lang/String;)V ; 0xfd1a
+            0x004df86e      5b807b84       iput-object v0, v8, LllIIIIlIlllIII1/IllIIlIIII1;->IlIlllIIlI1 Lorg/webrtc/DataChannel; ; sym.LllIIIIlIlllIII1_IllIIlIIII1.ifield_IlIlllIIlI1:Lorg_webrtc_DataChannel
+                                                                       ; 0xb1e68
+            0x004df872      54809784       iget-object v0, v8, LllIIIIlIlllIII1/IllIIlIIII1;->lllllIllIl1 Ljava/util/concurrent/CopyOnWriteArrayList;
+            0x004df876      6e108fbb0000   invoke-virtual {v0}, Ljava/util/concurrent/CopyOnWriteArrayList.clear()V ; 0xbb8f
+            0x004df87c      0e00           return-void
+            0x004df87e      0000           nop
+            0x004df880      00             invalid
+; .. payload of 20 byte(s)
+            0x004df895      43fc           invalid
