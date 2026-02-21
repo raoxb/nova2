@@ -1,0 +1,8 @@
+{
+  "content": {
+    "sdpOffer": {
+      "type": "offer",
+      "sdp": "v=0..."
+    }
+  }
+}

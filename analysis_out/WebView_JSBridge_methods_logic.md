@@ -150,3 +150,56 @@
 3. 回传链路上，`screenshot()` 并不直接自己抓屏，而是委托底层采集对象，最后统一转成 Base64 PNG 返回给 JS。
 
 4. `done()` 是会话收口动作：它不仅上报结果，还触发桥接卸载与 WebView 销毁，结束当前页面控制会话。
+
+## 5) 拟人滚动增强（重建代码）
+
+在重建文件 `analysis_out/reconstructed_apicmob_bridge.java` 中，`GestureScrollTask` 已升级为更接近真人手势：
+
+1. 多段路径 + 可选轻微过冲回拉（非单一曲线）。
+2. 三阶段速度模型（加速/巡航/减速）+ minimum-jerk 混合。
+3. 非固定帧间隔（按阶段变化）。
+4. 相关抖动（AR-like）而非白噪声。
+5. 末端 settle + 抬手，保证手势收口。
+6. 触摸物理量动态注入：每帧生成并更新 `pressure/size/orientation/touchMajor/toolMajor`。
+7. 滚动反馈闭环：周期读取 `WebView.getScrollX/getScrollY`，根据实际滚动响应实时调整
+   - 轨迹前进偏置（沿切线推进）
+   - 速度增益（快/慢）
+   - 压力增益（更“压手”）
+8. 个体画像一致性：引入 `HumanScrollPersona`，在同一桥接会话内保持稳定偏好，并在每次手势后按统计值渐进更新（非每次完全重随机）。
+9. 场景噪声：MOVE 阶段低概率注入“纠偏微回拉”事件，模拟真人修正动作。
+10. 末端多模式收口：`DIRECT_UP` / `SETTLE_AND_UP` / `MICRO_REBOUND` 三种结束模式混合，而非固定模板。
+11. 多指短促干预：在中段 MOVE 期间低概率触发第二指
+- 发送 `ACTION_POINTER_DOWN(index=1)` 进入双指态；
+- 若干帧内持续双指 `ACTION_MOVE`；
+- 再发送 `ACTION_POINTER_UP(index=1)` 退回单指，并在手势结束前兜底抬起第二指。
+12. 边缘触控建模：采样 `WebView` 尺寸后，分段触发 edge episode（left/right/top/bottom），在 1~数帧内把坐标向边缘带拉拽并统计 edge 命中。
+13. 误触建模：MOVE 阶段插入短暂离轨点（侧向偏移），随后立即回到主轨迹；该“离轨-回归”可在单指或双指态下发生，并单独计数 `misTouchEvents`。
+
+并提供两套预设：
+
+- `ScrollProfile.NATURAL`（默认）：更稳、更像普通用户。
+- `ScrollProfile.AGGRESSIVE`：更随机，抖动/停顿/过冲更明显。
+
+可通过桥接对象的 `setScrollProfile(...)` 切换档位。
+
+### 5.1 参数外置（A/B 调参）
+
+重建代码已新增 `GestureScrollTask.BehaviorConfig`，并在桥接层提供：
+
+- `setScrollBehaviorConfig(String json)`
+- `getScrollBehaviorConfig()`
+
+配置按 `natural / aggressive / trace` 三段组织，关键参数包括：
+
+- 多指：`multiTouchStartProb`, `multiTouchFramesMin/Max`, `multiTouchMinDistancePx`
+- 边缘：`edgeEpisodeChance`, `edgeEpisodeProgressMin/Max`, `edgeBiasBandPx`, `edgeNearBandPx`
+- 误触：`misTouchChance`, `misTouchLateralMinPx`, `misTouchCooldownMin/Max`
+- 修正：`correctiveChance`
+
+### 5.2 事件序列导出（CSV）
+
+`BehaviorConfig.trace.enabled=true` 时会导出触摸序列到 `trace.path`（默认 `analysis_out/gesture_trace.csv`），字段：
+
+`id,ts_ms,action,masked,pointer_count,p0_x,p0_y,p0_pressure,p0_size,p1_x,p1_y,p1_pressure,p1_size,tag`
+
+其中 `tag` 会标记事件来源（例如 `main_move / mistouch_offtrack / secondary_down / end_settle_up`），便于对齐真人样本做逐帧对比。

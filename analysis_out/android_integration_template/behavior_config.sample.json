@@ -1,0 +1,21 @@
+{
+  "natural": {
+    "multiTouchStartProb": 0.05,
+    "edgeEpisodeChance": 0.08,
+    "misTouchChance": 0.03,
+    "misTouchCooldownMin": 2,
+    "misTouchCooldownMax": 4
+  },
+  "aggressive": {
+    "multiTouchStartProb": 0.10,
+    "edgeEpisodeChance": 0.14,
+    "misTouchChance": 0.06,
+    "misTouchCooldownMin": 2,
+    "misTouchCooldownMax": 5
+  },
+  "trace": {
+    "enabled": true,
+    "path": "/sdcard/Download/gesture_trace.csv",
+    "maxRows": 20000
+  }
+}

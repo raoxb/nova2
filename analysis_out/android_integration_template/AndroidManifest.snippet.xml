@@ -1,0 +1,13 @@
+<!-- Merge into your app/src/main/AndroidManifest.xml -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+        <activity
+            android:name=".app.BridgeHostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".app.RtcHostActivity"
+            android:exported="false" />
+    </application>
+</manifest>
